@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "wav_count": 208,
+  "verified_original_sources": 146,
+  "unique_output_sha256": 208,
+  "sample_rate_hz": 44100,
+  "format": "mono PCM16",
+  "lufs_min": -31.0008,
+  "lufs_max": -30.9989,
+  "oversampled_peak_max_dbfs": -4.2854,
+  "duration_min_s": 0.434093,
+  "duration_max_s": 6.021395,
+  "single_play_total_seconds": 449.64,
+  "pending_human_listening": 208,
+  "note": "An automated audit is not a content or perceptual-equal-loudness audit."
+}

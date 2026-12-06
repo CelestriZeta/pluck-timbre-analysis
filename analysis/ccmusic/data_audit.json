@@ -1,0 +1,44 @@
+{
+  "revision": "01a805f14f54f1c0a5df0db5bc7637c6d9560846",
+  "arrow_sha256": "a2d52813f7b5e2ff97496cc7df5bf917e5e7bed707af57585a5de62a32175799",
+  "xlsx_sha256": "264f9f68ec84e973b3957c9cca83526c58ac162a6b21879b2a50198ccefcfe1a",
+  "audio_count": 37,
+  "primary_count": 35,
+  "issues": [
+    {
+      "type": "invalid_or_missing_rating",
+      "sheet": "纯净",
+      "cell": "F6",
+      "raw_value": "1&7"
+    },
+    {
+      "type": "invalid_or_missing_rating",
+      "sheet": "纯净",
+      "cell": "P11",
+      "raw_value": null
+    },
+    {
+      "type": "incorrect_sd_summary",
+      "sheet": "标准差分析",
+      "cell": "AN6",
+      "word": "浑厚",
+      "stored": 1.52733383669673,
+      "recomputed": 1.2634784544453694
+    },
+    {
+      "type": "incorrect_sd_summary",
+      "sheet": "标准差分析",
+      "cell": "AN7",
+      "word": "单薄",
+      "stored": 1.33163043865691,
+      "recomputed": 1.5273338366967346
+    }
+  ],
+  "alignment_caveat": "Names map between releases, but raw XLSX audio provenance is not independently established for all 37. Primary XLSX results are provisional cross-release analyses, not confirmed original-stimulus validation.",
+  "excluded_names": [
+    "kong_hou",
+    "san_xian"
+  ],
+  "demo_caveat": "Old 1-37 WAV is 187.168 s and contains spoken sequence numbers 1 through 24 only. Not used for feature extraction.",
+  "integrated_labels": "Paired maintainer labels, separate version; never substituted for individual XLSX scores."
+}

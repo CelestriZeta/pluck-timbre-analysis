@@ -1,0 +1,66 @@
+{
+  "34": [
+    {
+      "correlation": 0.846184728115631,
+      "offset_s": 74.293,
+      "relative_path": "audio/T0254/【箜篌】乐曲片段《伎乐天》.wav",
+      "code": "T0254"
+    },
+    {
+      "correlation": -0.3050037954529301,
+      "offset_s": 37.17675,
+      "relative_path": "audio/T0254/【箜篌】乐曲片段《清明上河图》.wav",
+      "code": "T0254"
+    },
+    {
+      "correlation": 0.3024439167215569,
+      "offset_s": 14.632,
+      "relative_path": "audio/T0254/【箜篌】演奏技法 琶音 第一遍.wav",
+      "code": "T0254"
+    },
+    {
+      "correlation": -0.23367656232969716,
+      "offset_s": 1.02175,
+      "relative_path": "audio/T0254/【箜篌】演奏技法 琶音 第二遍.wav",
+      "code": "T0254"
+    },
+    {
+      "correlation": -0.22187612641728327,
+      "offset_s": 285.51075,
+      "relative_path": "audio/T0254/【箜篌】音阶 自然衰减 力度中强 第一遍.wav",
+      "code": "T0254"
+    }
+  ],
+  "35": [
+    {
+      "correlation": 0.1778646834064089,
+      "offset_s": 31.65075,
+      "relative_path": "audio/T0289/【三弦】单弦音阶 演奏技法 弹 指音 力度强 第二遍.wav",
+      "code": "T0289"
+    },
+    {
+      "correlation": -0.17762157086483418,
+      "offset_s": 34.1785,
+      "relative_path": "audio/T0289/【三弦】单弦音阶 演奏技法 弹 指音 力度强 第一遍.wav",
+      "code": "T0289"
+    },
+    {
+      "correlation": 0.17136889741302852,
+      "offset_s": 30.5185,
+      "relative_path": "audio/T0289/【三弦】音阶 演奏技法 弹 指音 力度中强 第一遍.wav",
+      "code": "T0289"
+    },
+    {
+      "correlation": 0.17100194019953194,
+      "offset_s": 240.83,
+      "relative_path": "audio/T0289/【三弦】单弦音阶 演奏技法 弹 力度中强 第二遍.wav",
+      "code": "T0289"
+    },
+    {
+      "correlation": -0.1693312603508819,
+      "offset_s": 60.10975,
+      "relative_path": "audio/T0289/【三弦】音阶 演奏技法 弹 指音 力度弱 第二遍.wav",
+      "code": "T0289"
+    }
+  ]
+}

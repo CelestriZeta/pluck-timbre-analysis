@@ -1,0 +1,45 @@
+{
+  "expected_files": 1105,
+  "verified_files": 1105,
+  "crc32_pass": 1105,
+  "wav_full_frame_read_pass": 1105,
+  "duplicate_sha256_groups": [],
+  "sample_rates": {
+    "44100": 402,
+    "48000": 703
+  },
+  "channels": {
+    "1": 688,
+    "2": 417
+  },
+  "bits_per_sample": {
+    "16": 1105
+  },
+  "subset_statistics": {
+    "core_plucked": {
+      "labels": 27,
+      "files": 947,
+      "hours": 10.683687142187894,
+      "bytes": 4432648826
+    },
+    "extended_struck": {
+      "labels": 4,
+      "files": 79,
+      "hours": 1.3145253888731419,
+      "bytes": 695426232
+    },
+    "reference_bowed": {
+      "labels": 2,
+      "files": 57,
+      "hours": 0.3998116087175611,
+      "bytes": 127264166
+    },
+    "review_friction": {
+      "labels": 1,
+      "files": 22,
+      "hours": 0.22020862268518518,
+      "bytes": 152276664
+    }
+  },
+  "validation_scope": "CRC32、字节数、SHA256、WAV头和全部帧可读性；未逐条人工听审，未做主观音色标注。"
+}

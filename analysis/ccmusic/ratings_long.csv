@@ -1,0 +1,1555 @@
+﻿instrument,cname,word,listener_id,raw_value,score,valid_numeric_score,sheet,cell
+gao_hu,高胡,soft,1,3,3,True,柔和 ,B3
+gao_hu,高胡,soft,2,4,4,True,柔和 ,B4
+gao_hu,高胡,soft,3,4,4,True,柔和 ,B5
+gao_hu,高胡,soft,4,2,2,True,柔和 ,B6
+gao_hu,高胡,soft,5,2,2,True,柔和 ,B7
+gao_hu,高胡,soft,6,5,5,True,柔和 ,B8
+gao_hu,高胡,soft,7,3,3,True,柔和 ,B9
+gao_hu,高胡,soft,8,2,2,True,柔和 ,B10
+gao_hu,高胡,soft,9,3,3,True,柔和 ,B11
+gao_hu,高胡,soft,10,4,4,True,柔和 ,B12
+gao_hu,高胡,soft,11,4,4,True,柔和 ,B13
+gao_hu,高胡,soft,12,2,2,True,柔和 ,B14
+gao_hu,高胡,soft,13,5,5,True,柔和 ,B15
+gao_hu,高胡,soft,14,3,3,True,柔和 ,B16
+gao_hu,高胡,thin,1,7,7,True,单薄,B3
+gao_hu,高胡,thin,2,6,6,True,单薄,B4
+gao_hu,高胡,thin,3,7,7,True,单薄,B5
+gao_hu,高胡,thin,4,8,8,True,单薄,B6
+gao_hu,高胡,thin,5,7,7,True,单薄,B7
+gao_hu,高胡,thin,6,8,8,True,单薄,B8
+gao_hu,高胡,thin,7,6,6,True,单薄,B9
+gao_hu,高胡,thin,8,8,8,True,单薄,B10
+gao_hu,高胡,thin,9,7,7,True,单薄,B11
+gao_hu,高胡,thin,10,4,4,True,单薄,B12
+gao_hu,高胡,thin,11,7,7,True,单薄,B13
+gao_hu,高胡,thin,12,8,8,True,单薄,B14
+gao_hu,高胡,thin,13,3,3,True,单薄,B15
+gao_hu,高胡,thin,14,4,4,True,单薄,B16
+gao_hu,高胡,pure,1,5,5,True,纯净,B3
+gao_hu,高胡,pure,2,5,5,True,纯净,B4
+gao_hu,高胡,pure,3,3,3,True,纯净,B5
+gao_hu,高胡,pure,4,3,3,True,纯净,B6
+gao_hu,高胡,pure,5,4,4,True,纯净,B7
+gao_hu,高胡,pure,6,3,3,True,纯净,B8
+gao_hu,高胡,pure,7,4,4,True,纯净,B9
+gao_hu,高胡,pure,8,6,6,True,纯净,B10
+gao_hu,高胡,pure,9,7,7,True,纯净,B11
+gao_hu,高胡,pure,10,7,7,True,纯净,B12
+gao_hu,高胡,pure,11,6,6,True,纯净,B13
+gao_hu,高胡,pure,12,3,3,True,纯净,B14
+gao_hu,高胡,pure,13,3,3,True,纯净,B15
+gao_hu,高胡,pure,14,7,7,True,纯净,B16
+er_hu,二胡,soft,1,5,5,True,柔和 ,C3
+er_hu,二胡,soft,2,5,5,True,柔和 ,C4
+er_hu,二胡,soft,3,5,5,True,柔和 ,C5
+er_hu,二胡,soft,4,8,8,True,柔和 ,C6
+er_hu,二胡,soft,5,3,3,True,柔和 ,C7
+er_hu,二胡,soft,6,6,6,True,柔和 ,C8
+er_hu,二胡,soft,7,6,6,True,柔和 ,C9
+er_hu,二胡,soft,8,8,8,True,柔和 ,C10
+er_hu,二胡,soft,9,4,4,True,柔和 ,C11
+er_hu,二胡,soft,10,5,5,True,柔和 ,C12
+er_hu,二胡,soft,11,7,7,True,柔和 ,C13
+er_hu,二胡,soft,12,6,6,True,柔和 ,C14
+er_hu,二胡,soft,13,7,7,True,柔和 ,C15
+er_hu,二胡,soft,14,4,4,True,柔和 ,C16
+er_hu,二胡,thin,1,3,3,True,单薄,C3
+er_hu,二胡,thin,2,5,5,True,单薄,C4
+er_hu,二胡,thin,3,7,7,True,单薄,C5
+er_hu,二胡,thin,4,7,7,True,单薄,C6
+er_hu,二胡,thin,5,6,6,True,单薄,C7
+er_hu,二胡,thin,6,6,6,True,单薄,C8
+er_hu,二胡,thin,7,5,5,True,单薄,C9
+er_hu,二胡,thin,8,5,5,True,单薄,C10
+er_hu,二胡,thin,9,6,6,True,单薄,C11
+er_hu,二胡,thin,10,3,3,True,单薄,C12
+er_hu,二胡,thin,11,7,7,True,单薄,C13
+er_hu,二胡,thin,12,4,4,True,单薄,C14
+er_hu,二胡,thin,13,6,6,True,单薄,C15
+er_hu,二胡,thin,14,3,3,True,单薄,C16
+er_hu,二胡,pure,1,6,6,True,纯净,C3
+er_hu,二胡,pure,2,6,6,True,纯净,C4
+er_hu,二胡,pure,3,5,5,True,纯净,C5
+er_hu,二胡,pure,4,2,2,True,纯净,C6
+er_hu,二胡,pure,5,5,5,True,纯净,C7
+er_hu,二胡,pure,6,5,5,True,纯净,C8
+er_hu,二胡,pure,7,5,5,True,纯净,C9
+er_hu,二胡,pure,8,1,1,True,纯净,C10
+er_hu,二胡,pure,9,6,6,True,纯净,C11
+er_hu,二胡,pure,10,7,7,True,纯净,C12
+er_hu,二胡,pure,11,7,7,True,纯净,C13
+er_hu,二胡,pure,12,4,4,True,纯净,C14
+er_hu,二胡,pure,13,5,5,True,纯净,C15
+er_hu,二胡,pure,14,7,7,True,纯净,C16
+zhong_hu,中胡,soft,1,6,6,True,柔和 ,D3
+zhong_hu,中胡,soft,2,5,5,True,柔和 ,D4
+zhong_hu,中胡,soft,3,6,6,True,柔和 ,D5
+zhong_hu,中胡,soft,4,3,3,True,柔和 ,D6
+zhong_hu,中胡,soft,5,4,4,True,柔和 ,D7
+zhong_hu,中胡,soft,6,5,5,True,柔和 ,D8
+zhong_hu,中胡,soft,7,5,5,True,柔和 ,D9
+zhong_hu,中胡,soft,8,7,7,True,柔和 ,D10
+zhong_hu,中胡,soft,9,5,5,True,柔和 ,D11
+zhong_hu,中胡,soft,10,4,4,True,柔和 ,D12
+zhong_hu,中胡,soft,11,6,6,True,柔和 ,D13
+zhong_hu,中胡,soft,12,5,5,True,柔和 ,D14
+zhong_hu,中胡,soft,13,3,3,True,柔和 ,D15
+zhong_hu,中胡,soft,14,4,4,True,柔和 ,D16
+zhong_hu,中胡,thin,1,3,3,True,单薄,D3
+zhong_hu,中胡,thin,2,6,6,True,单薄,D4
+zhong_hu,中胡,thin,3,6,6,True,单薄,D5
+zhong_hu,中胡,thin,4,5,5,True,单薄,D6
+zhong_hu,中胡,thin,5,5,5,True,单薄,D7
+zhong_hu,中胡,thin,6,5,5,True,单薄,D8
+zhong_hu,中胡,thin,7,5,5,True,单薄,D9
+zhong_hu,中胡,thin,8,4,4,True,单薄,D10
+zhong_hu,中胡,thin,9,5,5,True,单薄,D11
+zhong_hu,中胡,thin,10,2,2,True,单薄,D12
+zhong_hu,中胡,thin,11,4,4,True,单薄,D13
+zhong_hu,中胡,thin,12,3,3,True,单薄,D14
+zhong_hu,中胡,thin,13,4,4,True,单薄,D15
+zhong_hu,中胡,thin,14,7,7,True,单薄,D16
+zhong_hu,中胡,pure,1,6,6,True,纯净,D3
+zhong_hu,中胡,pure,2,6,6,True,纯净,D4
+zhong_hu,中胡,pure,3,4,4,True,纯净,D5
+zhong_hu,中胡,pure,4,7,7,True,纯净,D6
+zhong_hu,中胡,pure,5,5,5,True,纯净,D7
+zhong_hu,中胡,pure,6,5,5,True,纯净,D8
+zhong_hu,中胡,pure,7,4,4,True,纯净,D9
+zhong_hu,中胡,pure,8,4,4,True,纯净,D10
+zhong_hu,中胡,pure,9,4,4,True,纯净,D11
+zhong_hu,中胡,pure,10,7,7,True,纯净,D12
+zhong_hu,中胡,pure,11,7,7,True,纯净,D13
+zhong_hu,中胡,pure,12,5,5,True,纯净,D14
+zhong_hu,中胡,pure,13,7,7,True,纯净,D15
+zhong_hu,中胡,pure,14,5,5,True,纯净,D16
+ge_hu,革胡,soft,1,7,7,True,柔和 ,E3
+ge_hu,革胡,soft,2,7,7,True,柔和 ,E4
+ge_hu,革胡,soft,3,7,7,True,柔和 ,E5
+ge_hu,革胡,soft,4,9,9,True,柔和 ,E6
+ge_hu,革胡,soft,5,7,7,True,柔和 ,E7
+ge_hu,革胡,soft,6,7,7,True,柔和 ,E8
+ge_hu,革胡,soft,7,7,7,True,柔和 ,E9
+ge_hu,革胡,soft,8,8,8,True,柔和 ,E10
+ge_hu,革胡,soft,9,8,8,True,柔和 ,E11
+ge_hu,革胡,soft,10,7,7,True,柔和 ,E12
+ge_hu,革胡,soft,11,8,8,True,柔和 ,E13
+ge_hu,革胡,soft,12,8,8,True,柔和 ,E14
+ge_hu,革胡,soft,13,8,8,True,柔和 ,E15
+ge_hu,革胡,soft,14,6,6,True,柔和 ,E16
+ge_hu,革胡,thin,1,2,2,True,单薄,E3
+ge_hu,革胡,thin,2,4,4,True,单薄,E4
+ge_hu,革胡,thin,3,4,4,True,单薄,E5
+ge_hu,革胡,thin,4,1,1,True,单薄,E6
+ge_hu,革胡,thin,5,3,3,True,单薄,E7
+ge_hu,革胡,thin,6,4,4,True,单薄,E8
+ge_hu,革胡,thin,7,3,3,True,单薄,E9
+ge_hu,革胡,thin,8,2,2,True,单薄,E10
+ge_hu,革胡,thin,9,3,3,True,单薄,E11
+ge_hu,革胡,thin,10,1,1,True,单薄,E12
+ge_hu,革胡,thin,11,2,2,True,单薄,E13
+ge_hu,革胡,thin,12,2,2,True,单薄,E14
+ge_hu,革胡,thin,13,2,2,True,单薄,E15
+ge_hu,革胡,thin,14,3,3,True,单薄,E16
+ge_hu,革胡,pure,1,5,5,True,纯净,E3
+ge_hu,革胡,pure,2,7,7,True,纯净,E4
+ge_hu,革胡,pure,3,4,4,True,纯净,E5
+ge_hu,革胡,pure,4,9,9,True,纯净,E6
+ge_hu,革胡,pure,5,6,6,True,纯净,E7
+ge_hu,革胡,pure,6,5,5,True,纯净,E8
+ge_hu,革胡,pure,7,6,6,True,纯净,E9
+ge_hu,革胡,pure,8,6,6,True,纯净,E10
+ge_hu,革胡,pure,9,3,3,True,纯净,E11
+ge_hu,革胡,pure,10,4,4,True,纯净,E12
+ge_hu,革胡,pure,11,7,7,True,纯净,E13
+ge_hu,革胡,pure,12,7,7,True,纯净,E14
+ge_hu,革胡,pure,13,4,4,True,纯净,E15
+ge_hu,革胡,pure,14,7,7,True,纯净,E16
+di_yin_ge_hu,低音革胡,soft,1,6,6,True,柔和 ,F3
+di_yin_ge_hu,低音革胡,soft,2,1,1,True,柔和 ,F4
+di_yin_ge_hu,低音革胡,soft,3,3,3,True,柔和 ,F5
+di_yin_ge_hu,低音革胡,soft,4,1,1,True,柔和 ,F6
+di_yin_ge_hu,低音革胡,soft,5,6,6,True,柔和 ,F7
+di_yin_ge_hu,低音革胡,soft,6,3,3,True,柔和 ,F8
+di_yin_ge_hu,低音革胡,soft,7,6,6,True,柔和 ,F9
+di_yin_ge_hu,低音革胡,soft,8,1,1,True,柔和 ,F10
+di_yin_ge_hu,低音革胡,soft,9,2,2,True,柔和 ,F11
+di_yin_ge_hu,低音革胡,soft,10,1,1,True,柔和 ,F12
+di_yin_ge_hu,低音革胡,soft,11,3,3,True,柔和 ,F13
+di_yin_ge_hu,低音革胡,soft,12,5,5,True,柔和 ,F14
+di_yin_ge_hu,低音革胡,soft,13,1,1,True,柔和 ,F15
+di_yin_ge_hu,低音革胡,soft,14,6,6,True,柔和 ,F16
+di_yin_ge_hu,低音革胡,thin,1,1,1,True,单薄,F3
+di_yin_ge_hu,低音革胡,thin,2,3,3,True,单薄,F4
+di_yin_ge_hu,低音革胡,thin,3,1,1,True,单薄,F5
+di_yin_ge_hu,低音革胡,thin,4,1,1,True,单薄,F6
+di_yin_ge_hu,低音革胡,thin,5,1,1,True,单薄,F7
+di_yin_ge_hu,低音革胡,thin,6,3,3,True,单薄,F8
+di_yin_ge_hu,低音革胡,thin,7,1,1,True,单薄,F9
+di_yin_ge_hu,低音革胡,thin,8,1,1,True,单薄,F10
+di_yin_ge_hu,低音革胡,thin,9,3,3,True,单薄,F11
+di_yin_ge_hu,低音革胡,thin,10,1,1,True,单薄,F12
+di_yin_ge_hu,低音革胡,thin,11,1,1,True,单薄,F13
+di_yin_ge_hu,低音革胡,thin,12,1,1,True,单薄,F14
+di_yin_ge_hu,低音革胡,thin,13,1,1,True,单薄,F15
+di_yin_ge_hu,低音革胡,thin,14,2,2,True,单薄,F16
+di_yin_ge_hu,低音革胡,pure,1,3,3,True,纯净,F3
+di_yin_ge_hu,低音革胡,pure,2,1,1,True,纯净,F4
+di_yin_ge_hu,低音革胡,pure,3,1,1,True,纯净,F5
+di_yin_ge_hu,低音革胡,pure,4,1&7,,False,纯净,F6
+di_yin_ge_hu,低音革胡,pure,5,1,1,True,纯净,F7
+di_yin_ge_hu,低音革胡,pure,6,3,3,True,纯净,F8
+di_yin_ge_hu,低音革胡,pure,7,2,2,True,纯净,F9
+di_yin_ge_hu,低音革胡,pure,8,9,9,True,纯净,F10
+di_yin_ge_hu,低音革胡,pure,9,2,2,True,纯净,F11
+di_yin_ge_hu,低音革胡,pure,10,1,1,True,纯净,F12
+di_yin_ge_hu,低音革胡,pure,11,8,8,True,纯净,F13
+di_yin_ge_hu,低音革胡,pure,12,7,7,True,纯净,F14
+di_yin_ge_hu,低音革胡,pure,13,2,2,True,纯净,F15
+di_yin_ge_hu,低音革胡,pure,14,5,5,True,纯净,F16
+jing_hu,京胡,soft,1,3,3,True,柔和 ,G3
+jing_hu,京胡,soft,2,3,3,True,柔和 ,G4
+jing_hu,京胡,soft,3,2,2,True,柔和 ,G5
+jing_hu,京胡,soft,4,7,7,True,柔和 ,G6
+jing_hu,京胡,soft,5,3,3,True,柔和 ,G7
+jing_hu,京胡,soft,6,2,2,True,柔和 ,G8
+jing_hu,京胡,soft,7,2,2,True,柔和 ,G9
+jing_hu,京胡,soft,8,3,3,True,柔和 ,G10
+jing_hu,京胡,soft,9,3,3,True,柔和 ,G11
+jing_hu,京胡,soft,10,1,1,True,柔和 ,G12
+jing_hu,京胡,soft,11,8,8,True,柔和 ,G13
+jing_hu,京胡,soft,12,1,1,True,柔和 ,G14
+jing_hu,京胡,soft,13,3,3,True,柔和 ,G15
+jing_hu,京胡,soft,14,6,6,True,柔和 ,G16
+jing_hu,京胡,thin,1,7,7,True,单薄,G3
+jing_hu,京胡,thin,2,7,7,True,单薄,G4
+jing_hu,京胡,thin,3,8,8,True,单薄,G5
+jing_hu,京胡,thin,4,9,9,True,单薄,G6
+jing_hu,京胡,thin,5,7,7,True,单薄,G7
+jing_hu,京胡,thin,6,3,3,True,单薄,G8
+jing_hu,京胡,thin,7,7,7,True,单薄,G9
+jing_hu,京胡,thin,8,9,9,True,单薄,G10
+jing_hu,京胡,thin,9,7,7,True,单薄,G11
+jing_hu,京胡,thin,10,7,7,True,单薄,G12
+jing_hu,京胡,thin,11,8,8,True,单薄,G13
+jing_hu,京胡,thin,12,8,8,True,单薄,G14
+jing_hu,京胡,thin,13,4,4,True,单薄,G15
+jing_hu,京胡,thin,14,8,8,True,单薄,G16
+jing_hu,京胡,pure,1,3,3,True,纯净,G3
+jing_hu,京胡,pure,2,6,6,True,纯净,G4
+jing_hu,京胡,pure,3,7,7,True,纯净,G5
+jing_hu,京胡,pure,4,2,2,True,纯净,G6
+jing_hu,京胡,pure,5,7,7,True,纯净,G7
+jing_hu,京胡,pure,6,5,5,True,纯净,G8
+jing_hu,京胡,pure,7,6,6,True,纯净,G9
+jing_hu,京胡,pure,8,4,4,True,纯净,G10
+jing_hu,京胡,pure,9,8,8,True,纯净,G11
+jing_hu,京胡,pure,10,8,8,True,纯净,G12
+jing_hu,京胡,pure,11,9,9,True,纯净,G13
+jing_hu,京胡,pure,12,9,9,True,纯净,G14
+jing_hu,京胡,pure,13,7,7,True,纯净,G15
+jing_hu,京胡,pure,14,4,4,True,纯净,G16
+ban_hu,板胡,soft,1,3,3,True,柔和 ,H3
+ban_hu,板胡,soft,2,3,3,True,柔和 ,H4
+ban_hu,板胡,soft,3,1,1,True,柔和 ,H5
+ban_hu,板胡,soft,4,4,4,True,柔和 ,H6
+ban_hu,板胡,soft,5,2,2,True,柔和 ,H7
+ban_hu,板胡,soft,6,3,3,True,柔和 ,H8
+ban_hu,板胡,soft,7,3,3,True,柔和 ,H9
+ban_hu,板胡,soft,8,2,2,True,柔和 ,H10
+ban_hu,板胡,soft,9,3,3,True,柔和 ,H11
+ban_hu,板胡,soft,10,1,1,True,柔和 ,H12
+ban_hu,板胡,soft,11,6,6,True,柔和 ,H13
+ban_hu,板胡,soft,12,2,2,True,柔和 ,H14
+ban_hu,板胡,soft,13,2,2,True,柔和 ,H15
+ban_hu,板胡,soft,14,5,5,True,柔和 ,H16
+ban_hu,板胡,thin,1,7,7,True,单薄,H3
+ban_hu,板胡,thin,2,8,8,True,单薄,H4
+ban_hu,板胡,thin,3,8,8,True,单薄,H5
+ban_hu,板胡,thin,4,9,9,True,单薄,H6
+ban_hu,板胡,thin,5,8,8,True,单薄,H7
+ban_hu,板胡,thin,6,3,3,True,单薄,H8
+ban_hu,板胡,thin,7,6,6,True,单薄,H9
+ban_hu,板胡,thin,8,9,9,True,单薄,H10
+ban_hu,板胡,thin,9,6,6,True,单薄,H11
+ban_hu,板胡,thin,10,8,8,True,单薄,H12
+ban_hu,板胡,thin,11,9,9,True,单薄,H13
+ban_hu,板胡,thin,12,9,9,True,单薄,H14
+ban_hu,板胡,thin,13,4,4,True,单薄,H15
+ban_hu,板胡,thin,14,7,7,True,单薄,H16
+ban_hu,板胡,pure,1,3,3,True,纯净,H3
+ban_hu,板胡,pure,2,5,5,True,纯净,H4
+ban_hu,板胡,pure,3,4,4,True,纯净,H5
+ban_hu,板胡,pure,4,6,6,True,纯净,H6
+ban_hu,板胡,pure,5,9,9,True,纯净,H7
+ban_hu,板胡,pure,6,4,4,True,纯净,H8
+ban_hu,板胡,pure,7,5,5,True,纯净,H9
+ban_hu,板胡,pure,8,6,6,True,纯净,H10
+ban_hu,板胡,pure,9,5,5,True,纯净,H11
+ban_hu,板胡,pure,10,8,8,True,纯净,H12
+ban_hu,板胡,pure,11,4,4,True,纯净,H13
+ban_hu,板胡,pure,12,3,3,True,纯净,H14
+ban_hu,板胡,pure,13,3,3,True,纯净,H15
+ban_hu,板胡,pure,14,4,4,True,纯净,H16
+bang_di,梆笛,soft,1,3,3,True,柔和 ,I3
+bang_di,梆笛,soft,2,1,1,True,柔和 ,I4
+bang_di,梆笛,soft,3,1,1,True,柔和 ,I5
+bang_di,梆笛,soft,4,7,7,True,柔和 ,I6
+bang_di,梆笛,soft,5,1,1,True,柔和 ,I7
+bang_di,梆笛,soft,6,5,5,True,柔和 ,I8
+bang_di,梆笛,soft,7,1,1,True,柔和 ,I9
+bang_di,梆笛,soft,8,4,4,True,柔和 ,I10
+bang_di,梆笛,soft,9,2,2,True,柔和 ,I11
+bang_di,梆笛,soft,10,1,1,True,柔和 ,I12
+bang_di,梆笛,soft,11,6,6,True,柔和 ,I13
+bang_di,梆笛,soft,12,1,1,True,柔和 ,I14
+bang_di,梆笛,soft,13,1,1,True,柔和 ,I15
+bang_di,梆笛,soft,14,5,5,True,柔和 ,I16
+bang_di,梆笛,thin,1,8,8,True,单薄,I3
+bang_di,梆笛,thin,2,9,9,True,单薄,I4
+bang_di,梆笛,thin,3,9,9,True,单薄,I5
+bang_di,梆笛,thin,4,7,7,True,单薄,I6
+bang_di,梆笛,thin,5,9,9,True,单薄,I7
+bang_di,梆笛,thin,6,3,3,True,单薄,I8
+bang_di,梆笛,thin,7,9,9,True,单薄,I9
+bang_di,梆笛,thin,8,9,9,True,单薄,I10
+bang_di,梆笛,thin,9,9,9,True,单薄,I11
+bang_di,梆笛,thin,10,9,9,True,单薄,I12
+bang_di,梆笛,thin,11,9,9,True,单薄,I13
+bang_di,梆笛,thin,12,8,8,True,单薄,I14
+bang_di,梆笛,thin,13,8,8,True,单薄,I15
+bang_di,梆笛,thin,14,8,8,True,单薄,I16
+bang_di,梆笛,pure,1,4,4,True,纯净,I3
+bang_di,梆笛,pure,2,7,7,True,纯净,I4
+bang_di,梆笛,pure,3,5,5,True,纯净,I5
+bang_di,梆笛,pure,4,7,7,True,纯净,I6
+bang_di,梆笛,pure,5,8,8,True,纯净,I7
+bang_di,梆笛,pure,6,7,7,True,纯净,I8
+bang_di,梆笛,pure,7,7,7,True,纯净,I9
+bang_di,梆笛,pure,8,2,2,True,纯净,I10
+bang_di,梆笛,pure,9,9,9,True,纯净,I11
+bang_di,梆笛,pure,10,9,9,True,纯净,I12
+bang_di,梆笛,pure,11,9,9,True,纯净,I13
+bang_di,梆笛,pure,12,9,9,True,纯净,I14
+bang_di,梆笛,pure,13,7,7,True,纯净,I15
+bang_di,梆笛,pure,14,7,7,True,纯净,I16
+qu_di,曲笛,soft,1,6,6,True,柔和 ,J3
+qu_di,曲笛,soft,2,4,4,True,柔和 ,J4
+qu_di,曲笛,soft,3,3,3,True,柔和 ,J5
+qu_di,曲笛,soft,4,8,8,True,柔和 ,J6
+qu_di,曲笛,soft,5,3,3,True,柔和 ,J7
+qu_di,曲笛,soft,6,6,6,True,柔和 ,J8
+qu_di,曲笛,soft,7,5,5,True,柔和 ,J9
+qu_di,曲笛,soft,8,6,6,True,柔和 ,J10
+qu_di,曲笛,soft,9,6,6,True,柔和 ,J11
+qu_di,曲笛,soft,10,4,4,True,柔和 ,J12
+qu_di,曲笛,soft,11,8,8,True,柔和 ,J13
+qu_di,曲笛,soft,12,5,5,True,柔和 ,J14
+qu_di,曲笛,soft,13,5,5,True,柔和 ,J15
+qu_di,曲笛,soft,14,8,8,True,柔和 ,J16
+qu_di,曲笛,thin,1,6,6,True,单薄,J3
+qu_di,曲笛,thin,2,6,6,True,单薄,J4
+qu_di,曲笛,thin,3,7,7,True,单薄,J5
+qu_di,曲笛,thin,4,4,4,True,单薄,J6
+qu_di,曲笛,thin,5,7,7,True,单薄,J7
+qu_di,曲笛,thin,6,3,3,True,单薄,J8
+qu_di,曲笛,thin,7,5,5,True,单薄,J9
+qu_di,曲笛,thin,8,6,6,True,单薄,J10
+qu_di,曲笛,thin,9,7,7,True,单薄,J11
+qu_di,曲笛,thin,10,7,7,True,单薄,J12
+qu_di,曲笛,thin,11,4,4,True,单薄,J13
+qu_di,曲笛,thin,12,6,6,True,单薄,J14
+qu_di,曲笛,thin,13,5,5,True,单薄,J15
+qu_di,曲笛,thin,14,8,8,True,单薄,J16
+qu_di,曲笛,pure,1,6,6,True,纯净,J3
+qu_di,曲笛,pure,2,7,7,True,纯净,J4
+qu_di,曲笛,pure,3,7,7,True,纯净,J5
+qu_di,曲笛,pure,4,3,3,True,纯净,J6
+qu_di,曲笛,pure,5,7,7,True,纯净,J7
+qu_di,曲笛,pure,6,7,7,True,纯净,J8
+qu_di,曲笛,pure,7,6,6,True,纯净,J9
+qu_di,曲笛,pure,8,2,2,True,纯净,J10
+qu_di,曲笛,pure,9,7,7,True,纯净,J11
+qu_di,曲笛,pure,10,9,9,True,纯净,J12
+qu_di,曲笛,pure,11,8,8,True,纯净,J13
+qu_di,曲笛,pure,12,8,8,True,纯净,J14
+qu_di,曲笛,pure,13,7,7,True,纯净,J15
+qu_di,曲笛,pure,14,8,8,True,纯净,J16
+xin_di,新笛,soft,1,8,8,True,柔和 ,K3
+xin_di,新笛,soft,2,6,6,True,柔和 ,K4
+xin_di,新笛,soft,3,6,6,True,柔和 ,K5
+xin_di,新笛,soft,4,9,9,True,柔和 ,K6
+xin_di,新笛,soft,5,6,6,True,柔和 ,K7
+xin_di,新笛,soft,6,7,7,True,柔和 ,K8
+xin_di,新笛,soft,7,6,6,True,柔和 ,K9
+xin_di,新笛,soft,8,7,7,True,柔和 ,K10
+xin_di,新笛,soft,9,8,8,True,柔和 ,K11
+xin_di,新笛,soft,10,9,9,True,柔和 ,K12
+xin_di,新笛,soft,11,8,8,True,柔和 ,K13
+xin_di,新笛,soft,12,7,7,True,柔和 ,K14
+xin_di,新笛,soft,13,6,6,True,柔和 ,K15
+xin_di,新笛,soft,14,6,6,True,柔和 ,K16
+xin_di,新笛,thin,1,4,4,True,单薄,K3
+xin_di,新笛,thin,2,3,3,True,单薄,K4
+xin_di,新笛,thin,3,5,5,True,单薄,K5
+xin_di,新笛,thin,4,8,8,True,单薄,K6
+xin_di,新笛,thin,5,8,8,True,单薄,K7
+xin_di,新笛,thin,6,3,3,True,单薄,K8
+xin_di,新笛,thin,7,4,4,True,单薄,K9
+xin_di,新笛,thin,8,5,5,True,单薄,K10
+xin_di,新笛,thin,9,6,6,True,单薄,K11
+xin_di,新笛,thin,10,4,4,True,单薄,K12
+xin_di,新笛,thin,11,4,4,True,单薄,K13
+xin_di,新笛,thin,12,5,5,True,单薄,K14
+xin_di,新笛,thin,13,4,4,True,单薄,K15
+xin_di,新笛,thin,14,6,6,True,单薄,K16
+xin_di,新笛,pure,1,7,7,True,纯净,K3
+xin_di,新笛,pure,2,4,4,True,纯净,K4
+xin_di,新笛,pure,3,6,6,True,纯净,K5
+xin_di,新笛,pure,4,3,3,True,纯净,K6
+xin_di,新笛,pure,5,4,4,True,纯净,K7
+xin_di,新笛,pure,6,7,7,True,纯净,K8
+xin_di,新笛,pure,7,4,4,True,纯净,K9
+xin_di,新笛,pure,8,3,3,True,纯净,K10
+xin_di,新笛,pure,9,6,6,True,纯净,K11
+xin_di,新笛,pure,10,3,3,True,纯净,K12
+xin_di,新笛,pure,11,4,4,True,纯净,K13
+xin_di,新笛,pure,12,8,8,True,纯净,K14
+xin_di,新笛,pure,13,7,7,True,纯净,K15
+xin_di,新笛,pure,14,7,7,True,纯净,K16
+da_di,大笛,soft,1,7,7,True,柔和 ,L3
+da_di,大笛,soft,2,4,4,True,柔和 ,L4
+da_di,大笛,soft,3,4,4,True,柔和 ,L5
+da_di,大笛,soft,4,7,7,True,柔和 ,L6
+da_di,大笛,soft,5,3,3,True,柔和 ,L7
+da_di,大笛,soft,6,7,7,True,柔和 ,L8
+da_di,大笛,soft,7,4,4,True,柔和 ,L9
+da_di,大笛,soft,8,8,8,True,柔和 ,L10
+da_di,大笛,soft,9,7,7,True,柔和 ,L11
+da_di,大笛,soft,10,8,8,True,柔和 ,L12
+da_di,大笛,soft,11,8,8,True,柔和 ,L13
+da_di,大笛,soft,12,7,7,True,柔和 ,L14
+da_di,大笛,soft,13,6,6,True,柔和 ,L15
+da_di,大笛,soft,14,7,7,True,柔和 ,L16
+da_di,大笛,thin,1,4,4,True,单薄,L3
+da_di,大笛,thin,2,6,6,True,单薄,L4
+da_di,大笛,thin,3,6,6,True,单薄,L5
+da_di,大笛,thin,4,6,6,True,单薄,L6
+da_di,大笛,thin,5,7,7,True,单薄,L7
+da_di,大笛,thin,6,3,3,True,单薄,L8
+da_di,大笛,thin,7,5,5,True,单薄,L9
+da_di,大笛,thin,8,5,5,True,单薄,L10
+da_di,大笛,thin,9,4,4,True,单薄,L11
+da_di,大笛,thin,10,4,4,True,单薄,L12
+da_di,大笛,thin,11,4,4,True,单薄,L13
+da_di,大笛,thin,12,6,6,True,单薄,L14
+da_di,大笛,thin,13,5,5,True,单薄,L15
+da_di,大笛,thin,14,5,5,True,单薄,L16
+da_di,大笛,pure,1,6,6,True,纯净,L3
+da_di,大笛,pure,2,7,7,True,纯净,L4
+da_di,大笛,pure,3,7,7,True,纯净,L5
+da_di,大笛,pure,4,7,7,True,纯净,L6
+da_di,大笛,pure,5,3,3,True,纯净,L7
+da_di,大笛,pure,6,6,6,True,纯净,L8
+da_di,大笛,pure,7,4,4,True,纯净,L9
+da_di,大笛,pure,8,2,2,True,纯净,L10
+da_di,大笛,pure,9,6,6,True,纯净,L11
+da_di,大笛,pure,10,4,4,True,纯净,L12
+da_di,大笛,pure,11,8,8,True,纯净,L13
+da_di,大笛,pure,12,9,9,True,纯净,L14
+da_di,大笛,pure,13,6,6,True,纯净,L15
+da_di,大笛,pure,14,6,6,True,纯净,L16
+gao_yin_sheng,高音笙,soft,1,6,6,True,柔和 ,M3
+gao_yin_sheng,高音笙,soft,2,4,4,True,柔和 ,M4
+gao_yin_sheng,高音笙,soft,3,4,4,True,柔和 ,M5
+gao_yin_sheng,高音笙,soft,4,8,8,True,柔和 ,M6
+gao_yin_sheng,高音笙,soft,5,5,5,True,柔和 ,M7
+gao_yin_sheng,高音笙,soft,6,2,2,True,柔和 ,M8
+gao_yin_sheng,高音笙,soft,7,5,5,True,柔和 ,M9
+gao_yin_sheng,高音笙,soft,8,8,8,True,柔和 ,M10
+gao_yin_sheng,高音笙,soft,9,5,5,True,柔和 ,M11
+gao_yin_sheng,高音笙,soft,10,6,6,True,柔和 ,M12
+gao_yin_sheng,高音笙,soft,11,6,6,True,柔和 ,M13
+gao_yin_sheng,高音笙,soft,12,5,5,True,柔和 ,M14
+gao_yin_sheng,高音笙,soft,13,5,5,True,柔和 ,M15
+gao_yin_sheng,高音笙,soft,14,6,6,True,柔和 ,M16
+gao_yin_sheng,高音笙,thin,1,4,4,True,单薄,M3
+gao_yin_sheng,高音笙,thin,2,7,7,True,单薄,M4
+gao_yin_sheng,高音笙,thin,3,7,7,True,单薄,M5
+gao_yin_sheng,高音笙,thin,4,8,8,True,单薄,M6
+gao_yin_sheng,高音笙,thin,5,6,6,True,单薄,M7
+gao_yin_sheng,高音笙,thin,6,8,8,True,单薄,M8
+gao_yin_sheng,高音笙,thin,7,7,7,True,单薄,M9
+gao_yin_sheng,高音笙,thin,8,6,6,True,单薄,M10
+gao_yin_sheng,高音笙,thin,9,3,3,True,单薄,M11
+gao_yin_sheng,高音笙,thin,10,6,6,True,单薄,M12
+gao_yin_sheng,高音笙,thin,11,4,4,True,单薄,M13
+gao_yin_sheng,高音笙,thin,12,5,5,True,单薄,M14
+gao_yin_sheng,高音笙,thin,13,8,8,True,单薄,M15
+gao_yin_sheng,高音笙,thin,14,6,6,True,单薄,M16
+gao_yin_sheng,高音笙,pure,1,5,5,True,纯净,M3
+gao_yin_sheng,高音笙,pure,2,4,4,True,纯净,M4
+gao_yin_sheng,高音笙,pure,3,8,8,True,纯净,M5
+gao_yin_sheng,高音笙,pure,4,7,7,True,纯净,M6
+gao_yin_sheng,高音笙,pure,5,8,8,True,纯净,M7
+gao_yin_sheng,高音笙,pure,6,6,6,True,纯净,M8
+gao_yin_sheng,高音笙,pure,7,3,3,True,纯净,M9
+gao_yin_sheng,高音笙,pure,8,4,4,True,纯净,M10
+gao_yin_sheng,高音笙,pure,9,7,7,True,纯净,M11
+gao_yin_sheng,高音笙,pure,10,9,9,True,纯净,M12
+gao_yin_sheng,高音笙,pure,11,6,6,True,纯净,M13
+gao_yin_sheng,高音笙,pure,12,5,5,True,纯净,M14
+gao_yin_sheng,高音笙,pure,13,4,4,True,纯净,M15
+gao_yin_sheng,高音笙,pure,14,4,4,True,纯净,M16
+zhong_yin_sheng,中音笙,soft,1,7,7,True,柔和 ,N3
+zhong_yin_sheng,中音笙,soft,2,5,5,True,柔和 ,N4
+zhong_yin_sheng,中音笙,soft,3,5,5,True,柔和 ,N5
+zhong_yin_sheng,中音笙,soft,4,9,9,True,柔和 ,N6
+zhong_yin_sheng,中音笙,soft,5,6,6,True,柔和 ,N7
+zhong_yin_sheng,中音笙,soft,6,8,8,True,柔和 ,N8
+zhong_yin_sheng,中音笙,soft,7,4,4,True,柔和 ,N9
+zhong_yin_sheng,中音笙,soft,8,5,5,True,柔和 ,N10
+zhong_yin_sheng,中音笙,soft,9,9,9,True,柔和 ,N11
+zhong_yin_sheng,中音笙,soft,10,7,7,True,柔和 ,N12
+zhong_yin_sheng,中音笙,soft,11,8,8,True,柔和 ,N13
+zhong_yin_sheng,中音笙,soft,12,8,8,True,柔和 ,N14
+zhong_yin_sheng,中音笙,soft,13,4,4,True,柔和 ,N15
+zhong_yin_sheng,中音笙,soft,14,5,5,True,柔和 ,N16
+zhong_yin_sheng,中音笙,thin,1,3,3,True,单薄,N3
+zhong_yin_sheng,中音笙,thin,2,4,4,True,单薄,N4
+zhong_yin_sheng,中音笙,thin,3,4,4,True,单薄,N5
+zhong_yin_sheng,中音笙,thin,4,5,5,True,单薄,N6
+zhong_yin_sheng,中音笙,thin,5,5,5,True,单薄,N7
+zhong_yin_sheng,中音笙,thin,6,2,2,True,单薄,N8
+zhong_yin_sheng,中音笙,thin,7,6,6,True,单薄,N9
+zhong_yin_sheng,中音笙,thin,8,3,3,True,单薄,N10
+zhong_yin_sheng,中音笙,thin,9,3,3,True,单薄,N11
+zhong_yin_sheng,中音笙,thin,10,3,3,True,单薄,N12
+zhong_yin_sheng,中音笙,thin,11,3,3,True,单薄,N13
+zhong_yin_sheng,中音笙,thin,12,5,5,True,单薄,N14
+zhong_yin_sheng,中音笙,thin,13,2,2,True,单薄,N15
+zhong_yin_sheng,中音笙,thin,14,5,5,True,单薄,N16
+zhong_yin_sheng,中音笙,pure,1,4,4,True,纯净,N3
+zhong_yin_sheng,中音笙,pure,2,5,5,True,纯净,N4
+zhong_yin_sheng,中音笙,pure,3,5,5,True,纯净,N5
+zhong_yin_sheng,中音笙,pure,4,5,5,True,纯净,N6
+zhong_yin_sheng,中音笙,pure,5,7,7,True,纯净,N7
+zhong_yin_sheng,中音笙,pure,6,5,5,True,纯净,N8
+zhong_yin_sheng,中音笙,pure,7,4,4,True,纯净,N9
+zhong_yin_sheng,中音笙,pure,8,6,6,True,纯净,N10
+zhong_yin_sheng,中音笙,pure,9,5,5,True,纯净,N11
+zhong_yin_sheng,中音笙,pure,10,8,8,True,纯净,N12
+zhong_yin_sheng,中音笙,pure,11,8,8,True,纯净,N13
+zhong_yin_sheng,中音笙,pure,12,5,5,True,纯净,N14
+zhong_yin_sheng,中音笙,pure,13,4,4,True,纯净,N15
+zhong_yin_sheng,中音笙,pure,14,3,3,True,纯净,N16
+di_yin_sheng,低音笙,soft,1,8,8,True,柔和 ,O3
+di_yin_sheng,低音笙,soft,2,5,5,True,柔和 ,O4
+di_yin_sheng,低音笙,soft,3,6,6,True,柔和 ,O5
+di_yin_sheng,低音笙,soft,4,5,5,True,柔和 ,O6
+di_yin_sheng,低音笙,soft,5,7,7,True,柔和 ,O7
+di_yin_sheng,低音笙,soft,6,2,2,True,柔和 ,O8
+di_yin_sheng,低音笙,soft,7,2,2,True,柔和 ,O9
+di_yin_sheng,低音笙,soft,8,6,6,True,柔和 ,O10
+di_yin_sheng,低音笙,soft,9,6,6,True,柔和 ,O11
+di_yin_sheng,低音笙,soft,10,7,7,True,柔和 ,O12
+di_yin_sheng,低音笙,soft,11,5,5,True,柔和 ,O13
+di_yin_sheng,低音笙,soft,12,5,5,True,柔和 ,O14
+di_yin_sheng,低音笙,soft,13,4,4,True,柔和 ,O15
+di_yin_sheng,低音笙,soft,14,4,4,True,柔和 ,O16
+di_yin_sheng,低音笙,thin,1,2,2,True,单薄,O3
+di_yin_sheng,低音笙,thin,2,3,3,True,单薄,O4
+di_yin_sheng,低音笙,thin,3,4,4,True,单薄,O5
+di_yin_sheng,低音笙,thin,4,6,6,True,单薄,O6
+di_yin_sheng,低音笙,thin,5,3,3,True,单薄,O7
+di_yin_sheng,低音笙,thin,6,4,4,True,单薄,O8
+di_yin_sheng,低音笙,thin,7,5,5,True,单薄,O9
+di_yin_sheng,低音笙,thin,8,3,3,True,单薄,O10
+di_yin_sheng,低音笙,thin,9,5,5,True,单薄,O11
+di_yin_sheng,低音笙,thin,10,3,3,True,单薄,O12
+di_yin_sheng,低音笙,thin,11,3,3,True,单薄,O13
+di_yin_sheng,低音笙,thin,12,4,4,True,单薄,O14
+di_yin_sheng,低音笙,thin,13,4,4,True,单薄,O15
+di_yin_sheng,低音笙,thin,14,3,3,True,单薄,O16
+di_yin_sheng,低音笙,pure,1,4,4,True,纯净,O3
+di_yin_sheng,低音笙,pure,2,4,4,True,纯净,O4
+di_yin_sheng,低音笙,pure,3,4,4,True,纯净,O5
+di_yin_sheng,低音笙,pure,4,4,4,True,纯净,O6
+di_yin_sheng,低音笙,pure,5,3,3,True,纯净,O7
+di_yin_sheng,低音笙,pure,6,5,5,True,纯净,O8
+di_yin_sheng,低音笙,pure,7,3,3,True,纯净,O9
+di_yin_sheng,低音笙,pure,8,6,6,True,纯净,O10
+di_yin_sheng,低音笙,pure,9,4,4,True,纯净,O11
+di_yin_sheng,低音笙,pure,10,8,8,True,纯净,O12
+di_yin_sheng,低音笙,pure,11,6,6,True,纯净,O13
+di_yin_sheng,低音笙,pure,12,4,4,True,纯净,O14
+di_yin_sheng,低音笙,pure,13,5,5,True,纯净,O15
+di_yin_sheng,低音笙,pure,14,4,4,True,纯净,O16
+gao_yin_suo_na,高音唢呐,soft,1,2,2,True,柔和 ,P3
+gao_yin_suo_na,高音唢呐,soft,2,3,3,True,柔和 ,P4
+gao_yin_suo_na,高音唢呐,soft,3,3,3,True,柔和 ,P5
+gao_yin_suo_na,高音唢呐,soft,4,4,4,True,柔和 ,P6
+gao_yin_suo_na,高音唢呐,soft,5,4,4,True,柔和 ,P7
+gao_yin_suo_na,高音唢呐,soft,6,2,2,True,柔和 ,P8
+gao_yin_suo_na,高音唢呐,soft,7,2,2,True,柔和 ,P9
+gao_yin_suo_na,高音唢呐,soft,8,2,2,True,柔和 ,P10
+gao_yin_suo_na,高音唢呐,soft,9,2,2,True,柔和 ,P11
+gao_yin_suo_na,高音唢呐,soft,10,2,2,True,柔和 ,P12
+gao_yin_suo_na,高音唢呐,soft,11,4,4,True,柔和 ,P13
+gao_yin_suo_na,高音唢呐,soft,12,2,2,True,柔和 ,P14
+gao_yin_suo_na,高音唢呐,soft,13,1,1,True,柔和 ,P15
+gao_yin_suo_na,高音唢呐,soft,14,3,3,True,柔和 ,P16
+gao_yin_suo_na,高音唢呐,thin,1,9,9,True,单薄,P3
+gao_yin_suo_na,高音唢呐,thin,2,8,8,True,单薄,P4
+gao_yin_suo_na,高音唢呐,thin,3,8,8,True,单薄,P5
+gao_yin_suo_na,高音唢呐,thin,4,3,3,True,单薄,P6
+gao_yin_suo_na,高音唢呐,thin,5,7,7,True,单薄,P7
+gao_yin_suo_na,高音唢呐,thin,6,9,9,True,单薄,P8
+gao_yin_suo_na,高音唢呐,thin,7,7,7,True,单薄,P9
+gao_yin_suo_na,高音唢呐,thin,8,6,6,True,单薄,P10
+gao_yin_suo_na,高音唢呐,thin,9,6,6,True,单薄,P11
+gao_yin_suo_na,高音唢呐,thin,10,9,9,True,单薄,P12
+gao_yin_suo_na,高音唢呐,thin,11,8,8,True,单薄,P13
+gao_yin_suo_na,高音唢呐,thin,12,9,9,True,单薄,P14
+gao_yin_suo_na,高音唢呐,thin,13,9,9,True,单薄,P15
+gao_yin_suo_na,高音唢呐,thin,14,7,7,True,单薄,P16
+gao_yin_suo_na,高音唢呐,pure,1,6,6,True,纯净,P3
+gao_yin_suo_na,高音唢呐,pure,2,3,3,True,纯净,P4
+gao_yin_suo_na,高音唢呐,pure,3,3,3,True,纯净,P5
+gao_yin_suo_na,高音唢呐,pure,4,3,3,True,纯净,P6
+gao_yin_suo_na,高音唢呐,pure,5,8,8,True,纯净,P7
+gao_yin_suo_na,高音唢呐,pure,6,4,4,True,纯净,P8
+gao_yin_suo_na,高音唢呐,pure,7,6,6,True,纯净,P9
+gao_yin_suo_na,高音唢呐,pure,8,4,4,True,纯净,P10
+gao_yin_suo_na,高音唢呐,pure,9,,,False,纯净,P11
+gao_yin_suo_na,高音唢呐,pure,10,9,9,True,纯净,P12
+gao_yin_suo_na,高音唢呐,pure,11,9,9,True,纯净,P13
+gao_yin_suo_na,高音唢呐,pure,12,3,3,True,纯净,P14
+gao_yin_suo_na,高音唢呐,pure,13,4,4,True,纯净,P15
+gao_yin_suo_na,高音唢呐,pure,14,4,4,True,纯净,P16
+zhong_yin_suo_na,中音唢呐,soft,1,4,4,True,柔和 ,Q3
+zhong_yin_suo_na,中音唢呐,soft,2,2,2,True,柔和 ,Q4
+zhong_yin_suo_na,中音唢呐,soft,3,2,2,True,柔和 ,Q5
+zhong_yin_suo_na,中音唢呐,soft,4,3,3,True,柔和 ,Q6
+zhong_yin_suo_na,中音唢呐,soft,5,3,3,True,柔和 ,Q7
+zhong_yin_suo_na,中音唢呐,soft,6,2,2,True,柔和 ,Q8
+zhong_yin_suo_na,中音唢呐,soft,7,3,3,True,柔和 ,Q9
+zhong_yin_suo_na,中音唢呐,soft,8,3,3,True,柔和 ,Q10
+zhong_yin_suo_na,中音唢呐,soft,9,3,3,True,柔和 ,Q11
+zhong_yin_suo_na,中音唢呐,soft,10,3,3,True,柔和 ,Q12
+zhong_yin_suo_na,中音唢呐,soft,11,4,4,True,柔和 ,Q13
+zhong_yin_suo_na,中音唢呐,soft,12,1,1,True,柔和 ,Q14
+zhong_yin_suo_na,中音唢呐,soft,13,1,1,True,柔和 ,Q15
+zhong_yin_suo_na,中音唢呐,soft,14,3,3,True,柔和 ,Q16
+zhong_yin_suo_na,中音唢呐,thin,1,8,8,True,单薄,Q3
+zhong_yin_suo_na,中音唢呐,thin,2,4,4,True,单薄,Q4
+zhong_yin_suo_na,中音唢呐,thin,3,7,7,True,单薄,Q5
+zhong_yin_suo_na,中音唢呐,thin,4,4,4,True,单薄,Q6
+zhong_yin_suo_na,中音唢呐,thin,5,6,6,True,单薄,Q7
+zhong_yin_suo_na,中音唢呐,thin,6,9,9,True,单薄,Q8
+zhong_yin_suo_na,中音唢呐,thin,7,5,5,True,单薄,Q9
+zhong_yin_suo_na,中音唢呐,thin,8,6,6,True,单薄,Q10
+zhong_yin_suo_na,中音唢呐,thin,9,4,4,True,单薄,Q11
+zhong_yin_suo_na,中音唢呐,thin,10,9,9,True,单薄,Q12
+zhong_yin_suo_na,中音唢呐,thin,11,6,6,True,单薄,Q13
+zhong_yin_suo_na,中音唢呐,thin,12,7,7,True,单薄,Q14
+zhong_yin_suo_na,中音唢呐,thin,13,7,7,True,单薄,Q15
+zhong_yin_suo_na,中音唢呐,thin,14,6,6,True,单薄,Q16
+zhong_yin_suo_na,中音唢呐,pure,1,4,4,True,纯净,Q3
+zhong_yin_suo_na,中音唢呐,pure,2,4,4,True,纯净,Q4
+zhong_yin_suo_na,中音唢呐,pure,3,4,4,True,纯净,Q5
+zhong_yin_suo_na,中音唢呐,pure,4,2,2,True,纯净,Q6
+zhong_yin_suo_na,中音唢呐,pure,5,7,7,True,纯净,Q7
+zhong_yin_suo_na,中音唢呐,pure,6,4,4,True,纯净,Q8
+zhong_yin_suo_na,中音唢呐,pure,7,5,5,True,纯净,Q9
+zhong_yin_suo_na,中音唢呐,pure,8,6,6,True,纯净,Q10
+zhong_yin_suo_na,中音唢呐,pure,9,7,7,True,纯净,Q11
+zhong_yin_suo_na,中音唢呐,pure,10,9,9,True,纯净,Q12
+zhong_yin_suo_na,中音唢呐,pure,11,8,8,True,纯净,Q13
+zhong_yin_suo_na,中音唢呐,pure,12,2,2,True,纯净,Q14
+zhong_yin_suo_na,中音唢呐,pure,13,4,4,True,纯净,Q15
+zhong_yin_suo_na,中音唢呐,pure,14,3,3,True,纯净,Q16
+ci_zhong_yin_suo_na,次中音唢呐,soft,1,5,5,True,柔和 ,R3
+ci_zhong_yin_suo_na,次中音唢呐,soft,2,1,1,True,柔和 ,R4
+ci_zhong_yin_suo_na,次中音唢呐,soft,3,3,3,True,柔和 ,R5
+ci_zhong_yin_suo_na,次中音唢呐,soft,4,2,2,True,柔和 ,R6
+ci_zhong_yin_suo_na,次中音唢呐,soft,5,2,2,True,柔和 ,R7
+ci_zhong_yin_suo_na,次中音唢呐,soft,6,2,2,True,柔和 ,R8
+ci_zhong_yin_suo_na,次中音唢呐,soft,7,3,3,True,柔和 ,R9
+ci_zhong_yin_suo_na,次中音唢呐,soft,8,2,2,True,柔和 ,R10
+ci_zhong_yin_suo_na,次中音唢呐,soft,9,3,3,True,柔和 ,R11
+ci_zhong_yin_suo_na,次中音唢呐,soft,10,4,4,True,柔和 ,R12
+ci_zhong_yin_suo_na,次中音唢呐,soft,11,2,2,True,柔和 ,R13
+ci_zhong_yin_suo_na,次中音唢呐,soft,12,2,2,True,柔和 ,R14
+ci_zhong_yin_suo_na,次中音唢呐,soft,13,1,1,True,柔和 ,R15
+ci_zhong_yin_suo_na,次中音唢呐,soft,14,4,4,True,柔和 ,R16
+ci_zhong_yin_suo_na,次中音唢呐,thin,1,8,8,True,单薄,R3
+ci_zhong_yin_suo_na,次中音唢呐,thin,2,3,3,True,单薄,R4
+ci_zhong_yin_suo_na,次中音唢呐,thin,3,6,6,True,单薄,R5
+ci_zhong_yin_suo_na,次中音唢呐,thin,4,6,6,True,单薄,R6
+ci_zhong_yin_suo_na,次中音唢呐,thin,5,5,5,True,单薄,R7
+ci_zhong_yin_suo_na,次中音唢呐,thin,6,7,7,True,单薄,R8
+ci_zhong_yin_suo_na,次中音唢呐,thin,7,5,5,True,单薄,R9
+ci_zhong_yin_suo_na,次中音唢呐,thin,8,4,4,True,单薄,R10
+ci_zhong_yin_suo_na,次中音唢呐,thin,9,3,3,True,单薄,R11
+ci_zhong_yin_suo_na,次中音唢呐,thin,10,8,8,True,单薄,R12
+ci_zhong_yin_suo_na,次中音唢呐,thin,11,3,3,True,单薄,R13
+ci_zhong_yin_suo_na,次中音唢呐,thin,12,8,8,True,单薄,R14
+ci_zhong_yin_suo_na,次中音唢呐,thin,13,7,7,True,单薄,R15
+ci_zhong_yin_suo_na,次中音唢呐,thin,14,5,5,True,单薄,R16
+ci_zhong_yin_suo_na,次中音唢呐,pure,1,4,4,True,纯净,R3
+ci_zhong_yin_suo_na,次中音唢呐,pure,2,2,2,True,纯净,R4
+ci_zhong_yin_suo_na,次中音唢呐,pure,3,4,4,True,纯净,R5
+ci_zhong_yin_suo_na,次中音唢呐,pure,4,1,1,True,纯净,R6
+ci_zhong_yin_suo_na,次中音唢呐,pure,5,7,7,True,纯净,R7
+ci_zhong_yin_suo_na,次中音唢呐,pure,6,7,7,True,纯净,R8
+ci_zhong_yin_suo_na,次中音唢呐,pure,7,6,6,True,纯净,R9
+ci_zhong_yin_suo_na,次中音唢呐,pure,8,7,7,True,纯净,R10
+ci_zhong_yin_suo_na,次中音唢呐,pure,9,6,6,True,纯净,R11
+ci_zhong_yin_suo_na,次中音唢呐,pure,10,8,8,True,纯净,R12
+ci_zhong_yin_suo_na,次中音唢呐,pure,11,8,8,True,纯净,R13
+ci_zhong_yin_suo_na,次中音唢呐,pure,12,2,2,True,纯净,R14
+ci_zhong_yin_suo_na,次中音唢呐,pure,13,5,5,True,纯净,R15
+ci_zhong_yin_suo_na,次中音唢呐,pure,14,4,4,True,纯净,R16
+di_yin_suo_na,低音唢呐,soft,1,5,5,True,柔和 ,S3
+di_yin_suo_na,低音唢呐,soft,2,2,2,True,柔和 ,S4
+di_yin_suo_na,低音唢呐,soft,3,2,2,True,柔和 ,S5
+di_yin_suo_na,低音唢呐,soft,4,1,1,True,柔和 ,S6
+di_yin_suo_na,低音唢呐,soft,5,2,2,True,柔和 ,S7
+di_yin_suo_na,低音唢呐,soft,6,3,3,True,柔和 ,S8
+di_yin_suo_na,低音唢呐,soft,7,2,2,True,柔和 ,S9
+di_yin_suo_na,低音唢呐,soft,8,3,3,True,柔和 ,S10
+di_yin_suo_na,低音唢呐,soft,9,5,5,True,柔和 ,S11
+di_yin_suo_na,低音唢呐,soft,10,2,2,True,柔和 ,S12
+di_yin_suo_na,低音唢呐,soft,11,2,2,True,柔和 ,S13
+di_yin_suo_na,低音唢呐,soft,12,2,2,True,柔和 ,S14
+di_yin_suo_na,低音唢呐,soft,13,1,1,True,柔和 ,S15
+di_yin_suo_na,低音唢呐,soft,14,3,3,True,柔和 ,S16
+di_yin_suo_na,低音唢呐,thin,1,5,5,True,单薄,S3
+di_yin_suo_na,低音唢呐,thin,2,2,2,True,单薄,S4
+di_yin_suo_na,低音唢呐,thin,3,4,4,True,单薄,S5
+di_yin_suo_na,低音唢呐,thin,4,7,7,True,单薄,S6
+di_yin_suo_na,低音唢呐,thin,5,4,4,True,单薄,S7
+di_yin_suo_na,低音唢呐,thin,6,1,1,True,单薄,S8
+di_yin_suo_na,低音唢呐,thin,7,4,4,True,单薄,S9
+di_yin_suo_na,低音唢呐,thin,8,3,3,True,单薄,S10
+di_yin_suo_na,低音唢呐,thin,9,5,5,True,单薄,S11
+di_yin_suo_na,低音唢呐,thin,10,7,7,True,单薄,S12
+di_yin_suo_na,低音唢呐,thin,11,3,3,True,单薄,S13
+di_yin_suo_na,低音唢呐,thin,12,7,7,True,单薄,S14
+di_yin_suo_na,低音唢呐,thin,13,1,1,True,单薄,S15
+di_yin_suo_na,低音唢呐,thin,14,3,3,True,单薄,S16
+di_yin_suo_na,低音唢呐,pure,1,4,4,True,纯净,S3
+di_yin_suo_na,低音唢呐,pure,2,4,4,True,纯净,S4
+di_yin_suo_na,低音唢呐,pure,3,2,2,True,纯净,S5
+di_yin_suo_na,低音唢呐,pure,4,1,1,True,纯净,S6
+di_yin_suo_na,低音唢呐,pure,5,5,5,True,纯净,S7
+di_yin_suo_na,低音唢呐,pure,6,7,7,True,纯净,S8
+di_yin_suo_na,低音唢呐,pure,7,4,4,True,纯净,S9
+di_yin_suo_na,低音唢呐,pure,8,8,8,True,纯净,S10
+di_yin_suo_na,低音唢呐,pure,9,5,5,True,纯净,S11
+di_yin_suo_na,低音唢呐,pure,10,4,4,True,纯净,S12
+di_yin_suo_na,低音唢呐,pure,11,7,7,True,纯净,S13
+di_yin_suo_na,低音唢呐,pure,12,2,2,True,纯净,S14
+di_yin_suo_na,低音唢呐,pure,13,3,3,True,纯净,S15
+di_yin_suo_na,低音唢呐,pure,14,7,7,True,纯净,S16
+gao_yin_guan,高音管,soft,1,3,3,True,柔和 ,T3
+gao_yin_guan,高音管,soft,2,1,1,True,柔和 ,T4
+gao_yin_guan,高音管,soft,3,4,4,True,柔和 ,T5
+gao_yin_guan,高音管,soft,4,1,1,True,柔和 ,T6
+gao_yin_guan,高音管,soft,5,2,2,True,柔和 ,T7
+gao_yin_guan,高音管,soft,6,5,5,True,柔和 ,T8
+gao_yin_guan,高音管,soft,7,3,3,True,柔和 ,T9
+gao_yin_guan,高音管,soft,8,1,1,True,柔和 ,T10
+gao_yin_guan,高音管,soft,9,5,5,True,柔和 ,T11
+gao_yin_guan,高音管,soft,10,1,1,True,柔和 ,T12
+gao_yin_guan,高音管,soft,11,3,3,True,柔和 ,T13
+gao_yin_guan,高音管,soft,12,1,1,True,柔和 ,T14
+gao_yin_guan,高音管,soft,13,5,5,True,柔和 ,T15
+gao_yin_guan,高音管,soft,14,3,3,True,柔和 ,T16
+gao_yin_guan,高音管,thin,1,9,9,True,单薄,T3
+gao_yin_guan,高音管,thin,2,6,6,True,单薄,T4
+gao_yin_guan,高音管,thin,3,5,5,True,单薄,T5
+gao_yin_guan,高音管,thin,4,6,6,True,单薄,T6
+gao_yin_guan,高音管,thin,5,6,6,True,单薄,T7
+gao_yin_guan,高音管,thin,6,9,9,True,单薄,T8
+gao_yin_guan,高音管,thin,7,5,5,True,单薄,T9
+gao_yin_guan,高音管,thin,8,3,3,True,单薄,T10
+gao_yin_guan,高音管,thin,9,7,7,True,单薄,T11
+gao_yin_guan,高音管,thin,10,9,9,True,单薄,T12
+gao_yin_guan,高音管,thin,11,7,7,True,单薄,T13
+gao_yin_guan,高音管,thin,12,9,9,True,单薄,T14
+gao_yin_guan,高音管,thin,13,9,9,True,单薄,T15
+gao_yin_guan,高音管,thin,14,5,5,True,单薄,T16
+gao_yin_guan,高音管,pure,1,3,3,True,纯净,T3
+gao_yin_guan,高音管,pure,2,2,2,True,纯净,T4
+gao_yin_guan,高音管,pure,3,2,2,True,纯净,T5
+gao_yin_guan,高音管,pure,4,2,2,True,纯净,T6
+gao_yin_guan,高音管,pure,5,2,2,True,纯净,T7
+gao_yin_guan,高音管,pure,6,3,3,True,纯净,T8
+gao_yin_guan,高音管,pure,7,3,3,True,纯净,T9
+gao_yin_guan,高音管,pure,8,7,7,True,纯净,T10
+gao_yin_guan,高音管,pure,9,4,4,True,纯净,T11
+gao_yin_guan,高音管,pure,10,2,2,True,纯净,T12
+gao_yin_guan,高音管,pure,11,7,7,True,纯净,T13
+gao_yin_guan,高音管,pure,12,3,3,True,纯净,T14
+gao_yin_guan,高音管,pure,13,2,2,True,纯净,T15
+gao_yin_guan,高音管,pure,14,6,6,True,纯净,T16
+zhong_yin_guan,中音管,soft,1,4,4,True,柔和 ,U3
+zhong_yin_guan,中音管,soft,2,5,5,True,柔和 ,U4
+zhong_yin_guan,中音管,soft,3,5,5,True,柔和 ,U5
+zhong_yin_guan,中音管,soft,4,7,7,True,柔和 ,U6
+zhong_yin_guan,中音管,soft,5,5,5,True,柔和 ,U7
+zhong_yin_guan,中音管,soft,6,5,5,True,柔和 ,U8
+zhong_yin_guan,中音管,soft,7,6,6,True,柔和 ,U9
+zhong_yin_guan,中音管,soft,8,7,7,True,柔和 ,U10
+zhong_yin_guan,中音管,soft,9,7,7,True,柔和 ,U11
+zhong_yin_guan,中音管,soft,10,4,4,True,柔和 ,U12
+zhong_yin_guan,中音管,soft,11,7,7,True,柔和 ,U13
+zhong_yin_guan,中音管,soft,12,6,6,True,柔和 ,U14
+zhong_yin_guan,中音管,soft,13,5,5,True,柔和 ,U15
+zhong_yin_guan,中音管,soft,14,7,7,True,柔和 ,U16
+zhong_yin_guan,中音管,thin,1,6,6,True,单薄,U3
+zhong_yin_guan,中音管,thin,2,4,4,True,单薄,U4
+zhong_yin_guan,中音管,thin,3,6,6,True,单薄,U5
+zhong_yin_guan,中音管,thin,4,3,3,True,单薄,U6
+zhong_yin_guan,中音管,thin,5,6,6,True,单薄,U7
+zhong_yin_guan,中音管,thin,6,3,3,True,单薄,U8
+zhong_yin_guan,中音管,thin,7,4,4,True,单薄,U9
+zhong_yin_guan,中音管,thin,8,3,3,True,单薄,U10
+zhong_yin_guan,中音管,thin,9,7,7,True,单薄,U11
+zhong_yin_guan,中音管,thin,10,6,6,True,单薄,U12
+zhong_yin_guan,中音管,thin,11,7,7,True,单薄,U13
+zhong_yin_guan,中音管,thin,12,7,7,True,单薄,U14
+zhong_yin_guan,中音管,thin,13,3,3,True,单薄,U15
+zhong_yin_guan,中音管,thin,14,6,6,True,单薄,U16
+zhong_yin_guan,中音管,pure,1,6,6,True,纯净,U3
+zhong_yin_guan,中音管,pure,2,6,6,True,纯净,U4
+zhong_yin_guan,中音管,pure,3,3,3,True,纯净,U5
+zhong_yin_guan,中音管,pure,4,6,6,True,纯净,U6
+zhong_yin_guan,中音管,pure,5,6,6,True,纯净,U7
+zhong_yin_guan,中音管,pure,6,6,6,True,纯净,U8
+zhong_yin_guan,中音管,pure,7,6,6,True,纯净,U9
+zhong_yin_guan,中音管,pure,8,8,8,True,纯净,U10
+zhong_yin_guan,中音管,pure,9,4,4,True,纯净,U11
+zhong_yin_guan,中音管,pure,10,4,4,True,纯净,U12
+zhong_yin_guan,中音管,pure,11,4,4,True,纯净,U13
+zhong_yin_guan,中音管,pure,12,4,4,True,纯净,U14
+zhong_yin_guan,中音管,pure,13,7,7,True,纯净,U15
+zhong_yin_guan,中音管,pure,14,7,7,True,纯净,U16
+di_yin_guan,低音管,soft,1,5,5,True,柔和 ,V3
+di_yin_guan,低音管,soft,2,4,4,True,柔和 ,V4
+di_yin_guan,低音管,soft,3,6,6,True,柔和 ,V5
+di_yin_guan,低音管,soft,4,1,1,True,柔和 ,V6
+di_yin_guan,低音管,soft,5,5,5,True,柔和 ,V7
+di_yin_guan,低音管,soft,6,5,5,True,柔和 ,V8
+di_yin_guan,低音管,soft,7,4,4,True,柔和 ,V9
+di_yin_guan,低音管,soft,8,5,5,True,柔和 ,V10
+di_yin_guan,低音管,soft,9,5,5,True,柔和 ,V11
+di_yin_guan,低音管,soft,10,5,5,True,柔和 ,V12
+di_yin_guan,低音管,soft,11,7,7,True,柔和 ,V13
+di_yin_guan,低音管,soft,12,6,6,True,柔和 ,V14
+di_yin_guan,低音管,soft,13,2,2,True,柔和 ,V15
+di_yin_guan,低音管,soft,14,6,6,True,柔和 ,V16
+di_yin_guan,低音管,thin,1,4,4,True,单薄,V3
+di_yin_guan,低音管,thin,2,3,3,True,单薄,V4
+di_yin_guan,低音管,thin,3,3,3,True,单薄,V5
+di_yin_guan,低音管,thin,4,6,6,True,单薄,V6
+di_yin_guan,低音管,thin,5,5,5,True,单薄,V7
+di_yin_guan,低音管,thin,6,2,2,True,单薄,V8
+di_yin_guan,低音管,thin,7,5,5,True,单薄,V9
+di_yin_guan,低音管,thin,8,3,3,True,单薄,V10
+di_yin_guan,低音管,thin,9,4,4,True,单薄,V11
+di_yin_guan,低音管,thin,10,4,4,True,单薄,V12
+di_yin_guan,低音管,thin,11,4,4,True,单薄,V13
+di_yin_guan,低音管,thin,12,6,6,True,单薄,V14
+di_yin_guan,低音管,thin,13,2,2,True,单薄,V15
+di_yin_guan,低音管,thin,14,2,2,True,单薄,V16
+di_yin_guan,低音管,pure,1,5,5,True,纯净,V3
+di_yin_guan,低音管,pure,2,4,4,True,纯净,V4
+di_yin_guan,低音管,pure,3,2,2,True,纯净,V5
+di_yin_guan,低音管,pure,4,2,2,True,纯净,V6
+di_yin_guan,低音管,pure,5,7,7,True,纯净,V7
+di_yin_guan,低音管,pure,6,7,7,True,纯净,V8
+di_yin_guan,低音管,pure,7,4,4,True,纯净,V9
+di_yin_guan,低音管,pure,8,7,7,True,纯净,V10
+di_yin_guan,低音管,pure,9,6,6,True,纯净,V11
+di_yin_guan,低音管,pure,10,5,5,True,纯净,V12
+di_yin_guan,低音管,pure,11,6,6,True,纯净,V13
+di_yin_guan,低音管,pure,12,5,5,True,纯净,V14
+di_yin_guan,低音管,pure,13,2,2,True,纯净,V15
+di_yin_guan,低音管,pure,14,8,8,True,纯净,V16
+bei_di_yin_guan,倍低音管,soft,1,5,5,True,柔和 ,W3
+bei_di_yin_guan,倍低音管,soft,2,4,4,True,柔和 ,W4
+bei_di_yin_guan,倍低音管,soft,3,4,4,True,柔和 ,W5
+bei_di_yin_guan,倍低音管,soft,4,1,1,True,柔和 ,W6
+bei_di_yin_guan,倍低音管,soft,5,3,3,True,柔和 ,W7
+bei_di_yin_guan,倍低音管,soft,6,5,5,True,柔和 ,W8
+bei_di_yin_guan,倍低音管,soft,7,4,4,True,柔和 ,W9
+bei_di_yin_guan,倍低音管,soft,8,4,4,True,柔和 ,W10
+bei_di_yin_guan,倍低音管,soft,9,3,3,True,柔和 ,W11
+bei_di_yin_guan,倍低音管,soft,10,4,4,True,柔和 ,W12
+bei_di_yin_guan,倍低音管,soft,11,4,4,True,柔和 ,W13
+bei_di_yin_guan,倍低音管,soft,12,5,5,True,柔和 ,W14
+bei_di_yin_guan,倍低音管,soft,13,5,5,True,柔和 ,W15
+bei_di_yin_guan,倍低音管,soft,14,4,4,True,柔和 ,W16
+bei_di_yin_guan,倍低音管,thin,1,2,2,True,单薄,W3
+bei_di_yin_guan,倍低音管,thin,2,2,2,True,单薄,W4
+bei_di_yin_guan,倍低音管,thin,3,4,4,True,单薄,W5
+bei_di_yin_guan,倍低音管,thin,4,5,5,True,单薄,W6
+bei_di_yin_guan,倍低音管,thin,5,5,5,True,单薄,W7
+bei_di_yin_guan,倍低音管,thin,6,2,2,True,单薄,W8
+bei_di_yin_guan,倍低音管,thin,7,4,4,True,单薄,W9
+bei_di_yin_guan,倍低音管,thin,8,2,2,True,单薄,W10
+bei_di_yin_guan,倍低音管,thin,9,4,4,True,单薄,W11
+bei_di_yin_guan,倍低音管,thin,10,3,3,True,单薄,W12
+bei_di_yin_guan,倍低音管,thin,11,2,2,True,单薄,W13
+bei_di_yin_guan,倍低音管,thin,12,5,5,True,单薄,W14
+bei_di_yin_guan,倍低音管,thin,13,2,2,True,单薄,W15
+bei_di_yin_guan,倍低音管,thin,14,3,3,True,单薄,W16
+bei_di_yin_guan,倍低音管,pure,1,4,4,True,纯净,W3
+bei_di_yin_guan,倍低音管,pure,2,4,4,True,纯净,W4
+bei_di_yin_guan,倍低音管,pure,3,2,2,True,纯净,W5
+bei_di_yin_guan,倍低音管,pure,4,1,1,True,纯净,W6
+bei_di_yin_guan,倍低音管,pure,5,4,4,True,纯净,W7
+bei_di_yin_guan,倍低音管,pure,6,7,7,True,纯净,W8
+bei_di_yin_guan,倍低音管,pure,7,3,3,True,纯净,W9
+bei_di_yin_guan,倍低音管,pure,8,6,6,True,纯净,W10
+bei_di_yin_guan,倍低音管,pure,9,3,3,True,纯净,W11
+bei_di_yin_guan,倍低音管,pure,10,2,2,True,纯净,W12
+bei_di_yin_guan,倍低音管,pure,11,3,3,True,纯净,W13
+bei_di_yin_guan,倍低音管,pure,12,4,4,True,纯净,W14
+bei_di_yin_guan,倍低音管,pure,13,2,2,True,纯净,W15
+bei_di_yin_guan,倍低音管,pure,14,4,4,True,纯净,W16
+ba_wu,巴乌,soft,1,7,7,True,柔和 ,X3
+ba_wu,巴乌,soft,2,5,5,True,柔和 ,X4
+ba_wu,巴乌,soft,3,6,6,True,柔和 ,X5
+ba_wu,巴乌,soft,4,8,8,True,柔和 ,X6
+ba_wu,巴乌,soft,5,9,9,True,柔和 ,X7
+ba_wu,巴乌,soft,6,7,7,True,柔和 ,X8
+ba_wu,巴乌,soft,7,7,7,True,柔和 ,X9
+ba_wu,巴乌,soft,8,6,6,True,柔和 ,X10
+ba_wu,巴乌,soft,9,6,6,True,柔和 ,X11
+ba_wu,巴乌,soft,10,6,6,True,柔和 ,X12
+ba_wu,巴乌,soft,11,6,6,True,柔和 ,X13
+ba_wu,巴乌,soft,12,2,2,True,柔和 ,X14
+ba_wu,巴乌,soft,13,5,5,True,柔和 ,X15
+ba_wu,巴乌,soft,14,5,5,True,柔和 ,X16
+ba_wu,巴乌,thin,1,4,4,True,单薄,X3
+ba_wu,巴乌,thin,2,3,3,True,单薄,X4
+ba_wu,巴乌,thin,3,5,5,True,单薄,X5
+ba_wu,巴乌,thin,4,2,2,True,单薄,X6
+ba_wu,巴乌,thin,5,3,3,True,单薄,X7
+ba_wu,巴乌,thin,6,5,5,True,单薄,X8
+ba_wu,巴乌,thin,7,5,5,True,单薄,X9
+ba_wu,巴乌,thin,8,7,7,True,单薄,X10
+ba_wu,巴乌,thin,9,6,6,True,单薄,X11
+ba_wu,巴乌,thin,10,2,2,True,单薄,X12
+ba_wu,巴乌,thin,11,4,4,True,单薄,X13
+ba_wu,巴乌,thin,12,4,4,True,单薄,X14
+ba_wu,巴乌,thin,13,5,5,True,单薄,X15
+ba_wu,巴乌,thin,14,5,5,True,单薄,X16
+ba_wu,巴乌,pure,1,7,7,True,纯净,X3
+ba_wu,巴乌,pure,2,6,6,True,纯净,X4
+ba_wu,巴乌,pure,3,6,6,True,纯净,X5
+ba_wu,巴乌,pure,4,9,9,True,纯净,X6
+ba_wu,巴乌,pure,5,8,8,True,纯净,X7
+ba_wu,巴乌,pure,6,7,7,True,纯净,X8
+ba_wu,巴乌,pure,7,8,8,True,纯净,X9
+ba_wu,巴乌,pure,8,9,9,True,纯净,X10
+ba_wu,巴乌,pure,9,2,2,True,纯净,X11
+ba_wu,巴乌,pure,10,9,9,True,纯净,X12
+ba_wu,巴乌,pure,11,8,8,True,纯净,X13
+ba_wu,巴乌,pure,12,8,8,True,纯净,X14
+ba_wu,巴乌,pure,13,6,6,True,纯净,X15
+ba_wu,巴乌,pure,14,7,7,True,纯净,X16
+xun,埙,soft,1,5,5,True,柔和 ,Y3
+xun,埙,soft,2,6,6,True,柔和 ,Y4
+xun,埙,soft,3,6,6,True,柔和 ,Y5
+xun,埙,soft,4,6,6,True,柔和 ,Y6
+xun,埙,soft,5,7,7,True,柔和 ,Y7
+xun,埙,soft,6,7,7,True,柔和 ,Y8
+xun,埙,soft,7,7,7,True,柔和 ,Y9
+xun,埙,soft,8,6,6,True,柔和 ,Y10
+xun,埙,soft,9,9,9,True,柔和 ,Y11
+xun,埙,soft,10,7,7,True,柔和 ,Y12
+xun,埙,soft,11,8,8,True,柔和 ,Y13
+xun,埙,soft,12,7,7,True,柔和 ,Y14
+xun,埙,soft,13,8,8,True,柔和 ,Y15
+xun,埙,soft,14,4,4,True,柔和 ,Y16
+xun,埙,thin,1,7,7,True,单薄,Y3
+xun,埙,thin,2,7,7,True,单薄,Y4
+xun,埙,thin,3,4,4,True,单薄,Y5
+xun,埙,thin,4,5,5,True,单薄,Y6
+xun,埙,thin,5,5,5,True,单薄,Y7
+xun,埙,thin,6,2,2,True,单薄,Y8
+xun,埙,thin,7,4,4,True,单薄,Y9
+xun,埙,thin,8,8,8,True,单薄,Y10
+xun,埙,thin,9,4,4,True,单薄,Y11
+xun,埙,thin,10,2,2,True,单薄,Y12
+xun,埙,thin,11,8,8,True,单薄,Y13
+xun,埙,thin,12,3,3,True,单薄,Y14
+xun,埙,thin,13,2,2,True,单薄,Y15
+xun,埙,thin,14,4,4,True,单薄,Y16
+xun,埙,pure,1,6,6,True,纯净,Y3
+xun,埙,pure,2,4,4,True,纯净,Y4
+xun,埙,pure,3,1,1,True,纯净,Y5
+xun,埙,pure,4,4,4,True,纯净,Y6
+xun,埙,pure,5,2,2,True,纯净,Y7
+xun,埙,pure,6,5,5,True,纯净,Y8
+xun,埙,pure,7,4,4,True,纯净,Y9
+xun,埙,pure,8,4,4,True,纯净,Y10
+xun,埙,pure,9,7,7,True,纯净,Y11
+xun,埙,pure,10,2,2,True,纯净,Y12
+xun,埙,pure,11,3,3,True,纯净,Y13
+xun,埙,pure,12,7,7,True,纯净,Y14
+xun,埙,pure,13,4,4,True,纯净,Y15
+xun,埙,pure,14,6,6,True,纯净,Y16
+xiao,箫,soft,1,8,8,True,柔和 ,Z3
+xiao,箫,soft,2,8,8,True,柔和 ,Z4
+xiao,箫,soft,3,7,7,True,柔和 ,Z5
+xiao,箫,soft,4,5,5,True,柔和 ,Z6
+xiao,箫,soft,5,8,8,True,柔和 ,Z7
+xiao,箫,soft,6,7,7,True,柔和 ,Z8
+xiao,箫,soft,7,8,8,True,柔和 ,Z9
+xiao,箫,soft,8,9,9,True,柔和 ,Z10
+xiao,箫,soft,9,8,8,True,柔和 ,Z11
+xiao,箫,soft,10,8,8,True,柔和 ,Z12
+xiao,箫,soft,11,8,8,True,柔和 ,Z13
+xiao,箫,soft,12,8,8,True,柔和 ,Z14
+xiao,箫,soft,13,7,7,True,柔和 ,Z15
+xiao,箫,soft,14,6,6,True,柔和 ,Z16
+xiao,箫,thin,1,3,3,True,单薄,Z3
+xiao,箫,thin,2,4,4,True,单薄,Z4
+xiao,箫,thin,3,7,7,True,单薄,Z5
+xiao,箫,thin,4,6,6,True,单薄,Z6
+xiao,箫,thin,5,6,6,True,单薄,Z7
+xiao,箫,thin,6,2,2,True,单薄,Z8
+xiao,箫,thin,7,3,3,True,单薄,Z9
+xiao,箫,thin,8,6,6,True,单薄,Z10
+xiao,箫,thin,9,5,5,True,单薄,Z11
+xiao,箫,thin,10,2,2,True,单薄,Z12
+xiao,箫,thin,11,5,5,True,单薄,Z13
+xiao,箫,thin,12,4,4,True,单薄,Z14
+xiao,箫,thin,13,2,2,True,单薄,Z15
+xiao,箫,thin,14,7,7,True,单薄,Z16
+xiao,箫,pure,1,7,7,True,纯净,Z3
+xiao,箫,pure,2,7,7,True,纯净,Z4
+xiao,箫,pure,3,7,7,True,纯净,Z5
+xiao,箫,pure,4,5,5,True,纯净,Z6
+xiao,箫,pure,5,4,4,True,纯净,Z7
+xiao,箫,pure,6,6,6,True,纯净,Z8
+xiao,箫,pure,7,7,7,True,纯净,Z9
+xiao,箫,pure,8,8,8,True,纯净,Z10
+xiao,箫,pure,9,8,8,True,纯净,Z11
+xiao,箫,pure,10,3,3,True,纯净,Z12
+xiao,箫,pure,11,7,7,True,纯净,Z13
+xiao,箫,pure,12,8,8,True,纯净,Z14
+xiao,箫,pure,13,5,5,True,纯净,Z15
+xiao,箫,pure,14,5,5,True,纯净,Z16
+liu_qin,柳琴,soft,1,4,4,True,柔和 ,AA3
+liu_qin,柳琴,soft,2,5,5,True,柔和 ,AA4
+liu_qin,柳琴,soft,3,5,5,True,柔和 ,AA5
+liu_qin,柳琴,soft,4,7,7,True,柔和 ,AA6
+liu_qin,柳琴,soft,5,2,2,True,柔和 ,AA7
+liu_qin,柳琴,soft,6,5,5,True,柔和 ,AA8
+liu_qin,柳琴,soft,7,4,4,True,柔和 ,AA9
+liu_qin,柳琴,soft,8,6,6,True,柔和 ,AA10
+liu_qin,柳琴,soft,9,4,4,True,柔和 ,AA11
+liu_qin,柳琴,soft,10,5,5,True,柔和 ,AA12
+liu_qin,柳琴,soft,11,8,8,True,柔和 ,AA13
+liu_qin,柳琴,soft,12,5,5,True,柔和 ,AA14
+liu_qin,柳琴,soft,13,2,2,True,柔和 ,AA15
+liu_qin,柳琴,soft,14,7,7,True,柔和 ,AA16
+liu_qin,柳琴,thin,1,5,5,True,单薄,AA3
+liu_qin,柳琴,thin,2,6,6,True,单薄,AA4
+liu_qin,柳琴,thin,3,8,8,True,单薄,AA5
+liu_qin,柳琴,thin,4,3,3,True,单薄,AA6
+liu_qin,柳琴,thin,5,7,7,True,单薄,AA7
+liu_qin,柳琴,thin,6,7,7,True,单薄,AA8
+liu_qin,柳琴,thin,7,4,4,True,单薄,AA9
+liu_qin,柳琴,thin,8,6,6,True,单薄,AA10
+liu_qin,柳琴,thin,9,3,3,True,单薄,AA11
+liu_qin,柳琴,thin,10,5,5,True,单薄,AA12
+liu_qin,柳琴,thin,11,3,3,True,单薄,AA13
+liu_qin,柳琴,thin,12,7,7,True,单薄,AA14
+liu_qin,柳琴,thin,13,7,7,True,单薄,AA15
+liu_qin,柳琴,thin,14,7,7,True,单薄,AA16
+liu_qin,柳琴,pure,1,5,5,True,纯净,AA3
+liu_qin,柳琴,pure,2,7,7,True,纯净,AA4
+liu_qin,柳琴,pure,3,5,5,True,纯净,AA5
+liu_qin,柳琴,pure,4,5,5,True,纯净,AA6
+liu_qin,柳琴,pure,5,4,4,True,纯净,AA7
+liu_qin,柳琴,pure,6,6,6,True,纯净,AA8
+liu_qin,柳琴,pure,7,7,7,True,纯净,AA9
+liu_qin,柳琴,pure,8,7,7,True,纯净,AA10
+liu_qin,柳琴,pure,9,5,5,True,纯净,AA11
+liu_qin,柳琴,pure,10,2,2,True,纯净,AA12
+liu_qin,柳琴,pure,11,8,8,True,纯净,AA13
+liu_qin,柳琴,pure,12,6,6,True,纯净,AA14
+liu_qin,柳琴,pure,13,6,6,True,纯净,AA15
+liu_qin,柳琴,pure,14,4,4,True,纯净,AA16
+xiao_ruan,小阮,soft,1,4,4,True,柔和 ,AB3
+xiao_ruan,小阮,soft,2,4,4,True,柔和 ,AB4
+xiao_ruan,小阮,soft,3,5,5,True,柔和 ,AB5
+xiao_ruan,小阮,soft,4,6,6,True,柔和 ,AB6
+xiao_ruan,小阮,soft,5,4,4,True,柔和 ,AB7
+xiao_ruan,小阮,soft,6,4,4,True,柔和 ,AB8
+xiao_ruan,小阮,soft,7,7,7,True,柔和 ,AB9
+xiao_ruan,小阮,soft,8,5,5,True,柔和 ,AB10
+xiao_ruan,小阮,soft,9,4,4,True,柔和 ,AB11
+xiao_ruan,小阮,soft,10,6,6,True,柔和 ,AB12
+xiao_ruan,小阮,soft,11,8,8,True,柔和 ,AB13
+xiao_ruan,小阮,soft,12,4,4,True,柔和 ,AB14
+xiao_ruan,小阮,soft,13,3,3,True,柔和 ,AB15
+xiao_ruan,小阮,soft,14,6,6,True,柔和 ,AB16
+xiao_ruan,小阮,thin,1,5,5,True,单薄,AB3
+xiao_ruan,小阮,thin,2,7,7,True,单薄,AB4
+xiao_ruan,小阮,thin,3,6,6,True,单薄,AB5
+xiao_ruan,小阮,thin,4,2,2,True,单薄,AB6
+xiao_ruan,小阮,thin,5,7,7,True,单薄,AB7
+xiao_ruan,小阮,thin,6,7,7,True,单薄,AB8
+xiao_ruan,小阮,thin,7,6,6,True,单薄,AB9
+xiao_ruan,小阮,thin,8,6,6,True,单薄,AB10
+xiao_ruan,小阮,thin,9,3,3,True,单薄,AB11
+xiao_ruan,小阮,thin,10,6,6,True,单薄,AB12
+xiao_ruan,小阮,thin,11,4,4,True,单薄,AB13
+xiao_ruan,小阮,thin,12,7,7,True,单薄,AB14
+xiao_ruan,小阮,thin,13,7,7,True,单薄,AB15
+xiao_ruan,小阮,thin,14,8,8,True,单薄,AB16
+xiao_ruan,小阮,pure,1,3,3,True,纯净,AB3
+xiao_ruan,小阮,pure,2,6,6,True,纯净,AB4
+xiao_ruan,小阮,pure,3,6,6,True,纯净,AB5
+xiao_ruan,小阮,pure,4,7,7,True,纯净,AB6
+xiao_ruan,小阮,pure,5,7,7,True,纯净,AB7
+xiao_ruan,小阮,pure,6,6,6,True,纯净,AB8
+xiao_ruan,小阮,pure,7,8,8,True,纯净,AB9
+xiao_ruan,小阮,pure,8,5,5,True,纯净,AB10
+xiao_ruan,小阮,pure,9,3,3,True,纯净,AB11
+xiao_ruan,小阮,pure,10,8,8,True,纯净,AB12
+xiao_ruan,小阮,pure,11,6,6,True,纯净,AB13
+xiao_ruan,小阮,pure,12,6,6,True,纯净,AB14
+xiao_ruan,小阮,pure,13,6,6,True,纯净,AB15
+xiao_ruan,小阮,pure,14,4,4,True,纯净,AB16
+pi_pa,琵琶,soft,1,4,4,True,柔和 ,AC3
+pi_pa,琵琶,soft,2,5,5,True,柔和 ,AC4
+pi_pa,琵琶,soft,3,4,4,True,柔和 ,AC5
+pi_pa,琵琶,soft,4,3,3,True,柔和 ,AC6
+pi_pa,琵琶,soft,5,3,3,True,柔和 ,AC7
+pi_pa,琵琶,soft,6,6,6,True,柔和 ,AC8
+pi_pa,琵琶,soft,7,6,6,True,柔和 ,AC9
+pi_pa,琵琶,soft,8,4,4,True,柔和 ,AC10
+pi_pa,琵琶,soft,9,5,5,True,柔和 ,AC11
+pi_pa,琵琶,soft,10,4,4,True,柔和 ,AC12
+pi_pa,琵琶,soft,11,6,6,True,柔和 ,AC13
+pi_pa,琵琶,soft,12,2,2,True,柔和 ,AC14
+pi_pa,琵琶,soft,13,3,3,True,柔和 ,AC15
+pi_pa,琵琶,soft,14,3,3,True,柔和 ,AC16
+pi_pa,琵琶,thin,1,6,6,True,单薄,AC3
+pi_pa,琵琶,thin,2,6,6,True,单薄,AC4
+pi_pa,琵琶,thin,3,6,6,True,单薄,AC5
+pi_pa,琵琶,thin,4,6,6,True,单薄,AC6
+pi_pa,琵琶,thin,5,7,7,True,单薄,AC7
+pi_pa,琵琶,thin,6,7,7,True,单薄,AC8
+pi_pa,琵琶,thin,7,6,6,True,单薄,AC9
+pi_pa,琵琶,thin,8,8,8,True,单薄,AC10
+pi_pa,琵琶,thin,9,6,6,True,单薄,AC11
+pi_pa,琵琶,thin,10,6,6,True,单薄,AC12
+pi_pa,琵琶,thin,11,4,4,True,单薄,AC13
+pi_pa,琵琶,thin,12,8,8,True,单薄,AC14
+pi_pa,琵琶,thin,13,7,7,True,单薄,AC15
+pi_pa,琵琶,thin,14,6,6,True,单薄,AC16
+pi_pa,琵琶,pure,1,3,3,True,纯净,AC3
+pi_pa,琵琶,pure,2,6,6,True,纯净,AC4
+pi_pa,琵琶,pure,3,4,4,True,纯净,AC5
+pi_pa,琵琶,pure,4,4,4,True,纯净,AC6
+pi_pa,琵琶,pure,5,6,6,True,纯净,AC7
+pi_pa,琵琶,pure,6,5,5,True,纯净,AC8
+pi_pa,琵琶,pure,7,4,4,True,纯净,AC9
+pi_pa,琵琶,pure,8,6,6,True,纯净,AC10
+pi_pa,琵琶,pure,9,4,4,True,纯净,AC11
+pi_pa,琵琶,pure,10,4,4,True,纯净,AC12
+pi_pa,琵琶,pure,11,8,8,True,纯净,AC13
+pi_pa,琵琶,pure,12,4,4,True,纯净,AC14
+pi_pa,琵琶,pure,13,7,7,True,纯净,AC15
+pi_pa,琵琶,pure,14,3,3,True,纯净,AC16
+yang_qin,扬琴,soft,1,6,6,True,柔和 ,AD3
+yang_qin,扬琴,soft,2,4,4,True,柔和 ,AD4
+yang_qin,扬琴,soft,3,6,6,True,柔和 ,AD5
+yang_qin,扬琴,soft,4,4,4,True,柔和 ,AD6
+yang_qin,扬琴,soft,5,3,3,True,柔和 ,AD7
+yang_qin,扬琴,soft,6,6,6,True,柔和 ,AD8
+yang_qin,扬琴,soft,7,6,6,True,柔和 ,AD9
+yang_qin,扬琴,soft,8,7,7,True,柔和 ,AD10
+yang_qin,扬琴,soft,9,3,3,True,柔和 ,AD11
+yang_qin,扬琴,soft,10,7,7,True,柔和 ,AD12
+yang_qin,扬琴,soft,11,6,6,True,柔和 ,AD13
+yang_qin,扬琴,soft,12,2,2,True,柔和 ,AD14
+yang_qin,扬琴,soft,13,6,6,True,柔和 ,AD15
+yang_qin,扬琴,soft,14,4,4,True,柔和 ,AD16
+yang_qin,扬琴,thin,1,3,3,True,单薄,AD3
+yang_qin,扬琴,thin,2,5,5,True,单薄,AD4
+yang_qin,扬琴,thin,3,5,5,True,单薄,AD5
+yang_qin,扬琴,thin,4,4,4,True,单薄,AD6
+yang_qin,扬琴,thin,5,5,5,True,单薄,AD7
+yang_qin,扬琴,thin,6,6,6,True,单薄,AD8
+yang_qin,扬琴,thin,7,4,4,True,单薄,AD9
+yang_qin,扬琴,thin,8,7,7,True,单薄,AD10
+yang_qin,扬琴,thin,9,2,2,True,单薄,AD11
+yang_qin,扬琴,thin,10,4,4,True,单薄,AD12
+yang_qin,扬琴,thin,11,3,3,True,单薄,AD13
+yang_qin,扬琴,thin,12,6,6,True,单薄,AD14
+yang_qin,扬琴,thin,13,6,6,True,单薄,AD15
+yang_qin,扬琴,thin,14,7,7,True,单薄,AD16
+yang_qin,扬琴,pure,1,3,3,True,纯净,AD3
+yang_qin,扬琴,pure,2,5,5,True,纯净,AD4
+yang_qin,扬琴,pure,3,3,3,True,纯净,AD5
+yang_qin,扬琴,pure,4,5,5,True,纯净,AD6
+yang_qin,扬琴,pure,5,7,7,True,纯净,AD7
+yang_qin,扬琴,pure,6,5,5,True,纯净,AD8
+yang_qin,扬琴,pure,7,5,5,True,纯净,AD9
+yang_qin,扬琴,pure,8,8,8,True,纯净,AD10
+yang_qin,扬琴,pure,9,6,6,True,纯净,AD11
+yang_qin,扬琴,pure,10,6,6,True,纯净,AD12
+yang_qin,扬琴,pure,11,6,6,True,纯净,AD13
+yang_qin,扬琴,pure,12,3,3,True,纯净,AD14
+yang_qin,扬琴,pure,13,7,7,True,纯净,AD15
+yang_qin,扬琴,pure,14,3,3,True,纯净,AD16
+zhong_ruan,中阮,soft,1,7,7,True,柔和 ,AE3
+zhong_ruan,中阮,soft,2,5,5,True,柔和 ,AE4
+zhong_ruan,中阮,soft,3,7,7,True,柔和 ,AE5
+zhong_ruan,中阮,soft,4,3,3,True,柔和 ,AE6
+zhong_ruan,中阮,soft,5,7,7,True,柔和 ,AE7
+zhong_ruan,中阮,soft,6,6,6,True,柔和 ,AE8
+zhong_ruan,中阮,soft,7,3,3,True,柔和 ,AE9
+zhong_ruan,中阮,soft,8,6,6,True,柔和 ,AE10
+zhong_ruan,中阮,soft,9,6,6,True,柔和 ,AE11
+zhong_ruan,中阮,soft,10,7,7,True,柔和 ,AE12
+zhong_ruan,中阮,soft,11,7,7,True,柔和 ,AE13
+zhong_ruan,中阮,soft,12,6,6,True,柔和 ,AE14
+zhong_ruan,中阮,soft,13,6,6,True,柔和 ,AE15
+zhong_ruan,中阮,soft,14,4,4,True,柔和 ,AE16
+zhong_ruan,中阮,thin,1,3,3,True,单薄,AE3
+zhong_ruan,中阮,thin,2,3,3,True,单薄,AE4
+zhong_ruan,中阮,thin,3,3,3,True,单薄,AE5
+zhong_ruan,中阮,thin,4,3,3,True,单薄,AE6
+zhong_ruan,中阮,thin,5,4,4,True,单薄,AE7
+zhong_ruan,中阮,thin,6,3,3,True,单薄,AE8
+zhong_ruan,中阮,thin,7,5,5,True,单薄,AE9
+zhong_ruan,中阮,thin,8,5,5,True,单薄,AE10
+zhong_ruan,中阮,thin,9,2,2,True,单薄,AE11
+zhong_ruan,中阮,thin,10,3,3,True,单薄,AE12
+zhong_ruan,中阮,thin,11,4,4,True,单薄,AE13
+zhong_ruan,中阮,thin,12,5,5,True,单薄,AE14
+zhong_ruan,中阮,thin,13,3,3,True,单薄,AE15
+zhong_ruan,中阮,thin,14,5,5,True,单薄,AE16
+zhong_ruan,中阮,pure,1,5,5,True,纯净,AE3
+zhong_ruan,中阮,pure,2,7,7,True,纯净,AE4
+zhong_ruan,中阮,pure,3,6,6,True,纯净,AE5
+zhong_ruan,中阮,pure,4,4,4,True,纯净,AE6
+zhong_ruan,中阮,pure,5,4,4,True,纯净,AE7
+zhong_ruan,中阮,pure,6,8,8,True,纯净,AE8
+zhong_ruan,中阮,pure,7,4,4,True,纯净,AE9
+zhong_ruan,中阮,pure,8,8,8,True,纯净,AE10
+zhong_ruan,中阮,pure,9,3,3,True,纯净,AE11
+zhong_ruan,中阮,pure,10,4,4,True,纯净,AE12
+zhong_ruan,中阮,pure,11,5,5,True,纯净,AE13
+zhong_ruan,中阮,pure,12,8,8,True,纯净,AE14
+zhong_ruan,中阮,pure,13,6,6,True,纯净,AE15
+zhong_ruan,中阮,pure,14,8,8,True,纯净,AE16
+da_ruan,大阮,soft,1,7,7,True,柔和 ,AF3
+da_ruan,大阮,soft,2,6,6,True,柔和 ,AF4
+da_ruan,大阮,soft,3,8,8,True,柔和 ,AF5
+da_ruan,大阮,soft,4,7,7,True,柔和 ,AF6
+da_ruan,大阮,soft,5,8,8,True,柔和 ,AF7
+da_ruan,大阮,soft,6,8,8,True,柔和 ,AF8
+da_ruan,大阮,soft,7,7,7,True,柔和 ,AF9
+da_ruan,大阮,soft,8,9,9,True,柔和 ,AF10
+da_ruan,大阮,soft,9,4,4,True,柔和 ,AF11
+da_ruan,大阮,soft,10,9,9,True,柔和 ,AF12
+da_ruan,大阮,soft,11,7,7,True,柔和 ,AF13
+da_ruan,大阮,soft,12,8,8,True,柔和 ,AF14
+da_ruan,大阮,soft,13,8,8,True,柔和 ,AF15
+da_ruan,大阮,soft,14,6,6,True,柔和 ,AF16
+da_ruan,大阮,thin,1,2,2,True,单薄,AF3
+da_ruan,大阮,thin,2,5,5,True,单薄,AF4
+da_ruan,大阮,thin,3,3,3,True,单薄,AF5
+da_ruan,大阮,thin,4,1,1,True,单薄,AF6
+da_ruan,大阮,thin,5,2,2,True,单薄,AF7
+da_ruan,大阮,thin,6,4,4,True,单薄,AF8
+da_ruan,大阮,thin,7,2,2,True,单薄,AF9
+da_ruan,大阮,thin,8,4,4,True,单薄,AF10
+da_ruan,大阮,thin,9,3,3,True,单薄,AF11
+da_ruan,大阮,thin,10,1,1,True,单薄,AF12
+da_ruan,大阮,thin,11,3,3,True,单薄,AF13
+da_ruan,大阮,thin,12,2,2,True,单薄,AF14
+da_ruan,大阮,thin,13,4,4,True,单薄,AF15
+da_ruan,大阮,thin,14,4,4,True,单薄,AF16
+da_ruan,大阮,pure,1,8,8,True,纯净,AF3
+da_ruan,大阮,pure,2,8,8,True,纯净,AF4
+da_ruan,大阮,pure,3,4,4,True,纯净,AF5
+da_ruan,大阮,pure,4,6,6,True,纯净,AF6
+da_ruan,大阮,pure,5,8,8,True,纯净,AF7
+da_ruan,大阮,pure,6,7,7,True,纯净,AF8
+da_ruan,大阮,pure,7,8,8,True,纯净,AF9
+da_ruan,大阮,pure,8,9,9,True,纯净,AF10
+da_ruan,大阮,pure,9,2,2,True,纯净,AF11
+da_ruan,大阮,pure,10,7,7,True,纯净,AF12
+da_ruan,大阮,pure,11,8,8,True,纯净,AF13
+da_ruan,大阮,pure,12,8,8,True,纯净,AF14
+da_ruan,大阮,pure,13,5,5,True,纯净,AF15
+da_ruan,大阮,pure,14,6,6,True,纯净,AF16
+gu_zheng,古筝,soft,1,6,6,True,柔和 ,AG3
+gu_zheng,古筝,soft,2,4,4,True,柔和 ,AG4
+gu_zheng,古筝,soft,3,6,6,True,柔和 ,AG5
+gu_zheng,古筝,soft,4,6,6,True,柔和 ,AG6
+gu_zheng,古筝,soft,5,4,4,True,柔和 ,AG7
+gu_zheng,古筝,soft,6,8,8,True,柔和 ,AG8
+gu_zheng,古筝,soft,7,5,5,True,柔和 ,AG9
+gu_zheng,古筝,soft,8,4,4,True,柔和 ,AG10
+gu_zheng,古筝,soft,9,6,6,True,柔和 ,AG11
+gu_zheng,古筝,soft,10,5,5,True,柔和 ,AG12
+gu_zheng,古筝,soft,11,7,7,True,柔和 ,AG13
+gu_zheng,古筝,soft,12,6,6,True,柔和 ,AG14
+gu_zheng,古筝,soft,13,8,8,True,柔和 ,AG15
+gu_zheng,古筝,soft,14,4,4,True,柔和 ,AG16
+gu_zheng,古筝,thin,1,6,6,True,单薄,AG3
+gu_zheng,古筝,thin,2,7,7,True,单薄,AG4
+gu_zheng,古筝,thin,3,6,6,True,单薄,AG5
+gu_zheng,古筝,thin,4,3,3,True,单薄,AG6
+gu_zheng,古筝,thin,5,5,5,True,单薄,AG7
+gu_zheng,古筝,thin,6,6,6,True,单薄,AG8
+gu_zheng,古筝,thin,7,3,3,True,单薄,AG9
+gu_zheng,古筝,thin,8,7,7,True,单薄,AG10
+gu_zheng,古筝,thin,9,3,3,True,单薄,AG11
+gu_zheng,古筝,thin,10,6,6,True,单薄,AG12
+gu_zheng,古筝,thin,11,3,3,True,单薄,AG13
+gu_zheng,古筝,thin,12,7,7,True,单薄,AG14
+gu_zheng,古筝,thin,13,6,6,True,单薄,AG15
+gu_zheng,古筝,thin,14,3,3,True,单薄,AG16
+gu_zheng,古筝,pure,1,4,4,True,纯净,AG3
+gu_zheng,古筝,pure,2,6,6,True,纯净,AG4
+gu_zheng,古筝,pure,3,5,5,True,纯净,AG5
+gu_zheng,古筝,pure,4,7,7,True,纯净,AG6
+gu_zheng,古筝,pure,5,6,6,True,纯净,AG7
+gu_zheng,古筝,pure,6,5,5,True,纯净,AG8
+gu_zheng,古筝,pure,7,8,8,True,纯净,AG9
+gu_zheng,古筝,pure,8,6,6,True,纯净,AG10
+gu_zheng,古筝,pure,9,4,4,True,纯净,AG11
+gu_zheng,古筝,pure,10,7,7,True,纯净,AG12
+gu_zheng,古筝,pure,11,8,8,True,纯净,AG13
+gu_zheng,古筝,pure,12,6,6,True,纯净,AG14
+gu_zheng,古筝,pure,13,6,6,True,纯净,AG15
+gu_zheng,古筝,pure,14,9,9,True,纯净,AG16
+gu_qin,古琴,soft,1,7,7,True,柔和 ,AH3
+gu_qin,古琴,soft,2,6,6,True,柔和 ,AH4
+gu_qin,古琴,soft,3,5,5,True,柔和 ,AH5
+gu_qin,古琴,soft,4,4,4,True,柔和 ,AH6
+gu_qin,古琴,soft,5,3,3,True,柔和 ,AH7
+gu_qin,古琴,soft,6,8,8,True,柔和 ,AH8
+gu_qin,古琴,soft,7,4,4,True,柔和 ,AH9
+gu_qin,古琴,soft,8,3,3,True,柔和 ,AH10
+gu_qin,古琴,soft,9,3,3,True,柔和 ,AH11
+gu_qin,古琴,soft,10,9,9,True,柔和 ,AH12
+gu_qin,古琴,soft,11,7,7,True,柔和 ,AH13
+gu_qin,古琴,soft,12,6,6,True,柔和 ,AH14
+gu_qin,古琴,soft,13,8,8,True,柔和 ,AH15
+gu_qin,古琴,soft,14,2,2,True,柔和 ,AH16
+gu_qin,古琴,thin,1,7,7,True,单薄,AH3
+gu_qin,古琴,thin,2,4,4,True,单薄,AH4
+gu_qin,古琴,thin,3,4,4,True,单薄,AH5
+gu_qin,古琴,thin,4,6,6,True,单薄,AH6
+gu_qin,古琴,thin,5,5,5,True,单薄,AH7
+gu_qin,古琴,thin,6,6,6,True,单薄,AH8
+gu_qin,古琴,thin,7,3,3,True,单薄,AH9
+gu_qin,古琴,thin,8,4,4,True,单薄,AH10
+gu_qin,古琴,thin,9,5,5,True,单薄,AH11
+gu_qin,古琴,thin,10,6,6,True,单薄,AH12
+gu_qin,古琴,thin,11,4,4,True,单薄,AH13
+gu_qin,古琴,thin,12,6,6,True,单薄,AH14
+gu_qin,古琴,thin,13,6,6,True,单薄,AH15
+gu_qin,古琴,thin,14,2,2,True,单薄,AH16
+gu_qin,古琴,pure,1,6,6,True,纯净,AH3
+gu_qin,古琴,pure,2,4,4,True,纯净,AH4
+gu_qin,古琴,pure,3,4,4,True,纯净,AH5
+gu_qin,古琴,pure,4,4,4,True,纯净,AH6
+gu_qin,古琴,pure,5,3,3,True,纯净,AH7
+gu_qin,古琴,pure,6,5,5,True,纯净,AH8
+gu_qin,古琴,pure,7,4,4,True,纯净,AH9
+gu_qin,古琴,pure,8,4,4,True,纯净,AH10
+gu_qin,古琴,pure,9,3,3,True,纯净,AH11
+gu_qin,古琴,pure,10,4,4,True,纯净,AH12
+gu_qin,古琴,pure,11,8,8,True,纯净,AH13
+gu_qin,古琴,pure,12,4,4,True,纯净,AH14
+gu_qin,古琴,pure,13,3,3,True,纯净,AH15
+gu_qin,古琴,pure,14,6,6,True,纯净,AH16
+kong_hou,箜篌,soft,1,4,4,True,柔和 ,AJ3
+kong_hou,箜篌,soft,2,5,5,True,柔和 ,AJ4
+kong_hou,箜篌,soft,3,4,4,True,柔和 ,AJ5
+kong_hou,箜篌,soft,4,2,2,True,柔和 ,AJ6
+kong_hou,箜篌,soft,5,3,3,True,柔和 ,AJ7
+kong_hou,箜篌,soft,6,4,4,True,柔和 ,AJ8
+kong_hou,箜篌,soft,7,3,3,True,柔和 ,AJ9
+kong_hou,箜篌,soft,8,2,2,True,柔和 ,AJ10
+kong_hou,箜篌,soft,9,6,6,True,柔和 ,AJ11
+kong_hou,箜篌,soft,10,4,4,True,柔和 ,AJ12
+kong_hou,箜篌,soft,11,3,3,True,柔和 ,AJ13
+kong_hou,箜篌,soft,12,2,2,True,柔和 ,AJ14
+kong_hou,箜篌,soft,13,2,2,True,柔和 ,AJ15
+kong_hou,箜篌,soft,14,4,4,True,柔和 ,AJ16
+kong_hou,箜篌,thin,1,7,7,True,单薄,AJ3
+kong_hou,箜篌,thin,2,2,2,True,单薄,AJ4
+kong_hou,箜篌,thin,3,6,6,True,单薄,AJ5
+kong_hou,箜篌,thin,4,7,7,True,单薄,AJ6
+kong_hou,箜篌,thin,5,6,6,True,单薄,AJ7
+kong_hou,箜篌,thin,6,7,7,True,单薄,AJ8
+kong_hou,箜篌,thin,7,5,5,True,单薄,AJ9
+kong_hou,箜篌,thin,8,7,7,True,单薄,AJ10
+kong_hou,箜篌,thin,9,7,7,True,单薄,AJ11
+kong_hou,箜篌,thin,10,8,8,True,单薄,AJ12
+kong_hou,箜篌,thin,11,8,8,True,单薄,AJ13
+kong_hou,箜篌,thin,12,8,8,True,单薄,AJ14
+kong_hou,箜篌,thin,13,7,7,True,单薄,AJ15
+kong_hou,箜篌,thin,14,7,7,True,单薄,AJ16
+kong_hou,箜篌,pure,1,3,3,True,纯净,AJ3
+kong_hou,箜篌,pure,2,5,5,True,纯净,AJ4
+kong_hou,箜篌,pure,3,3,3,True,纯净,AJ5
+kong_hou,箜篌,pure,4,2,2,True,纯净,AJ6
+kong_hou,箜篌,pure,5,1,1,True,纯净,AJ7
+kong_hou,箜篌,pure,6,4,4,True,纯净,AJ8
+kong_hou,箜篌,pure,7,2,2,True,纯净,AJ9
+kong_hou,箜篌,pure,8,4,4,True,纯净,AJ10
+kong_hou,箜篌,pure,9,4,4,True,纯净,AJ11
+kong_hou,箜篌,pure,10,1,1,True,纯净,AJ12
+kong_hou,箜篌,pure,11,2,2,True,纯净,AJ13
+kong_hou,箜篌,pure,12,2,2,True,纯净,AJ14
+kong_hou,箜篌,pure,13,2,2,True,纯净,AJ15
+kong_hou,箜篌,pure,14,8,8,True,纯净,AJ16
+san_xian,三弦,soft,1,8,8,True,柔和 ,AI3
+san_xian,三弦,soft,2,8,8,True,柔和 ,AI4
+san_xian,三弦,soft,3,9,9,True,柔和 ,AI5
+san_xian,三弦,soft,4,8,8,True,柔和 ,AI6
+san_xian,三弦,soft,5,4,4,True,柔和 ,AI7
+san_xian,三弦,soft,6,8,8,True,柔和 ,AI8
+san_xian,三弦,soft,7,6,6,True,柔和 ,AI9
+san_xian,三弦,soft,8,8,8,True,柔和 ,AI10
+san_xian,三弦,soft,9,8,8,True,柔和 ,AI11
+san_xian,三弦,soft,10,9,9,True,柔和 ,AI12
+san_xian,三弦,soft,11,8,8,True,柔和 ,AI13
+san_xian,三弦,soft,12,8,8,True,柔和 ,AI14
+san_xian,三弦,soft,13,8,8,True,柔和 ,AI15
+san_xian,三弦,soft,14,6,6,True,柔和 ,AI16
+san_xian,三弦,thin,1,2,2,True,单薄,AI3
+san_xian,三弦,thin,2,1,1,True,单薄,AI4
+san_xian,三弦,thin,3,3,3,True,单薄,AI5
+san_xian,三弦,thin,4,6,6,True,单薄,AI6
+san_xian,三弦,thin,5,3,3,True,单薄,AI7
+san_xian,三弦,thin,6,4,4,True,单薄,AI8
+san_xian,三弦,thin,7,2,2,True,单薄,AI9
+san_xian,三弦,thin,8,3,3,True,单薄,AI10
+san_xian,三弦,thin,9,4,4,True,单薄,AI11
+san_xian,三弦,thin,10,4,4,True,单薄,AI12
+san_xian,三弦,thin,11,3,3,True,单薄,AI13
+san_xian,三弦,thin,12,2,2,True,单薄,AI14
+san_xian,三弦,thin,13,4,4,True,单薄,AI15
+san_xian,三弦,thin,14,6,6,True,单薄,AI16
+san_xian,三弦,pure,1,8,8,True,纯净,AI3
+san_xian,三弦,pure,2,8,8,True,纯净,AI4
+san_xian,三弦,pure,3,4,4,True,纯净,AI5
+san_xian,三弦,pure,4,9,9,True,纯净,AI6
+san_xian,三弦,pure,5,5,5,True,纯净,AI7
+san_xian,三弦,pure,6,5,5,True,纯净,AI8
+san_xian,三弦,pure,7,7,7,True,纯净,AI9
+san_xian,三弦,pure,8,9,9,True,纯净,AI10
+san_xian,三弦,pure,9,4,4,True,纯净,AI11
+san_xian,三弦,pure,10,1,1,True,纯净,AI12
+san_xian,三弦,pure,11,7,7,True,纯净,AI13
+san_xian,三弦,pure,12,9,9,True,纯净,AI14
+san_xian,三弦,pure,13,5,5,True,纯净,AI15
+san_xian,三弦,pure,14,8,8,True,纯净,AI16
+yun_luo,云锣,soft,1,2,2,True,柔和 ,AK3
+yun_luo,云锣,soft,2,4,4,True,柔和 ,AK4
+yun_luo,云锣,soft,3,4,4,True,柔和 ,AK5
+yun_luo,云锣,soft,4,5,5,True,柔和 ,AK6
+yun_luo,云锣,soft,5,5,5,True,柔和 ,AK7
+yun_luo,云锣,soft,6,5,5,True,柔和 ,AK8
+yun_luo,云锣,soft,7,5,5,True,柔和 ,AK9
+yun_luo,云锣,soft,8,2,2,True,柔和 ,AK10
+yun_luo,云锣,soft,9,4,4,True,柔和 ,AK11
+yun_luo,云锣,soft,10,1,1,True,柔和 ,AK12
+yun_luo,云锣,soft,11,4,4,True,柔和 ,AK13
+yun_luo,云锣,soft,12,5,5,True,柔和 ,AK14
+yun_luo,云锣,soft,13,5,5,True,柔和 ,AK15
+yun_luo,云锣,soft,14,3,3,True,柔和 ,AK16
+yun_luo,云锣,thin,1,9,9,True,单薄,AK3
+yun_luo,云锣,thin,2,8,8,True,单薄,AK4
+yun_luo,云锣,thin,3,9,9,True,单薄,AK5
+yun_luo,云锣,thin,4,7,7,True,单薄,AK6
+yun_luo,云锣,thin,5,6,6,True,单薄,AK7
+yun_luo,云锣,thin,6,7,7,True,单薄,AK8
+yun_luo,云锣,thin,7,4,4,True,单薄,AK9
+yun_luo,云锣,thin,8,6,6,True,单薄,AK10
+yun_luo,云锣,thin,9,8,8,True,单薄,AK11
+yun_luo,云锣,thin,10,9,9,True,单薄,AK12
+yun_luo,云锣,thin,11,8,8,True,单薄,AK13
+yun_luo,云锣,thin,12,7,7,True,单薄,AK14
+yun_luo,云锣,thin,13,7,7,True,单薄,AK15
+yun_luo,云锣,thin,14,8,8,True,单薄,AK16
+yun_luo,云锣,pure,1,8,8,True,纯净,AK3
+yun_luo,云锣,pure,2,4,4,True,纯净,AK4
+yun_luo,云锣,pure,3,8,8,True,纯净,AK5
+yun_luo,云锣,pure,4,8,8,True,纯净,AK6
+yun_luo,云锣,pure,5,4,4,True,纯净,AK7
+yun_luo,云锣,pure,6,6,6,True,纯净,AK8
+yun_luo,云锣,pure,7,4,4,True,纯净,AK9
+yun_luo,云锣,pure,8,3,3,True,纯净,AK10
+yun_luo,云锣,pure,9,8,8,True,纯净,AK11
+yun_luo,云锣,pure,10,1,1,True,纯净,AK12
+yun_luo,云锣,pure,11,3,3,True,纯净,AK13
+yun_luo,云锣,pure,12,9,9,True,纯净,AK14
+yun_luo,云锣,pure,13,2,2,True,纯净,AK15
+yun_luo,云锣,pure,14,4,4,True,纯净,AK16
+bian_zhong,编钟,soft,1,3,3,True,柔和 ,AL3
+bian_zhong,编钟,soft,2,7,7,True,柔和 ,AL4
+bian_zhong,编钟,soft,3,3,3,True,柔和 ,AL5
+bian_zhong,编钟,soft,4,3,3,True,柔和 ,AL6
+bian_zhong,编钟,soft,5,8,8,True,柔和 ,AL7
+bian_zhong,编钟,soft,6,5,5,True,柔和 ,AL8
+bian_zhong,编钟,soft,7,6,6,True,柔和 ,AL9
+bian_zhong,编钟,soft,8,4,4,True,柔和 ,AL10
+bian_zhong,编钟,soft,9,7,7,True,柔和 ,AL11
+bian_zhong,编钟,soft,10,2,2,True,柔和 ,AL12
+bian_zhong,编钟,soft,11,5,5,True,柔和 ,AL13
+bian_zhong,编钟,soft,12,6,6,True,柔和 ,AL14
+bian_zhong,编钟,soft,13,4,4,True,柔和 ,AL15
+bian_zhong,编钟,soft,14,3,3,True,柔和 ,AL16
+bian_zhong,编钟,thin,1,7,7,True,单薄,AL3
+bian_zhong,编钟,thin,2,3,3,True,单薄,AL4
+bian_zhong,编钟,thin,3,4,4,True,单薄,AL5
+bian_zhong,编钟,thin,4,8,8,True,单薄,AL6
+bian_zhong,编钟,thin,5,7,7,True,单薄,AL7
+bian_zhong,编钟,thin,6,3,3,True,单薄,AL8
+bian_zhong,编钟,thin,7,3,3,True,单薄,AL9
+bian_zhong,编钟,thin,8,5,5,True,单薄,AL10
+bian_zhong,编钟,thin,9,4,4,True,单薄,AL11
+bian_zhong,编钟,thin,10,9,9,True,单薄,AL12
+bian_zhong,编钟,thin,11,7,7,True,单薄,AL13
+bian_zhong,编钟,thin,12,4,4,True,单薄,AL14
+bian_zhong,编钟,thin,13,3,3,True,单薄,AL15
+bian_zhong,编钟,thin,14,9,9,True,单薄,AL16
+bian_zhong,编钟,pure,1,8,8,True,纯净,AL3
+bian_zhong,编钟,pure,2,7,7,True,纯净,AL4
+bian_zhong,编钟,pure,3,3,3,True,纯净,AL5
+bian_zhong,编钟,pure,4,7,7,True,纯净,AL6
+bian_zhong,编钟,pure,5,4,4,True,纯净,AL7
+bian_zhong,编钟,pure,6,7,7,True,纯净,AL8
+bian_zhong,编钟,pure,7,5,5,True,纯净,AL9
+bian_zhong,编钟,pure,8,4,4,True,纯净,AL10
+bian_zhong,编钟,pure,9,7,7,True,纯净,AL11
+bian_zhong,编钟,pure,10,1,1,True,纯净,AL12
+bian_zhong,编钟,pure,11,6,6,True,纯净,AL13
+bian_zhong,编钟,pure,12,9,9,True,纯净,AL14
+bian_zhong,编钟,pure,13,2,2,True,纯净,AL15
+bian_zhong,编钟,pure,14,8,8,True,纯净,AL16

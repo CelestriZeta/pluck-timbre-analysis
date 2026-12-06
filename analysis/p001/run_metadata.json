@@ -1,0 +1,29 @@
+{
+  "analysis_date": "2026-12-02",
+  "seed": 20261202,
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.0"
+  },
+  "bootstrap_cluster": "instrument code",
+  "bootstrap_draws": 2000,
+  "association_multiple_tests": 126,
+  "p_method": "CR1 cluster robust rank regression, t(df=G-1), approximate with 23 clusters",
+  "alpha_grid": [
+    0.1,
+    1,
+    10,
+    100,
+    1000
+  ],
+  "inner_folds": 4,
+  "limitations": [
+    "single listener",
+    "not preregistered",
+    "metadata human review pending",
+    "code is not an instrument-instance or performer ID",
+    "no independent external validation"
+  ]
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>三维音色分析</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="top-inner">
+    <a class="brand" href="/" aria-label="音色分析首页"><span class="brand-mark"><i></i><i></i><i></i><i></i><i></i></span><strong>音色分析</strong></a>
+    <div class="header-actions"><span class="local-label"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>仅在本机处理</span><button class="text-button" id="researchButton">研究说明</button></div>
+  </div></header>
+  <main>
+    <div class="page-title"><div><p class="eyebrow">音频分析工作台</p><h1>三维音色分析</h1><p class="subtitle">让声音的形状、频谱和音色线索一起呈现。</p></div><button id="exportButton" class="button outline" disabled><svg viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 16v4h16v-4"/></svg>导出分析</button></div>
+
+    <section class="upload-panel" id="dropzone" aria-label="选择音频文件">
+      <div class="upload-symbol"><svg viewBox="0 0 24 24"><path d="M12 16V4m-4 4 4-4 4 4M4 15v5h16v-5"/></svg></div>
+      <div class="upload-copy"><h2 id="fileName">选择一段声音，开始分析</h2><p id="fileMeta">拖入音频，或选择文件。建议使用单次拨弦的 WAV 录音。</p><p class="format-note" id="formatNote">支持 WAV，以及浏览器可解码的 MP3、FLAC、M4A 等格式。</p></div>
+      <div class="upload-actions"><button class="button primary" id="chooseButton">选择音频</button><button class="button quiet" id="exampleButton" title="随机选择研究单音，连续点击不重复上一个">随机示例</button></div>
+      <input id="fileInput" type="file" accept="audio/*,.wav,.mp3,.flac,.ogg,.m4a,.aac" hidden>
+    </section>
+    <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+
+    <section class="panel wave-panel">
+      <div class="panel-heading"><div class="heading-line"><h2>波形与分析片段</h2><span class="small-label" id="selectionLabel">选择一段单次发声</span></div><div class="wave-tools"><button class="play-button" id="playButton" disabled aria-label="播放所选片段"><svg viewBox="0 0 24 24"><path id="playIcon" d="m9 5 11 7-11 7z"/></svg></button><span class="time-display" id="playTime">00:00.00</span><button class="text-button" id="resetButton" disabled>重置片段</button></div></div>
+      <div class="wave-wrap"><canvas id="waveCanvas" aria-label="音频波形，可拖动选择分析片段"></canvas><div class="canvas-empty" id="waveEmpty"><svg viewBox="0 0 80 32"><path d="M0 16h12l3-6 4 16 5-23 5 28 5-18 5 8 4-5h37"/></svg><span>载入音频后，可在波形上拖动选择片段</span></div></div>
+      <div class="selection-controls">
+        <div class="range-controls"><label>开始 <span class="number-input"><input id="startInput" type="number" value="0.000" min="0" step="0.001" disabled><span>秒</span></span></label><label>结束 <span class="number-input"><input id="endInput" type="number" value="0.000" min="0" step="0.001" disabled><span>秒</span></span></label><label class="onset-select">起音 <select id="onsetMode" disabled><option value="auto">自动定位</option><option value="manual">手动设置</option></select></label><label id="manualOnsetLabel" hidden><span class="number-input"><input id="manualOnset" type="number" value="0.035" step="0.001" min="0"><span>秒</span></span></label></div>
+        <button class="button primary analyze-button" id="analyzeButton" disabled><svg viewBox="0 0 24 24"><path d="M4 18V9m5 9V4m5 14v-7m5 7V7"/></svg><span>分析所选片段</span></button>
+      </div>
+      <p class="hint">拖动波形选择片段，单击可定位播放。建议保留起音前约 35 毫秒，片段内只包含一次发声。</p>
+      <audio id="audioPlayer" preload="metadata"></audio>
+    </section>
+
+    <div class="section-title"><div><h2>三种主观音色</h2><p>每种属性分别展示，不合成总分。</p></div><span class="model-caption">个人模型参考 · 1–7 分</span></div>
+    <section class="attribute-grid" id="attributeGrid" aria-label="三种音色属性">
+      <article class="attribute-card brightness" data-attribute="brightness"><div class="attribute-header"><span class="attribute-symbol">☀</span><h3>明亮度</h3><span class="evidence-tag">研究线索</span></div><div class="score-row"><strong class="score-value">—</strong><span class="score-unit">/ 7</span><span class="score-word">等待分析</span></div><div class="score-track"><span></span><i></i></div><div class="score-endpoints"><span>暗淡</span><span>明亮</span></div><p class="attribute-summary">关注频带分布与起音高频的变化。</p><div class="parameter-list"><div class="placeholder-parameter">起音高频变化<span>—</span></div><div class="placeholder-parameter">1–2 kHz相对能量<span>—</span></div><div class="placeholder-parameter">过零率<span>—</span></div></div><details class="parameter-details"><summary>参数含义与研究关联</summary><div></div></details><p class="score-note">参考模型留乐器误差约 0.81 分</p></article>
+      <article class="attribute-card softness" data-attribute="softness"><div class="attribute-header"><span class="attribute-symbol">∿</span><h3>柔和度</h3><span class="evidence-tag">研究线索</span></div><div class="score-row"><strong class="score-value">—</strong><span class="score-unit">/ 7</span><span class="score-word">等待分析</span></div><div class="score-track"><span></span><i></i></div><div class="score-endpoints"><span>不柔和</span><span>柔和</span></div><p class="attribute-summary">关注低频支撑、谱形过渡与能量尖峰。</p><div class="parameter-list"><div class="placeholder-parameter">低频支撑缺失量<span>—</span></div><div class="placeholder-parameter">起音到音体谱形差异<span>—</span></div><div class="placeholder-parameter">波形能量集中度<span>—</span></div></div><details class="parameter-details"><summary>参数含义与研究关联</summary><div></div></details><p class="score-note">参考模型留乐器误差约 1.13 分</p></article>
+      <article class="attribute-card thinness" data-attribute="thinness"><div class="attribute-header"><span class="attribute-symbol">≋</span><h3>单薄度</h3><span class="evidence-tag exploratory">探索性</span></div><div class="score-row"><strong class="score-value">—</strong><span class="score-unit">/ 7</span><span class="score-word">等待分析</span></div><div class="score-track"><span></span><i></i></div><div class="score-endpoints"><span>厚实</span><span>单薄</span></div><p class="attribute-summary">关注谐波分布与低频持续，证据仍有限。</p><div class="parameter-list"><div class="placeholder-parameter">谐波下降斜率<span>—</span></div><div class="placeholder-parameter">低频支撑持续量<span>—</span></div><div class="placeholder-parameter">1–2 kHz相对能量<span>—</span></div></div><details class="parameter-details"><summary>参数含义与研究关联</summary><div></div></details><p class="score-note">音高影响较大，参考模型误差约 0.84 分</p></article>
+    </section>
+    <p class="model-footnote">参考分来自已保存的 P001 综合模型；主要参数用于展示研究线索。模型误差不是当前声音的置信区间。</p>
+
+    <section class="chart-grid">
+      <article class="panel"><div class="panel-heading"><div><h2>频谱图</h2><p class="panel-subtitle">声音的能量如何随时间、频率变化</p></div><div class="color-key"><span>弱</span><i></i><span>强</span></div></div><div class="plot-wrap"><canvas id="spectrogramCanvas" aria-label="时频能量图"></canvas><span class="plot-empty">分析后显示频谱图</span></div></article>
+      <article class="panel"><div class="panel-heading"><div><h2>频谱分布</h2><p class="panel-subtitle">比较起音与音体的谱形</p></div><div class="segmented" id="spectrumMode"><button data-mode="phases" class="active" aria-pressed="true">阶段对比</button><button data-mode="all" aria-pressed="false">整体</button></div></div><div class="spectrum-legend"><span class="legend-early">起音 0–50 ms</span><span class="legend-body">音体 80–200 ms</span><span class="legend-band">1–2 kHz</span></div><div class="plot-wrap"><canvas id="spectrumCanvas" aria-label="归一化功率频谱"></canvas><span class="plot-empty">分析后显示频谱分布</span></div></article>
+    </section>
+    <section class="panel diagnostics" id="diagnostics" hidden><div><h2>片段信息</h2><div id="diagnosticValues" class="diagnostic-values"></div></div><p>参数相对位置使用184条研究声音作参照，不代表评分或优劣。</p></section>
+    <footer><span>单次拨弦音色研究工具</span><span>184 条研究声音 · 23 个乐器代码 · 1 位听者</span></footer>
+  </main>
+  <dialog id="researchDialog"><div class="dialog-heading"><h2>这份分析如何理解</h2><button class="close-button" data-close="researchDialog" aria-label="关闭研究说明">×</button></div><div class="dialog-body"><h3>三个独立属性</h3><p>明亮度、柔和度、单薄度分别显示，不计算音色总分，也不评价演奏好坏或个人偏好。</p><h3>研究范围</h3><p>参考数据为P001一位听者对184条单次拨弦声音的1–7分评分，覆盖23个乐器代码。最适合约0.5–6秒、起音完整、尾音自然的单音；不适合把乐曲、复音和多次发声直接当作单音评分。</p><h3>参数与参考评分</h3><p>卡片参数来自两轮研究中的主要线索，相关方向是统计联系，不是因果保证。参考评分使用已保存的传统Ridge综合模型，包含19项声学与控制输入及缺失指示，并不只将卡片上三项简单相加。</p><p>未见乐器的平均绝对误差约为：明亮度0.81分、柔和度1.13分、单薄度0.84分。这些平均误差不是当前声音的置信区间。单薄度的独立声学证据有限，保留为探索性参考。</p><h3>图像与相对位置</h3><p>波形用于检查发声和截取片段；频谱图展示能量随时间的变化；阶段频谱先按总功率归一化，适合比较谱形。参数条表示当前数值在研究样本中的分位，不是新的评分。</p><h3>输入与隐私</h3><p>上传内容仅发送到本机回环服务，在内存中计算，不保存音频。WAV可直接分析；其他格式由浏览器解码为WAV后分析。分析前采用与研究一致的响度处理，原文件与试听音频保持不变。</p><p class="source-note">示例声音来自CTIS研究派生材料；来源与许可说明保存在软件research目录。所有研究特征实现及模型均随软件冻结保存。</p></div></dialog>
+  <dialog id="exportDialog"><div class="dialog-heading"><h2>导出当前分析</h2><button class="close-button" data-close="exportDialog" aria-label="关闭导出">×</button></div><div class="dialog-body"><p>包含所选片段、三个参考分、主要参数和适用提示，不包含原始音频。</p><div class="export-options"><button class="button primary" id="exportJson">完整结果 JSON</button><button class="button outline" id="exportCsv">主要参数 CSV</button></div></div></dialog>
+</body>
+</html>

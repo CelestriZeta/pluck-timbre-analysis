@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "browser": "Microsoft Edge headless",
+  "repeat_min_distance": 16,
+  "participant_schedules_checked": 300,
+  "checks": [
+    "blank scores",
+    "actual playback gate",
+    "seek bypass blocked",
+    "score save",
+    "resume",
+    "CSV formula escape",
+    "JSON restore",
+    "mobile width",
+    "review persistence"
+  ],
+  "note": "Functional tests do not constitute human listening review"
+}

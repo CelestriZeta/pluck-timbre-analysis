@@ -1,0 +1,40 @@
+{
+  "source_files": 295,
+  "proposed_events": 2801,
+  "eligible_events": 1414,
+  "eligible_by_code": {
+    "T0006": 23,
+    "T0007": 33,
+    "T0081": 54,
+    "T0082": 135,
+    "T0083": 62,
+    "T0111": 55,
+    "T0116": 50,
+    "T0159": 36,
+    "T0171": 40,
+    "T0238": 133,
+    "T0254": 28,
+    "T0255": 36,
+    "T0260": 58,
+    "T0261": 128,
+    "T0262": 105,
+    "T0289": 50,
+    "T0300": 40,
+    "T0301": 9,
+    "T0302": 51,
+    "T0317": 1,
+    "T0318": 70,
+    "T0319": 77,
+    "T0320": 65,
+    "T0323": 75
+  },
+  "rejection_counts": {
+    "pitch_instability_or_octave_ambiguity": 110,
+    "next_attack_too_close": 719,
+    "previous_sound_or_background": 1045,
+    "tail_not_decayed_before_boundary": 922,
+    "low_envelope_snr": 876,
+    "instrument_excitation_requires_content_review": 82,
+    "low_periodicity_or_unpitched": 8
+  }
+}

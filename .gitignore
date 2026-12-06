@@ -1,0 +1,45 @@
+data/ctis_plucked/audio/
+__pycache__/
+*.pyc
+tmp/
+.venv/
+.pytest_cache/
+data/evaluation/*.wav
+data/evaluation/instrument_timbre/*.arrow
+data/evaluation/instrument_timbre/audio/
+data/annotation_brightness_softness_thinness_v1/**/audio/
+data/annotation_brightness_softness_thinness_v1/*.zip
+
+# Local references, research plans and bibliography records
+/literature/
+
+# Research reports: text, layout sources, figures and compilation outputs
+/analysis/reports/
+/analysis/**/*研究说明.md
+/analysis/**/研究结果与指标定义.md
+/analysis/**/*.pdf
+/analysis/**/*.doc
+/analysis/**/*.docx
+/analysis/**/*.tex
+/analysis/**/*.bib
+/analysis/**/*.png
+/analysis/**/*.svg
+/analysis/**/*.aux
+/analysis/**/*.log
+/analysis/**/*.out
+/analysis/**/*.toc
+/analysis/**/*.lof
+/analysis/**/*.lot
+/analysis/**/*.synctex.gz
+/analysis/**/*.xdv
+/analysis/**/*.fls
+/analysis/**/*.fdb_latexmk
+
+# Dedicated report generators are local report materials
+/scripts/report_*.py
+/scripts/research_narrative.py
+
+# Original acoustic measurement reports used as local reference documents
+/data/evaluation/*.doc
+/data/evaluation/*.docx
+/data/evaluation/*.pdf

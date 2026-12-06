@@ -1,0 +1,13 @@
+﻿word,scheme,comparison,delta_mae_positive_better,conditional_code_bootstrap_low,conditional_code_bootstrap_high,caveat
+brightness,condition_group_5fold,candidate_increment,0.037583078431211746,-0.0004379754299373032,0.07756446826782287,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+brightness,condition_group_5fold,traditional_over_controls,0.08904002095805329,-0.0032201360134757064,0.16829646552540234,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+brightness,leave_code_out,candidate_increment,0.004701834517621421,-0.03243601148069662,0.03849354763874742,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+brightness,leave_code_out,traditional_over_controls,0.0725139410838752,-0.021196968473978037,0.1638184088361294,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+softness,condition_group_5fold,candidate_increment,0.027408424884340674,-0.012657154441669071,0.06742940658757778,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+softness,condition_group_5fold,traditional_over_controls,0.12741238652099235,0.005535710427150721,0.24012192096677862,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+softness,leave_code_out,candidate_increment,-0.0006581970322949498,-0.03592868163443935,0.03188891617282652,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+softness,leave_code_out,traditional_over_controls,0.1308720018131924,-0.019645318046719675,0.2587389204111277,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+thinness,condition_group_5fold,candidate_increment,-0.0046798989450456685,-0.02971555979845547,0.02119222955192591,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+thinness,condition_group_5fold,traditional_over_controls,-0.013514600596291981,-0.08034682285471906,0.04760184272981799,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+thinness,leave_code_out,candidate_increment,0.016475154910069748,-0.02424883017399425,0.055264536937249774,Fixed OOF predictions; no refitting; descriptive uncertainty only.
+thinness,leave_code_out,traditional_over_controls,-0.04062782798724994,-0.12315837930967463,0.0315137926191176,Fixed OOF predictions; no refitting; descriptive uncertainty only.

@@ -1,0 +1,34 @@
+{
+  "settings": {
+    "sample_rate": 22050,
+    "hop": 220,
+    "spectral_window": 1024,
+    "attack_window": 512,
+    "harmonic_window": 4096,
+    "min_f0": 45.0,
+    "max_f0": 1400.0,
+    "voiced_threshold": 0.5,
+    "gate_db": -45.0,
+    "high_band_hz": 3000.0,
+    "upper_hz": 10000.0,
+    "early_s": 0.05,
+    "body_start_s": 0.08,
+    "body_end_s": 0.2,
+    "persistence_s": 0.1
+  },
+  "candidate_groups": {
+    "soft": [
+      "soft_attack_balance",
+      "soft_spectral_transport"
+    ],
+    "thin": [
+      "thin_low_support_deficit",
+      "thin_low_support_drop"
+    ],
+    "pure": [
+      "pure_persistent_harmonicity",
+      "pure_shape_stability"
+    ]
+  },
+  "status": "Exploratory candidates; novelty and perceptual validity are not established."
+}

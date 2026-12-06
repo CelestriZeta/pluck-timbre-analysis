@@ -1,0 +1,48 @@
+{
+  "date_local": "2026-12-06",
+  "timezone": "Asia/Shanghai",
+  "portable_release": {
+    "date_local": "2026-12-06",
+    "default_launcher": "启动分析器.bat starts portable/TimbreAnalyzerWebView2/TimbreAnalyzer.exe; no Python lookup and no retained console",
+    "desktop_ui_verification": "webview2-validation.json; independent window, random example, file picker, audio playback, CSV export and close/exit checked",
+    "build_record": "portable-build.json",
+    "actual_exe_verification": "portable-validation.json",
+    "result": "passed; extracted ZIP, Chinese path with spaces, Python/Conda removed from child process environment; all 32 samples analyzed",
+    "platform_tested": "Windows 11 x64; no separate clean Windows VM tested"
+  },
+  "windows_launcher_check": {
+    "date_local": "2026-12-06",
+    "format": "ASCII without BOM, CRLF line endings; Git attribute preserves CRLF",
+    "cmd_help": "passed",
+    "launch_from_different_directory": "passed",
+    "health_endpoint": "passed",
+    "page_http_status": 200,
+    "example_upload_analysis": "passed; 9 parameter entries; brightness 2.41268092977162",
+    "test_processes": "closed after verification"
+  },
+  "automated_checks": {
+    "application_python_tests": {"passed": 19, "failed": 0, "command": "timbre_analyzer/.build-env/Scripts/python.exe -m unittest discover -s timbre_analyzer/tests -v", "environment": "isolated build environment with the same dependencies as the EXE; environment cleaned after verification"},
+    "frontend_logic_tests": {"passed": 9, "failed": 0, "command": "node timbre_analyzer/tests/test_frontend.mjs", "scope": "Node VM logic checks, not browser end-to-end tests"},
+    "original_project_tests": {"passed": 23, "failed": 0, "date_local": "2026-12-05", "command": ".venv/Scripts/python.exe -m unittest discover -s tests -v"},
+    "standalone_import_and_example": {"passed": true, "working_directory": "timbre_analyzer", "parameter_entries": 9, "attributes": ["brightness", "softness", "thinness"]}
+  },
+  "random_examples_check": {
+    "date_local": "2026-12-06",
+    "sample_count": 32,
+    "instrument_codes": 23,
+    "all_sample_hashes_and_analysis": "passed",
+    "exclude_previous_sample": "passed via deterministic HTTP test",
+    "frontend_metadata_busy_and_error_handling": "passed via Node logic tests",
+    "browser_interaction": "desktop interaction checked using native UI automation; see desktop-validation.json"
+  },
+  "research_consistency": {
+    "example": "S0015",
+    "feature_parity": "Selected and model-input values match saved research values to seven decimal places in the regression test",
+    "model": "Frozen P001 Ridge equations; no retraining or total timbre score"
+  },
+  "browser_checks": {
+    "observed": ["Initial desktop interface", "Built-in example completes analysis", "Three attribute cards show results", "No console errors during example analysis"],
+    "not_completed": ["Native file chooser automation: preview tool timed out", "Native download interaction", "Mobile viewport visual inspection"],
+    "note": "Binary audio upload is covered by HTTP integration tests; conversion and export serialization are covered by frontend logic tests. These do not replace native browser interaction checks."
+  }
+}

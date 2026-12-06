@@ -1,0 +1,70 @@
+{
+  "Date": "2026-12-05",
+  "Workspace": "D:\\Coding_Local\\pluck-timbre-analysis",
+  "ProtectedFilesVerified": 1512,
+  "ProtectedFilesUnchanged": true,
+  "RemovedFiles": 11730.0,
+  "RemovedBytes": 688257696.0,
+  "RemovedMiB": 656.37,
+  "RemovedTargets": [
+    {
+      "Path": "tmp",
+      "FileCount": 11715,
+      "Bytes": 663610935.0,
+      "SHA256": null
+    },
+    {
+      "Path": "data/annotation_brightness_softness_thinness_v1/anonymous_listener_pack.zip",
+      "FileCount": 1,
+      "Bytes": 24326713.0,
+      "SHA256": "1675BB0D8DF22290CA5E9CE582D1CFF8363DAE7497A750AF95CF6A445FBC6F6F"
+    },
+    {
+      "Path": "scripts/__pycache__",
+      "FileCount": 10,
+      "Bytes": 286588.0,
+      "SHA256": null
+    },
+    {
+      "Path": "tests/__pycache__",
+      "FileCount": 4,
+      "Bytes": 33460.0,
+      "SHA256": null
+    }
+  ],
+  "PreservedFromTmp": [
+    "scripts/verify_p001_results.py",
+    "scripts/verify_p001_extended.py",
+    "scripts/audit_ccmusic_identity.py",
+    "analysis/ccmusic/provenance/ccmusic_asr.json",
+    "analysis/ccmusic/provenance/stimulus_identity_matches.json",
+    "analysis/ccmusic/provenance/instrument_timbre_tree.json"
+  ],
+  "BaselineScope": "All existing data except duplicate distribution ZIP; all research results, literature, scripts and tests except Python bytecode caches.",
+  "LocalEnvironmentBytes": 14087010,
+  "EstimatedNetFreedMiB": 642.94,
+  "LocalEnvironment": {
+    "python": "D:\\Coding_Local\\pluck-timbre-analysis\\.venv\\Scripts\\python.exe",
+    "base_prefix": "D:\\miniforge3\\envs\\ml",
+    "shares_base_science_packages": true,
+    "packages": {
+      "numpy": "2.4.6",
+      "scipy": "1.18.0",
+      "scikit-learn": "1.9.0",
+      "pyarrow": "23.0.1",
+      "openpyxl": "3.1.5",
+      "matplotlib": "3.11.0",
+      "pyloudnorm": "0.2.0"
+    }
+  },
+  "PostCleanupChecks": {
+    "unit_tests_passed": 23,
+    "round_one_results_verified": true,
+    "round_two_results_verified": true,
+    "pip_check_passed": true,
+    "javascript_syntax_passed": true,
+    "tmp_absent": true,
+    "duplicate_listener_zip_absent": true,
+    "source_bytecode_caches_absent": true
+  }
+}

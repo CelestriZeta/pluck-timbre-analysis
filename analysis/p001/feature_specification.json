@@ -1,0 +1,68 @@
+{
+  "seed": 20261202,
+  "baseline": [
+    "centroid_hz",
+    "centroid_iqr_hz",
+    "spread_hz",
+    "rolloff85_hz",
+    "high_fraction",
+    "flatness",
+    "flux",
+    "zcr",
+    "crest_factor",
+    "log_attack_s",
+    "temporal_centroid_s",
+    "energy_t50_s",
+    "energy_t90_s",
+    "harmonic_residual",
+    "inharmonicity",
+    "low4_fraction"
+  ],
+  "candidate": [
+    "relative_centroid",
+    "attack_hf_excess_db",
+    "body_hf_drop",
+    "low_support_deficit",
+    "low_band_sustain_db"
+  ],
+  "target_candidates": {
+    "brightness": [
+      "relative_centroid",
+      "body_hf_drop"
+    ],
+    "softness": [
+      "attack_hf_excess_db",
+      "body_hf_drop"
+    ],
+    "thinness": [
+      "low_support_deficit",
+      "low_band_sustain_db"
+    ]
+  },
+  "controls_prediction": [
+    "pitch_midi",
+    "duration_s",
+    "rms_dbfs"
+  ],
+  "spectrum_settings": {
+    "sample_rate": 22050,
+    "hop": 220,
+    "spectral_window": 1024,
+    "attack_window": 512,
+    "harmonic_window": 4096,
+    "min_f0": 45.0,
+    "max_f0": 1400.0,
+    "voiced_threshold": 0.5,
+    "gate_db": -45.0,
+    "high_band_hz": 3000.0,
+    "upper_hz": 10000.0,
+    "early_s": 0.05,
+    "body_start_s": 0.08,
+    "body_end_s": 0.2,
+    "persistence_s": 0.1
+  },
+  "status": "Exploratory, fixed in code before computed P001 associations; not preregistered.",
+  "features_source_sha256": "39a638ee54aca4c101df9e227ecece4a748b5419053de0155689258b318c618f",
+  "analysis_source_sha256": "217e0069dda10f87dbe3a3851c0464275f04c723e68e23a18b30858ace71859f",
+  "harmonic_source_sha256": "870e3896ea38e9aa941ff138704771660a6d884fe2f3381a1a0dc113ee5953e2"
+}

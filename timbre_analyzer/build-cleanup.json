@@ -1,0 +1,18 @@
+[
+  {
+    "directory": "portable\\TimbreAnalyzer",
+    "bytes": 139406157.0
+  },
+  {
+    "directory": "portable\\TimbreAnalyzerDesktop",
+    "bytes": 711148559.0
+  },
+  {
+    "directory": ".build-env",
+    "bytes": 221923033.0
+  },
+  {
+    "directory": ".build",
+    "bytes": 181897551.0
+  }
+]

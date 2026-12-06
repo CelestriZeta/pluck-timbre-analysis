@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-05",
+  "seed": 20261205,
+  "formal_unique": 184,
+  "new_feature_count": 87,
+  "total_feature_count": 108,
+  "joint_association_tests": 909,
+  "top_feature_bootstrap_draws": 1000,
+  "script_sha256": "047c74de30f9cf9621687d4305caee2f0f6d1b3e0d4e5e7608b25d4e0fb860ed",
+  "original_input_sha256": {
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_A_ratings.csv": "80edcf5d5a1392eb84ebb03e1f9eadc3872159f6493e7df1dbab5b628443b5af",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_A_backup.json": "ce6123f9b7412cf33d5b3ca03fa564af17b2b9ddd47da0cfe330f93020cd823a",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_B_ratings.csv": "a8b591af5c663130ad7d3aa9b2cf548bdaa5aa4ec3223514cc43e80c4bb6edf2",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_B_backup.json": "9a089436e8b52c51b7a2df12941ec64dc056abe1cc72a7377d1080ba1d9e0303",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_C_ratings.csv": "a4610f46a552c9025f47e143b92673db1a2b8633be0f80603c4319d2ccd7f083",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_C_backup.json": "3e116781dc104455188cb8dbac6249a12d95b010b6ae889a60102991160d5c74",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_D_ratings.csv": "65b2ae6772e5810bc25297cf9435afdd302789cc6b6dff27c8842d034759126f",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_D_backup.json": "300a66b78d86f6e60d990e80a8e0b1dc687e84a8cdbe677d25f0e039ff8ce548",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_pilot_ratings.csv": "d3a3b6937d1b663c3f6aeca0fc7ff822f3dfbc62c1ea29fdc32bb7d79ded74b0",
+    "data\\annotation_brightness_softness_thinness_v1\\listener\\P001\\P001_pilot_backup.json": "7c9d59286255f9b2c83bed7672995c51bfc57440756956212b1ec6280a5b5ef7",
+    "data/annotation_brightness_softness_thinness_v1/researcher/manifest.csv": "23a50767ed876dcd431c260f7df3346c261ed054d765657c65346d8ad527ecb2"
+  },
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.0",
+    "scikit-learn": "1.9.0",
+    "matplotlib": "3.11.0"
+  }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.runtime/
+.build-env/
+.build/
+portable/
+*-Windows-x64.zip

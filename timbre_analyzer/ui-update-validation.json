@@ -1,0 +1,14 @@
+{
+  "date_local": "2026-12-06",
+  "updated_surfaces": [
+    "TimbreAnalyzerDesktop",
+    "TimbreAnalyzer"
+  ],
+  "button": "随机示例",
+  "tooltip": "随机选择研究单音，连续点击不重复上一个",
+  "source_matches_packaged_page": true,
+  "zip_page_and_manifest_match": true,
+  "zip_crc_check": "passed",
+  "archive_sha256": "321894570828f0a155fa3912174ac030bc5ef06d729a3d3b42b4008e7376ca5f",
+  "scope": "Static UI text and package integrity checks; no executable or analysis changes; native window not re-tested"
+}

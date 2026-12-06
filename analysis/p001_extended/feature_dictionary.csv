@@ -1,0 +1,88 @@
+﻿feature,family,label_zh,definition
+spectral_entropy,spectral_shape,频谱熵,-sum(q log q)/log(number of bins); median over active frames
+spectral_skewness,spectral_shape,频谱偏斜度,third standardized power-weighted frequency moment; median over active frames
+spectral_kurtosis,spectral_shape,频谱峰度,fourth standardized power-weighted frequency moment; median over active frames
+spectral_crest,spectral_shape,频谱峰均比,max(q) * number of bins; median over active frames
+spectral_hoyer,spectral_shape,频谱稀疏度,(sqrt(N)-sum(sqrt(q)))/(sqrt(N)-1); median over active frames
+spectral_slope_db_oct,spectral_shape,频谱对数斜率,"OLS of 10log10(q) on log2(f), 200-8000Hz; median over active frames"
+spectral_decrease,spectral_shape,频谱下降量,"sum((a[k]-a[0])/k)/sum(a[1:]), a=sqrt(P); median over active frames"
+band_clr_30_125,auditory_bands,30至125Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_125_250,auditory_bands,125至250Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_250_500,auditory_bands,250至500Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_500_1000,auditory_bands,500至1000Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_1000_2000,auditory_bands,1000至2000Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_2000_4000,auditory_bands,2000至4000Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_4000_8000,auditory_bands,4000至8000Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+band_clr_8000_10000,auditory_bands,8000至10000Hz频带相对能量,median(10log10(band fraction+1e-10) - mean over eight bands of 10log10(fraction+1e-10))
+warmth_db,auditory_bands,温暖频带比例,10log10(E125-500/E500-2000); median over active frames
+brilliance_db,auditory_bands,明亮频带比例,10log10(E2000-8000/E125-2000); median over active frames
+subfundamental_fraction,auditory_bands,基频以下能量比例,sum(q at f<0.8*f0); median over active frames
+erb_centroid,auditory_bands,ERB坐标谱重心,sum(q*21.4log10(1+0.00437f)); median over active frames
+erb_spread,auditory_bands,ERB坐标谱扩展,sqrt(sum(q*(ERB(f)-ERB_centroid)^2)); median over active frames
+erb_entropy,auditory_bands,等ERB频带熵,normalized entropy of 24 equal-ERB triangular-band energies; median over active frames
+erb_compressed_centroid,auditory_bands,压缩频带ERB重心,"24 equal-ERB band centroid, weights=band_power^0.3; median over active frames"
+harmonic_fundamental_fraction,harmonic_structure,基音占前八谐波比例,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_first2_fraction,harmonic_structure,前二谐波比例,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_3_4_fraction,harmonic_structure,第三四谐波比例,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_5_8_fraction,harmonic_structure,第五至八谐波比例,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_even_fraction,harmonic_structure,偶次谐波比例,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_odd_even_db,harmonic_structure,奇偶谐波对数比,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_h2_h1_db,harmonic_structure,第二谐波对基音比,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_entropy8,harmonic_structure,前八谐波熵,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_centroid8,harmonic_structure,谐波序号重心,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_slope_db_oct,harmonic_structure,谐波幅度下降斜率,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_h1_iqr,harmonic_structure,基音占比变化范围,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+harmonic_shape_movement,harmonic_structure,谐波形状帧间变化,"first eight harmonic-mask powers normalized to sum 1; f0 autocorrelation confidence>=0.5, f0 within 1 semitone of manifest estimate, 8*f0<=10kHz, age>=80ms; at least five frames"
+energy_t10_s,temporal_envelope,10%累计能量时间,time after onset at cumulative waveform energy 10%
+energy_t25_s,temporal_envelope,25%累计能量时间,time after onset at cumulative waveform energy 25%
+energy_t75_s,temporal_envelope,75%累计能量时间,time after onset at cumulative waveform energy 75%
+energy_t95_s,temporal_envelope,95%累计能量时间,time after onset at cumulative waveform energy 95%
+early50_energy_fraction,temporal_envelope,首50毫秒能量比例,waveform energy 0-50ms / total post-onset energy
+early100_energy_fraction,temporal_envelope,首100毫秒能量比例,waveform energy 0-100ms / total post-onset energy
+envelope_kurtosis,temporal_envelope,包络能量峰度比,"mean(x^4)/mean(x^2)^2, post-onset"
+decay_curvature_db,temporal_envelope,衰减曲率,broadband dB/s slope 200-500ms minus slope 50-200ms
+decay_full_db_s,temporal_envelope,全频衰减斜率,"OLS slope of 10log10(frame band power) against seconds, 80-500ms, >=8 active frames"
+time_centroid_full_s,temporal_envelope,全频半秒能量重心,"energy-weighted mean frame age, 0-500ms active frames"
+decay_low_db_s,temporal_envelope,低频30至500Hz衰减斜率,"OLS slope of 10log10(frame band power) against seconds, 80-500ms, >=8 active frames"
+time_centroid_low_s,temporal_envelope,低频30至500Hz半秒能量重心,"energy-weighted mean frame age, 0-500ms active frames"
+decay_mid_db_s,temporal_envelope,中频500至2000Hz衰减斜率,"OLS slope of 10log10(frame band power) against seconds, 80-500ms, >=8 active frames"
+time_centroid_mid_s,temporal_envelope,中频500至2000Hz半秒能量重心,"energy-weighted mean frame age, 0-500ms active frames"
+decay_high_db_s,temporal_envelope,高频2000至10000Hz衰减斜率,"OLS slope of 10log10(frame band power) against seconds, 80-500ms, >=8 active frames"
+time_centroid_high_s,temporal_envelope,高频2000至10000Hz半秒能量重心,"energy-weighted mean frame age, 0-500ms active frames"
+high_low_decay_difference,temporal_envelope,高低频衰减斜率差,decay_high_db_s - decay_low_db_s
+high_low_time_difference,temporal_envelope,高低频能量重心差,time_centroid_high_s - time_centroid_low_s
+early_body_js,spectral_evolution,起音到音体频谱JS散度,"power spectra normalized within phase; E=0-50ms, B=80-200ms, L=200-500ms; each >=2 active frames"
+early_body_cosine_distance,spectral_evolution,起音到音体频谱余弦距离,"power spectra normalized within phase; E=0-50ms, B=80-200ms, L=200-500ms; each >=2 active frames"
+early_body_centroid_change_oct,spectral_evolution,起音到音体谱重心变化倍频程,"power spectra normalized within phase; E=0-50ms, B=80-200ms, L=200-500ms; each >=2 active frames"
+body_late_js,spectral_evolution,音体到尾部频谱JS散度,"power spectra normalized within phase; E=0-50ms, B=80-200ms, L=200-500ms; each >=2 active frames"
+body_late_cosine_distance,spectral_evolution,音体到尾部频谱余弦距离,"power spectra normalized within phase; E=0-50ms, B=80-200ms, L=200-500ms; each >=2 active frames"
+body_late_centroid_change_oct,spectral_evolution,音体到尾部谱重心变化倍频程,"power spectra normalized within phase; E=0-50ms, B=80-200ms, L=200-500ms; each >=2 active frames"
+mfcc01_median,cepstral,第1倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc01_iqr,cepstral,第1倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc02_median,cepstral,第2倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc02_iqr,cepstral,第2倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc03_median,cepstral,第3倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc03_iqr,cepstral,第3倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc04_median,cepstral,第4倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc04_iqr,cepstral,第4倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc05_median,cepstral,第5倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc05_iqr,cepstral,第5倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc06_median,cepstral,第6倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc06_iqr,cepstral,第6倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc07_median,cepstral,第7倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc07_iqr,cepstral,第7倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc08_median,cepstral,第8倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc08_iqr,cepstral,第8倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc09_median,cepstral,第9倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc09_iqr,cepstral,第9倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc10_median,cepstral,第10倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc10_iqr,cepstral,第10倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc11_median,cepstral,第11倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc11_iqr,cepstral,第11倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc12_median,cepstral,第12倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc12_iqr,cepstral,第12倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc13_median,cepstral,第13倒谱系数中位数,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+mfcc13_iqr,cepstral,第13倒谱系数四分位距,32 triangular mel filters 30-10000Hz; natural-log band power; orthonormal DCT-II; c0 omitted; active frames
+roughness_proxy_body,roughness_proxy,音体峰对粗糙度代理,Vassilakis pair formula on top <=32 separated FFT peaks within 50dB; amplitudes normalized to sum 1 per frame; 4096 Hann/20ms hop; no SPL or masking calibration
+roughness_proxy_early,roughness_proxy,起音峰对粗糙度代理,Vassilakis pair formula on top <=32 separated FFT peaks within 50dB; amplitudes normalized to sum 1 per frame; 4096 Hann/20ms hop; no SPL or masking calibration
+roughness_proxy_change,roughness_proxy,峰对粗糙度变化,Vassilakis pair formula on top <=32 separated FFT peaks within 50dB; amplitudes normalized to sum 1 per frame; 4096 Hann/20ms hop; no SPL or masking calibration

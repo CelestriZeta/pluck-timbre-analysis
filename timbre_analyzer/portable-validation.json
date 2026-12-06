@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "platform_tested": "Windows-11-10.0.26300-SP0",
+  "extracted_zip_test": true,
+  "non_ascii_path_with_spaces": true,
+  "python_removed_from_path": true,
+  "python_and_conda_env_removed": true,
+  "packaged_runtime_confirmed": true,
+  "manifest_hashes_verified": true,
+  "desktop_shell": "pywebview + system WebView2",
+  "qt_absent": true,
+  "windows_prerequisites": {
+    "ready": true,
+    "webview2_version": "149.0.4022.80",
+    "dotnet_release": 534296,
+    "missing": []
+  },
+  "analyzed_samples": 32,
+  "random_exclusion_checks": 32,
+  "research_feature_parity": "S0015 within 1e-7",
+  "seconds": 18.03,
+  "archive_sha256": "90bd6ca0296de5c12837f9049ca5093b38f48304c547329c307033022e2f0b35",
+  "scope": "Desktop EXE in headless API verification mode on this host; window interactions separately recorded; not a clean Windows VM test"
+}

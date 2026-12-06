@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "new_features": 87,
+  "all_features": 108,
+  "formal_samples": 184,
+  "association_rows": 324,
+  "joint_tests": 909,
+  "oof_rows_checked": 6624,
+  "max_metric_serialization_error": 0.0,
+  "group_isolation_verified": true,
+  "original_hashes_unchanged": true,
+  "old_baseline_metrics_reproduced": true,
+  "report_source_sha256": "7588c55e1d8e56229fe9a3b4538196fc946c40038d195b1717c3ed525a1cce51"
+}

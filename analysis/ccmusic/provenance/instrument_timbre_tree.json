@@ -1,0 +1,92 @@
+[
+  {
+    "type": "directory",
+    "oid": "2092bc995cb69ebf8153f982d2bf0bb299936c04",
+    "size": 0,
+    "path": "default"
+  },
+  {
+    "type": "directory",
+    "oid": "6a16ed30632f3a8fdc3ece8eee8eff82909ecb92",
+    "size": 0,
+    "path": "default/Chinese"
+  },
+  {
+    "type": "directory",
+    "oid": "9c432977746386cc6ddc03826800c3ef2c29fc13",
+    "size": 0,
+    "path": "default/Western"
+  },
+  {
+    "type": "file",
+    "oid": "f4f3945bd7150d3e12988485c42da1f8c29c59f8",
+    "size": 2265,
+    "path": ".gitattributes"
+  },
+  {
+    "type": "file",
+    "oid": "85d04e28c878add9e3b08008b37b8ca2f7a0f518",
+    "size": 20,
+    "path": ".gitignore"
+  },
+  {
+    "type": "file",
+    "oid": "3c8533e229ed3086e53f84804b9ca21302e133a3",
+    "size": 8284,
+    "path": "README.md"
+  },
+  {
+    "type": "file",
+    "oid": "9ef077d2c054f6f06f4da6f315a5a98e0bf3827d",
+    "size": 42937568,
+    "lfs": {
+      "oid": "a2d52813f7b5e2ff97496cc7df5bf917e5e7bed707af57585a5de62a32175799",
+      "size": 42937568,
+      "pointerSize": 133
+    },
+    "xetHash": "ace69dc931f62aff83528ea101a6dd9e97a6758c4a245b688d0f2542b0d6f54f",
+    "path": "default/Chinese/data-00000-of-00001.arrow"
+  },
+  {
+    "type": "file",
+    "oid": "9ca502af95bd964d2ee01a6f60204f4831b338c0",
+    "size": 4223,
+    "path": "default/Chinese/dataset_info.json"
+  },
+  {
+    "type": "file",
+    "oid": "bc5c07d925ca0b2282288f5aa37da67931bccfa0",
+    "size": 252,
+    "path": "default/Chinese/state.json"
+  },
+  {
+    "type": "file",
+    "oid": "bc9d98260e9f667042c2a5eaf63598c38c9bce74",
+    "size": 139964448,
+    "lfs": {
+      "oid": "a793d7bbb031cdea3755c568a2991e1096ed726b64bda7b15f7a4bfb69713065",
+      "size": 139964448,
+      "pointerSize": 134
+    },
+    "xetHash": "0af4fe448ba85a32c59a2b1a53250fb81c6489cedeb9488f6a92882c5be48e6b",
+    "path": "default/Western/data-00000-of-00001.arrow"
+  },
+  {
+    "type": "file",
+    "oid": "9ca502af95bd964d2ee01a6f60204f4831b338c0",
+    "size": 4223,
+    "path": "default/Western/dataset_info.json"
+  },
+  {
+    "type": "file",
+    "oid": "45715584c745c775c7c7f2e1e2b3afadc3fa34b5",
+    "size": 252,
+    "path": "default/Western/state.json"
+  },
+  {
+    "type": "file",
+    "oid": "afa07f2d9b7bb48bc83a80bd603b034500722386",
+    "size": 34,
+    "path": "default/dataset_dict.json"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "original_input_hashes_unchanged": true,
+  "formal_unique": 184,
+  "oof_rows_checked": 4416,
+  "max_metric_error": 0,
+  "full_model_equation_max_error": 1.7763568394002505e-15,
+  "analysis_source_hash_matches": true
+}

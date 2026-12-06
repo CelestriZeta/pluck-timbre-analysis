@@ -1,0 +1,1250 @@
+{
+  "78cd6ba09352d9f2404df21e31b4acfab0823980d11f5aabcf978d45a28a7a1e": {
+    "sample_id": "S0001",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 1002.273,
+    "lufs": -31.0
+  },
+  "4bd515e6594fa1486e9aea1d05ebe0630dcbadd51839155b5b64e8ef23bafc79": {
+    "sample_id": "S0002",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 109.43,
+    "lufs": -31.0
+  },
+  "3afebf329b8d3a89d5c6e6273b2db57f28d2fb2f2596dd91346ab8539994cdd0": {
+    "sample_id": "S0003",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "eb89187296a53a1b6c01e639f1f8af8e3d5b4d9a11d32bcc0de9f41edfbbd4f6": {
+    "sample_id": "S0004",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "8c1e3e2c279ae016df86b58ec18a84122b82b1eaeab440cf9a0c0f22b44f9606": {
+    "sample_id": "S0005",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "42a0ca4b12ec64006a81adb647df8788eb8c1c80aeddb8577719c1ccc624ce29": {
+    "sample_id": "S0006",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 196.875,
+    "lufs": -31.0
+  },
+  "b3cdce10e6a1ade0cb7c73a23a9e12dd88ef7bf8d02c61f50af5272f68eb0cdf": {
+    "sample_id": "S0007",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "3ef1e6ad1203e16733dec481757476739bf6e91bac3442bc20dcb8239b93f789": {
+    "sample_id": "S0008",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 222.727,
+    "lufs": -31.0
+  },
+  "a2c4fc0b8e280fdb086c589e73c72ee052cb906523d9f278baadccf3695c2a61": {
+    "sample_id": "S0009",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "e0ecc215f18e725b7068ffc985f46d7985f6f0a4a6c6037884e52bb165d9eee4": {
+    "sample_id": "S0010",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 630.0,
+    "lufs": -31.0
+  },
+  "92305b7afda156c90147da7fb3307a080ba797ceae334323219dc946d3cc648d": {
+    "sample_id": "S0011",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 334.091,
+    "lufs": -31.0
+  },
+  "2819cebef92b0006953f1c1a68e61ed99a3fdad2f140fcb1604b5dade576f43a": {
+    "sample_id": "S0012",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "b3bfc16d4c9f78638e244dd3e4eb292746d6349834818edf204d7cd6df9841d1": {
+    "sample_id": "S0013",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 110.25,
+    "lufs": -31.0
+  },
+  "745c7306cbaf2b51222c12dd6d59a79caf896cc2c7e6d319346fe4d8951c90ff": {
+    "sample_id": "S0014",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "3f56d443d48ee90c75d2a25768c70a242e32fae02ed1730be8841e92e6877dc8": {
+    "sample_id": "S0015",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 73.87,
+    "lufs": -31.0
+  },
+  "4f14717b65bb302dfacf897039f347452e0ce3c65f8cf8622d3d17a8462ee8d8": {
+    "sample_id": "S0016",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 110.804,
+    "lufs": -31.0006
+  },
+  "1a88f5dbc4e72d41ef1fa32b42c1bfa7d59d51b3b8c46f88478644e728a3f390": {
+    "sample_id": "S0017",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "32ef7405cbdf2468779a0576c8d5758410afcf4c217d7097f510bf9aafa6cc8d": {
+    "sample_id": "S0018",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "3df9def3a628bef286bc0e01b47f84789d258931e11c6798b4bf8a90560fd817": {
+    "sample_id": "S0019",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 98.0,
+    "lufs": -31.0
+  },
+  "06be83c1f1847b56c15b480897917a1b8374c1da9e558568a22856f61e3d9f16": {
+    "sample_id": "S0020",
+    "onset_s": 0.03499999999996817,
+    "f0_hz": 124.576,
+    "lufs": -31.0
+  },
+  "4017787fae3ad87d357419900b4b7c1b154941d75eab6e10d339ce42fcd7cb27": {
+    "sample_id": "S0021",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 1378.125,
+    "lufs": -31.0
+  },
+  "4e1f7e827cfe6c08dbf9e1db55a149070ce0676509489a8bc08e61561a751bfb": {
+    "sample_id": "S0022",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 302.055,
+    "lufs": -31.0
+  },
+  "01d8c1d2847720c5e5e350b3516e61bfeea7f83b8fc0909b2c1790311c6fa2fd": {
+    "sample_id": "S0023",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 191.739,
+    "lufs": -31.0
+  },
+  "105a8aa423e7bee18c118735152338c4be239fe4d0f8143a08895a4012c9e4c1": {
+    "sample_id": "S0024",
+    "onset_s": 0.034999999999999254,
+    "f0_hz": 98.219,
+    "lufs": -31.0
+  },
+  "80d84beaaf9a3444795e19c37e385bfbfd2e4a6785a6069cfa3fb5641aa2e273": {
+    "sample_id": "S0025",
+    "onset_s": 0.03499999999999999,
+    "f0_hz": 97.783,
+    "lufs": -31.0
+  },
+  "aa4cdaa491edeff9268f79f5c0ea5cb77808cf7dbd8de2840f970507d2238e8a": {
+    "sample_id": "S0026",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 196.875,
+    "lufs": -31.0
+  },
+  "1ddb83b432ea7cdf7d2ae112a545775275e0b56a79bbd824c990a67fdaf56283": {
+    "sample_id": "S0027",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 265.663,
+    "lufs": -31.0
+  },
+  "a8029791a284933701833e37aeda26debd05141e925b7a34bff9c41b5942c541": {
+    "sample_id": "S0028",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 334.091,
+    "lufs": -31.0
+  },
+  "489458cc773f6a31464f8f692780999579e650c8d7d3b8f50633b402310aa3eb": {
+    "sample_id": "S0029",
+    "onset_s": 0.03499999999999999,
+    "f0_hz": 97.566,
+    "lufs": -31.0
+  },
+  "cb93538665c07911569707203998888deb8499ad1c640eddd9e9f49139aaf838": {
+    "sample_id": "S0030",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 196.875,
+    "lufs": -31.0
+  },
+  "e6a6e5c254b61c1a9512fe9bee9ef41f590f685d12fd1666c1005c23c5a224d1": {
+    "sample_id": "S0031",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 247.753,
+    "lufs": -31.0
+  },
+  "0f8856315d9797b7c94eae4b799ea1bf2ead1b8694e9073d8ce6acb0b0c1519d": {
+    "sample_id": "S0032",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 630.0,
+    "lufs": -31.0
+  },
+  "33354f2d78c5ad4011b017d5eec83d329d8714f342a9b35df48abc42d7492c6c": {
+    "sample_id": "S0033",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 595.946,
+    "lufs": -30.9997
+  },
+  "e0568103548a3bb6688976c71dc85cd1654182bdb4fa7c34d04662aaf553131d": {
+    "sample_id": "S0034",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 195.133,
+    "lufs": -31.0
+  },
+  "a27f221d04e531d6447f9a67d671c2904416c452d586889c0cf33c06074844e4": {
+    "sample_id": "S0035",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "7b9ca3beccb92b26e5b8002a009807980c369e45a7c741126a67a1abe2372ffd": {
+    "sample_id": "S0036",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 580.263,
+    "lufs": -31.0
+  },
+  "18c29ec26f282041903ec9bc1af9db72ece5e7bbe3bf4d236458488a909b30e3": {
+    "sample_id": "S0037",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 329.104,
+    "lufs": -31.0
+  },
+  "210ec3723a70994c71f75d2f52e0821dbe7a3ae09eee8cfc6d41251f3e569069": {
+    "sample_id": "S0038",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "fa870d7ca60f20ad2a9e6013666a6dda8b7dd614824642282b0e98d4f9f569d9": {
+    "sample_id": "S0039",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "5f3b6655efc8ebf4bcfb455aadf94d7a2d557976be8d0025d07710f93a02c7ab": {
+    "sample_id": "S0040",
+    "onset_s": 0.035,
+    "f0_hz": 97.566,
+    "lufs": -31.0
+  },
+  "1f6512e5f019ac102d3dc20c0274bd5fe0593f62a0d68a89f7c970062ab97f58": {
+    "sample_id": "S0041",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 69.449,
+    "lufs": -31.0
+  },
+  "0753fdfff49e35fc1958b85d8960c3c951301e8bc4607d58802e8fc3ab28f5de": {
+    "sample_id": "S0042",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 58.8,
+    "lufs": -31.0
+  },
+  "7beec3275984df5073d37021870c809ee2d8a541dbfd5ccc0cb746963d8bcfba": {
+    "sample_id": "S0043",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 118.231,
+    "lufs": -31.0
+  },
+  "a5381901e2c4a80ceadb5c9e65a6f9dfcbab9d0b33914fcf0b409c4ce19327cf": {
+    "sample_id": "S0044",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 259.412,
+    "lufs": -31.0
+  },
+  "e8c4cdce90af4dec4c3c70b7c71f612a377bd49d5b385e47877f4613d6e53280": {
+    "sample_id": "S0045",
+    "onset_s": 0.03499999999996817,
+    "f0_hz": 416.038,
+    "lufs": -31.0
+  },
+  "17ec4f0651e592ef7120f67115a4c30d8d4ce9844467b8848f2cda86c2a76723": {
+    "sample_id": "S0046",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 191.739,
+    "lufs": -31.0
+  },
+  "57e486dd2a628112c40198fdaad6ecf682192c6e048670cec43a19839ae1d5fe": {
+    "sample_id": "S0047",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 329.104,
+    "lufs": -31.0
+  },
+  "28cb4cbd2183e6053ec6218e6bcc6b7d2cad47122ce030f6cafaea16a5d60060": {
+    "sample_id": "S0048",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 290.132,
+    "lufs": -31.0
+  },
+  "23756dd2ae99abf1a5995ffab73a9335ec5ac0ee044aba16a913f79987aceda2": {
+    "sample_id": "S0049",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 110.804,
+    "lufs": -30.9999
+  },
+  "7a544712d2a69634b0d189e6f7983ef834a72eab7ee05f22b1f982d0b07e1ef9": {
+    "sample_id": "S0050",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "34ac76475034300afa2bfe242b0469aee9318f6956ef9d1e913325d50ad1e198": {
+    "sample_id": "S0051",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 105.502,
+    "lufs": -31.0
+  },
+  "5dc03fb1520ab8173b74ed2d8c02ad7e77fdbbd5a65c4467f1cb33b70c0f2834": {
+    "sample_id": "S0052",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 512.791,
+    "lufs": -31.0
+  },
+  "e99295bba851167f9a017793eaefecf5f67ebfe01271ecd11bd7990520f85a48": {
+    "sample_id": "S0053",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 246.376,
+    "lufs": -31.0
+  },
+  "f0c626969ee9eab4c5ecd83f8d827b45c5b7fef8226090840cfbc8ba24911dfe": {
+    "sample_id": "S0054",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 222.727,
+    "lufs": -31.0
+  },
+  "80e9ac6c3a58ea735246407f8a429d07c21da1e8217726fd5aeb12273b7ba49f": {
+    "sample_id": "S0055",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "e4a7d8b101d33b83c6ddeeb3c00b367e05055fde1958a2b14fd549321ea219d3": {
+    "sample_id": "S0056",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 1002.273,
+    "lufs": -31.0
+  },
+  "7b6df96114982a3aee581beabcff3d5c04153e27fbc8798f61c3e469861975db": {
+    "sample_id": "S0057",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 367.5,
+    "lufs": -31.0
+  },
+  "971bc104cea8adfe6b6c5f33300207f08d917597ff82dae4f56e27eb821f5fc0": {
+    "sample_id": "S0058",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "c414a4502d407bb37d94a11cbeaea821bcf825b50026eedde30cf55d08bcf46c": {
+    "sample_id": "S0059",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 350.0,
+    "lufs": -31.0
+  },
+  "a3c7675a72852039269d00f09d0ef7bfdff4d14636a4dfae2507288c78e6fb41": {
+    "sample_id": "S0060",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "6f6aababcea5d48dbce92b7c0b48611f4e8be0a7959077260544aca7cba472a1": {
+    "sample_id": "S0061",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "cd1fcd3d202c70094d983b0a357f3dd95399fce1bb9099f1c7a7fd6876fc2e1e": {
+    "sample_id": "S0062",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "2bf06d20391da41cd24cafb54879f2be9d0b64524b3092700a04ed5966e0c637": {
+    "sample_id": "S0063",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 958.696,
+    "lufs": -31.0
+  },
+  "106e256b9557255cec1c56e19abb5d6510b5e7edbcb4210744e4a16860872b48": {
+    "sample_id": "S0064",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 479.348,
+    "lufs": -31.0
+  },
+  "bcf11e01601e20b9a988443a6f3c455bc16615095ff7af015293045abfabb8f9": {
+    "sample_id": "S0065",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "595fe1a3ebf3144d03267635c655c53875c37efa32034c0519e6176fd11a3dda": {
+    "sample_id": "S0066",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 99.324,
+    "lufs": -31.0
+  },
+  "babbd8d9effc8118ac6c7fe5c49e62b16c66137e8d8e1d4cd16377869263d65c": {
+    "sample_id": "S0067",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 110.804,
+    "lufs": -31.0008
+  },
+  "a5ea9ae9e036e2782fb627dd992fb4f53cb18fc9a8e430b48b533fd1740cd660": {
+    "sample_id": "S0068",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 537.805,
+    "lufs": -31.0
+  },
+  "d677e2486bf286f4aa13ec458b3f6a5b4f54960dc1fde8617a0127b127ed2226": {
+    "sample_id": "S0069",
+    "onset_s": 0.03499999999996817,
+    "f0_hz": 816.667,
+    "lufs": -31.0
+  },
+  "4c7ac5b8fdd0c811756ab65436c26404b3cd92a321ab3152f90fc569f73830c0": {
+    "sample_id": "S0070",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 108.89,
+    "lufs": -31.0
+  },
+  "618348da08fd8282b68a320f2757638faf88dd47d4ec9a5d7304d66158271ca5": {
+    "sample_id": "S0071",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 262.5,
+    "lufs": -31.0
+  },
+  "8e6f3ad0617f34a94ac5cfb5c0e91b3c5fb36154aac32e04e7efd39dd4f06e8f": {
+    "sample_id": "S0072",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 595.946,
+    "lufs": -31.0
+  },
+  "baa4ae416b9869e82ffbbf87dbbc6e1ce30459e9a239c019ed2e4dcbcc39878b": {
+    "sample_id": "S0073",
+    "onset_s": 0.034999999999998366,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "5d0571cc3e083c8a9d5c3ad9dc2c7b8b1f2365e44d2268f8cd0ee60cb8b6c194": {
+    "sample_id": "S0074",
+    "onset_s": 0.03499999999999999,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "e2a9ce2d9b8fc8a918a1e5e20413918683d30888ff897c1f624cbc4331a4d7c5": {
+    "sample_id": "S0075",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 146.513,
+    "lufs": -31.0
+  },
+  "12da6c3d66d88c41e5c41aec4ca8c203ee92e5c407ef78f8775e35c51c3b1f51": {
+    "sample_id": "S0076",
+    "onset_s": 0.035,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "1ae23a8349f3868318b380084a606482cd790f2dd88a0d033a464e57fe3a4141": {
+    "sample_id": "S0077",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 196.875,
+    "lufs": -31.0
+  },
+  "7700b02f43b12caac75090ca0bc250cbc80de3b02010c8205c93c1187a74eb68": {
+    "sample_id": "S0078",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 110.804,
+    "lufs": -31.0
+  },
+  "2bf2f79cc81214ad77e790b17afa85664574dad996c1b9f93fe2f8cbe622801d": {
+    "sample_id": "S0079",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 72.414,
+    "lufs": -31.0
+  },
+  "1ae2634f46029603ef6114212b622abe34360b0d4725e4cbe5dbcacfb0ec1a39": {
+    "sample_id": "S0080",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 183.75,
+    "lufs": -31.0
+  },
+  "241ac0644e59edadc46a535c41f27bbb9d5963e1489bc27f456283fce7bc7962": {
+    "sample_id": "S0081",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 196.875,
+    "lufs": -31.0
+  },
+  "7c70444365c2f7c6a71c81731141366c580112ab2cca389fa20b3ff252b9f5e0": {
+    "sample_id": "S0082",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 260.956,
+    "lufs": -31.0
+  },
+  "f85572c7ce2f6f034d20dbbd615dae7162a2cc526fc3149293243cb880bdb1b5": {
+    "sample_id": "S0083",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "338feca32e1fa0e0cfe4e5c644f21c4607ef1daa53e430e68397f3d0ebf8bc8f": {
+    "sample_id": "S0084",
+    "onset_s": 0.03499999999999999,
+    "f0_hz": 97.783,
+    "lufs": -31.0
+  },
+  "0e4f95bfed89a120e82a348384064ab75be672f645d4f280c654f742a8bb72a4": {
+    "sample_id": "S0085",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 116.667,
+    "lufs": -31.0
+  },
+  "3545da7bfe1915dbeccb58ec3e82dfc5442c12c751b1ebcc4011e978755b913b": {
+    "sample_id": "S0086",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "858d5609af42d86077064a1a01edc12009f2bccbba0789ee771e0f53beab848c": {
+    "sample_id": "S0087",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 86.983,
+    "lufs": -31.0
+  },
+  "67ca741b4a833efe2836d4d06dc49bbb5e814448374488df6edd4e3171cec68e": {
+    "sample_id": "S0088",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "64b585c19128dcddb8419961ac86cb071b74ec7238c664990314d5c3bd994f8b": {
+    "sample_id": "S0089",
+    "onset_s": 0.0350000000000108,
+    "f0_hz": 186.864,
+    "lufs": -31.0
+  },
+  "767f4a11964c009de144528203adf7ee55393e02b9b6441abdc1a735e520f9bb": {
+    "sample_id": "S0090",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 735.0,
+    "lufs": -31.0
+  },
+  "2bfdcdd058533b905d1665ed0c23eafea9d76ee7a20b31e7b340557382c0d572": {
+    "sample_id": "S0091",
+    "onset_s": 0.035,
+    "f0_hz": 222.727,
+    "lufs": -31.0
+  },
+  "aca146bece650cac8327c067b4ebdd46f02624414eee2017350f7b8eb014a0f2": {
+    "sample_id": "S0092",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 334.091,
+    "lufs": -31.0
+  },
+  "dca002e172ab20365b4020b92ec256cde444b3d6467c3d0afa31afe11e95850f": {
+    "sample_id": "S0093",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "94f440a5654ebd0d2a92fc8fd92884be519a9e48c361749be13a073ecc933122": {
+    "sample_id": "S0094",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "69888e7ac5843dcada8b4d4e47b5283807a6b441f4f9d0e8f92fa4a5be668dd4": {
+    "sample_id": "S0095",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 735.0,
+    "lufs": -31.0
+  },
+  "a46d0725dfa01d86e359c36242bc2aa162e1aaf25bd46379e77eb3ac4d00cbee": {
+    "sample_id": "S0096",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 48.783,
+    "lufs": -31.0
+  },
+  "49d8a3895776da10ad6c99bd6a3e2af03b9789d83acccda67254896a5a23839e": {
+    "sample_id": "S0097",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "02b41c89ea7e69bf5549a66ae493fdf26106065d04e63c45900ef019e8c7d478": {
+    "sample_id": "S0098",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 88.024,
+    "lufs": -31.0
+  },
+  "bb6e0a816f4b7ce3d4ee6f635dd583b678baebc663fe4b8d32a541a3bae942c0": {
+    "sample_id": "S0099",
+    "onset_s": 0.035,
+    "f0_hz": 183.75,
+    "lufs": -31.0
+  },
+  "7b850734a31f09a05de145b8c8a3d1bcc139f1ba2ff6b6821a5b45ca65010a97": {
+    "sample_id": "S0100",
+    "onset_s": 0.035,
+    "f0_hz": 183.75,
+    "lufs": -31.0
+  },
+  "1d25d8e06eb6577f4ed72a0b0143e424f2b1cedca2fceecc1f0829abc48763a0": {
+    "sample_id": "S0101",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "a99fa9e41c16fd5d477f887489b6b346458e927da8c52ab7f568b2954f853f46": {
+    "sample_id": "S0102",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "1467de267561840294ee5e866334076734c9eaea54e0a41c42e24aeeb7659194": {
+    "sample_id": "S0103",
+    "onset_s": 0.03499999999999999,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "4e62fc00eae3384e4a7eb41b38360550a2c64aac89c515062d92a8237e385041": {
+    "sample_id": "S0104",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 146.513,
+    "lufs": -31.0
+  },
+  "c60c970c15052460fce5c734f362e59df564dfe0eee685f1e8f6b217b298e8e3": {
+    "sample_id": "S0105",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 110.804,
+    "lufs": -30.9999
+  },
+  "8039ee8632a9822d57fd47121586d7f21f634c37b8c2d9b9d10b22452522e656": {
+    "sample_id": "S0106",
+    "onset_s": 0.034999999999998366,
+    "f0_hz": 580.263,
+    "lufs": -31.0
+  },
+  "8c8b8d71ff0cf0a6ccf66edbf1322d0679c837f8a2604e08ba2c0a35ea9386fa": {
+    "sample_id": "S0107",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 218.317,
+    "lufs": -31.0
+  },
+  "f97e7dfbcf7e846397fd579dcaeaca7ebe41f0b1a06e9e961927bde1d352d3ba": {
+    "sample_id": "S0108",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 72.533,
+    "lufs": -31.0
+  },
+  "1111655b1051635fe99bbea5769ab206c10b3dfe84c9edf6f1b43b08dd93db30": {
+    "sample_id": "S0109",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 186.864,
+    "lufs": -31.0
+  },
+  "49ab3ae17f31b1f176a078da187cbc142218462069fd0db812d8dda16a430bae": {
+    "sample_id": "S0110",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 198.649,
+    "lufs": -31.0
+  },
+  "bb6acef636dbd25b95168b90659e9d218381ecf0575057dfa052214df7cdc5c9": {
+    "sample_id": "S0111",
+    "onset_s": 0.035,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "b98fe60ba5092929bdef1f0ba7856442392d8a3067f116fb786e89fb28fb2d10": {
+    "sample_id": "S0112",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 386.842,
+    "lufs": -31.0
+  },
+  "0fe03eaf9acc8f516cbc97789b103523eb7b69ed2a2251c7d315e9f620032269": {
+    "sample_id": "S0113",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 110.25,
+    "lufs": -31.0
+  },
+  "2ba180b4d40b9b102dd34b170f359550b2b44573ce0c1f78e902b2b0ca96b849": {
+    "sample_id": "S0114",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 97.137,
+    "lufs": -31.0
+  },
+  "78ed5f856d413b154030eb0274e02b1e6f885fb6e55b78aafc907b9d2bf423ad": {
+    "sample_id": "S0115",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 373.729,
+    "lufs": -31.0
+  },
+  "956e385bc9e4af5592cdf795c003305eb334854f44370580d0f1f659980eb0d8": {
+    "sample_id": "S0116",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 101.38,
+    "lufs": -31.0
+  },
+  "51f24bbe2f9f8e4fbe782c50a9061d2803a24f1f9efd481af3bb676027acc618": {
+    "sample_id": "S0117",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "f9d17bbe55a328927133fe736d193af329559513919b4e9fe74909c6067a42f9": {
+    "sample_id": "S0118",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 147.987,
+    "lufs": -31.0
+  },
+  "5cdcbc1aac5f2844a46d4e0dddb3481cce4b1932387be1bd8bea560d571bedd0": {
+    "sample_id": "S0119",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 110.25,
+    "lufs": -31.0
+  },
+  "5214c6b759034fbc314fb15d65c0249b0e07e8a23faa3f15d7f9b9b63cdb6515": {
+    "sample_id": "S0120",
+    "onset_s": 0.0350000000000108,
+    "f0_hz": 329.104,
+    "lufs": -31.0
+  },
+  "37d4840a82120d0ab15b16b0bfb5c95ac6031f00a63c8e61679e36ea706acccd": {
+    "sample_id": "S0121",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 1050.0,
+    "lufs": -31.0
+  },
+  "361c936a0fda358229212e0aec35fbff5cff77d5c322dce8d2c27272ae4242e0": {
+    "sample_id": "S0122",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 668.182,
+    "lufs": -31.0
+  },
+  "375557cd485eb33d609d1fc6438279ccee9be6de188aa3d1c4fc8048a0527d39": {
+    "sample_id": "S0123",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 262.5,
+    "lufs": -31.0
+  },
+  "8d8769cfc1c19fcca7e1975598e0d871e0f0cc96bdcbf51718bc6c05e865cf12": {
+    "sample_id": "S0124",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 88.024,
+    "lufs": -31.0
+  },
+  "97a4113be921980e4160dac5145f25fdef3f5845cd876c5dca5b4459a3ebe29f": {
+    "sample_id": "S0125",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 118.548,
+    "lufs": -31.0
+  },
+  "0b3ea35ad50359ceaa9e68beaf1742900cfd8823558e0c4be7173f4e5dfe0328": {
+    "sample_id": "S0126",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 64.663,
+    "lufs": -31.0
+  },
+  "79eeb147315a9c8009b7120398ca901eee0859edcd1347824e539e6a5dab4fb9": {
+    "sample_id": "S0127",
+    "onset_s": 0.035,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "a02f960f490651c19294167638228ff066d22be84d8abaaf9bef15a1774c0ce1": {
+    "sample_id": "S0128",
+    "onset_s": 0.035,
+    "f0_hz": 221.614,
+    "lufs": -31.0
+  },
+  "042b6422947ef14ff4fd03364bef25e4e6126c1570a5e3ecfd85530f94d88d1d": {
+    "sample_id": "S0129",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 72.772,
+    "lufs": -31.0
+  },
+  "483d1c86345122c3ae88e010cdf579b67377d3b625688de23931726b56e67e8e": {
+    "sample_id": "S0130",
+    "onset_s": 0.0350000000000108,
+    "f0_hz": 386.842,
+    "lufs": -31.0
+  },
+  "2af288ea280185f9c4af15699cbf399e18341b98601252a31355c864ea8c3172": {
+    "sample_id": "S0131",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "1b12295bc5517276c8eb7d49d2d410c5698926d2d8b4be3b34cd0aad2576802f": {
+    "sample_id": "S0132",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "e58aa293b18fb58beaff140937282d19175f9607e2109a09273b1b93bb225836": {
+    "sample_id": "S0133",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 196.875,
+    "lufs": -31.0
+  },
+  "15035b0f210480cea48f34a3976f4bbfd27dcf69dc5ecd04d9a512f75c290b87": {
+    "sample_id": "S0134",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "94b0acc59d771233147d64865734b7eb7a7961e2c020602dfd2855dd0f7aa3bb": {
+    "sample_id": "S0135",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 96.711,
+    "lufs": -31.0
+  },
+  "1da26378f841d19a64c632d30c42e81afeefa483af84e3d56a988e50db10290e": {
+    "sample_id": "S0136",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 196.004,
+    "lufs": -31.0
+  },
+  "8e36af92598bd63fe9d36110baccac0ff6b2a6e6a8cc007d8a61589df6496fd2": {
+    "sample_id": "S0137",
+    "onset_s": 0.035,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "f97345da67cd91711570c357ec0c5d9ea05299cd86f3f1cc6d529cc937a37b72": {
+    "sample_id": "S0138",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "ad38d1f99021fc30d4eef68793ab869b290fc523e794d77cac3a0c42ae8063cb": {
+    "sample_id": "S0139",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 441.0,
+    "lufs": -31.0001
+  },
+  "9ea5584532aa6947806f923e66fd4dfdf483af3f91a9403084c4766359cb1bb8": {
+    "sample_id": "S0140",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 216.176,
+    "lufs": -31.0
+  },
+  "1fd0d4ff76e654409c69c3f1763b48c4fbfa94179b3803c0fd3b7987f22ea0ce": {
+    "sample_id": "S0141",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 612.5,
+    "lufs": -31.0
+  },
+  "03d383b1cbb11bbf757ddc47a8b04337a0c1006b3cf22d97d4f36c969e208e3e": {
+    "sample_id": "S0142",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 1575.0,
+    "lufs": -30.9999
+  },
+  "57c405afb36f724e5ea610ffce27f0997e06db35d479569cee6930ca655a217b": {
+    "sample_id": "S0143",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 246.376,
+    "lufs": -31.0
+  },
+  "12661f771829266acd0d13db78f073a5802e6fca1e69f8ad968cce4698889eb0": {
+    "sample_id": "S0144",
+    "onset_s": 0.035,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "d4b463c999abd17b99e0b605134210da9edf408cbb149176ebbebc989b2c4573": {
+    "sample_id": "S0145",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 297.973,
+    "lufs": -31.0
+  },
+  "5c402b8735d419967a713cb3a8ab9503796a2bde54782afcda7752fdc713a5e9": {
+    "sample_id": "S0146",
+    "onset_s": 0.035,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "98197be9aa5ce4560030876c5180c3356ddb8ef628e1d3befa8493e4c645819f": {
+    "sample_id": "S0147",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 110.527,
+    "lufs": -31.0
+  },
+  "3007c214d2ab30a567e0581770418ab9e9bb43013f6323381b18186c664723fe": {
+    "sample_id": "S0148",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 262.5,
+    "lufs": -31.0
+  },
+  "d3bc043e139171c3ea3d21e0745216f745dccde3088e41bdb0be0402bae4a728": {
+    "sample_id": "S0149",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 165.789,
+    "lufs": -31.0
+  },
+  "f334d5cdb269ca1cb7ce3af59d806088d2cc5b289eb9b3b52f61052b97fa6047": {
+    "sample_id": "S0150",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 259.412,
+    "lufs": -31.0
+  },
+  "76dd7b91c9caf91368dc386cc5476cc554672358f5402e2692036a62d0eeb588": {
+    "sample_id": "S0151",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 191.739,
+    "lufs": -31.0
+  },
+  "8b320242cfddf6ad20e27446b558b49eecbfc7851a10b7708eea14edc3e343ce": {
+    "sample_id": "S0152",
+    "onset_s": 0.035,
+    "f0_hz": 149.493,
+    "lufs": -31.0
+  },
+  "1c25a6a5f8b5bc53bc9ada13788c1781c8b00044b3a3406a28666cff15c18680": {
+    "sample_id": "S0153",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 595.946,
+    "lufs": -31.0
+  },
+  "20ffe34b03026ac050fa59ae52028c4bf46d0fdbfe7d816722ae3704855ca558": {
+    "sample_id": "S0154",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "c696ea6361ae5713558922588441c7cef71c26b7653bd55aaca31d113a577f8c": {
+    "sample_id": "S0155",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 147.987,
+    "lufs": -30.9989
+  },
+  "320b9fb4ccfbfb2d241ef79442d1942e9e6e176cffea94245dbf31a64fc8296c": {
+    "sample_id": "S0156",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 490.0,
+    "lufs": -31.0
+  },
+  "5fb25969bfb8737f47bebf40d4fdd0b00ac8705f715fbcf0083fac5b54f6f4fc": {
+    "sample_id": "S0157",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 262.5,
+    "lufs": -31.0
+  },
+  "b9bde10b2f6c7575513d747a6f34979b6d16aab6828abf6877234170d7d12635": {
+    "sample_id": "S0158",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 148.986,
+    "lufs": -31.0
+  },
+  "f4c294cccf45e05f3020db2b736b5df3275f67adc59345372885f04a4c42ff0c": {
+    "sample_id": "S0159",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "f35636afbbae6b15a808277b63fd50ea9a03f916ad104a4d8c8f562781262a79": {
+    "sample_id": "S0160",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 290.132,
+    "lufs": -30.9999
+  },
+  "d129e9995d95eec005e38ebb6682597f1f4a4e4437bc9debaffecb97c5613160": {
+    "sample_id": "S0161",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -30.9999
+  },
+  "51fb6a44e355d2c84a0585f66385edf2749276ca7b33420165363eab8cb0d235": {
+    "sample_id": "S0162",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 306.25,
+    "lufs": -31.0
+  },
+  "6913d8872d564c2191161961d932ac62ded1fb7c27f8d54dc8fa4c01c1ab1565": {
+    "sample_id": "S0163",
+    "onset_s": 0.0350000000000108,
+    "f0_hz": 167.045,
+    "lufs": -31.0
+  },
+  "f87fe5e1b34b6e70cb5fa343f5b2fb09cf6da8913238258daa7d4c526151664d": {
+    "sample_id": "S0164",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 595.946,
+    "lufs": -31.0
+  },
+  "1a0aaa30293b92c18c7ef492393c86965419ce33c7597203c0504873b4947378": {
+    "sample_id": "S0165",
+    "onset_s": 0.035,
+    "f0_hz": 191.739,
+    "lufs": -31.0
+  },
+  "030746cec9dd56bd89d4d74bad602656d50ac29ded71f804b72eb113bf3e2d4d": {
+    "sample_id": "S0166",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 350.0,
+    "lufs": -31.0
+  },
+  "80f1c40744c57b72d6dd60d6dd5e9873625cd0e2707fcd03fd8c206f93138418": {
+    "sample_id": "S0167",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 222.727,
+    "lufs": -31.0
+  },
+  "6af2e0b544ca58ef9b851c3dee0668831fbafcd0909168203979adf735ed714e": {
+    "sample_id": "S0168",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 109.701,
+    "lufs": -31.0
+  },
+  "76353805050b0fc72dc6f274ac34ca7a66b8f082e7b807106e7ba0d680a7f123": {
+    "sample_id": "S0169",
+    "onset_s": 0.035,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "0c1917f292d19759c0bffb4785d439fd86c716942b271e244a004c2366c01634": {
+    "sample_id": "S0170",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "7539c0325dc57c69bd03d867ded7c3316190160b4bc22a4d8b21997f5a41847f": {
+    "sample_id": "S0171",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 69.558,
+    "lufs": -31.0
+  },
+  "475060d15cc5ccd92694ad928413ed916cd8c2506d5bb7b8880bccf2de5f9148": {
+    "sample_id": "S0172",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "2053788a1f949ac598a01c02edc90bf1264c69e9fcc7fec85eeba989bb98a414": {
+    "sample_id": "S0173",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 735.0,
+    "lufs": -31.0
+  },
+  "1335c2a99687cb56fe426e489890ed7bc4325d3195e636ee01ee7889ff196ef1": {
+    "sample_id": "S0174",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 147.0,
+    "lufs": -31.0
+  },
+  "f57a67667c56073326cc7a35544eee6fed27e45d14ccbddea94d719caf982516": {
+    "sample_id": "S0175",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 495.568,
+    "lufs": -31.0
+  },
+  "1dc7e5d4ce8caf26402d67574e0a11bc44aa1205badb1ee638e274fe018d6648": {
+    "sample_id": "S0176",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 397.33,
+    "lufs": -31.0
+  },
+  "23873c5ddb89b6c774363ff6bbce888d0449510eb53349edeeffb0b4b7c7d868": {
+    "sample_id": "S0177",
+    "onset_s": 0.035,
+    "f0_hz": 48.729,
+    "lufs": -31.0
+  },
+  "3d349f5172e68551932d9bbd80df559c8236d4638ba7010999ff07cb5a7c7a52": {
+    "sample_id": "S0178",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 259.412,
+    "lufs": -31.0
+  },
+  "7be525cb5f78f8fa67183cb51ea295e846bc9b0c6da368c24a5bb5a120f0b5be": {
+    "sample_id": "S0179",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 525.0,
+    "lufs": -31.0
+  },
+  "d13e51f51b388cca97216069e9866ee18c9c2002f43683d2b835b234946c95ee": {
+    "sample_id": "S0180",
+    "onset_s": 0.03499999999999659,
+    "f0_hz": 1575.0,
+    "lufs": -31.0
+  },
+  "0ee41b2f837c53f4e80ee8c44697c83e7c59324793ec0874e7c36606e248bacb": {
+    "sample_id": "S0181",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 147.0,
+    "lufs": -31.0
+  },
+  "b44417a784130e6e088610ee88a544774551737b1eb3e67a3c651af532bbec48": {
+    "sample_id": "S0182",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 386.842,
+    "lufs": -31.0
+  },
+  "f1cfcab6d5fb571dce87d55b127b32ea85f2bf0cce2062743a0b56a7fe867b88": {
+    "sample_id": "S0183",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 264.081,
+    "lufs": -31.0
+  },
+  "3c48d2d2448b10b5d3bd450e3ebc6fc502711b633b657e312a0607f4d141b069": {
+    "sample_id": "S0184",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "9eac889aaf10edbcd8e9c2c78a16e785b76db320d815b60dea6c0bf49ebbcc9f": {
+    "sample_id": "S0185",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 595.946,
+    "lufs": -31.0
+  },
+  "f44c82e8ce238d5a69d48a095856911bebee13af5b5520b5a5f8e365d664cf1a": {
+    "sample_id": "S0186",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 118.548,
+    "lufs": -31.0
+  },
+  "658d751ffcba5a2b18f321c345df3234c58bb288adf4b3f1467f93cefd9d1bdd": {
+    "sample_id": "S0187",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 220.5,
+    "lufs": -31.0
+  },
+  "8be5d6e2e657560e2019c230f05022d67f36149b8fad9e15c2bcc36c5776e03b": {
+    "sample_id": "S0188",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 147.0,
+    "lufs": -31.0
+  },
+  "4122c14bb230cade1728bd36230780756c9fa069d5b499adeb493840bcb202e2": {
+    "sample_id": "S0189",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 1002.273,
+    "lufs": -31.0
+  },
+  "9b236e2f96ebc0756ac89956ca139165803510908c82496f40434e248726a23f": {
+    "sample_id": "S0190",
+    "onset_s": 0.035,
+    "f0_hz": 295.986,
+    "lufs": -31.0
+  },
+  "77bda0b872261fc7513da853db0993be14c8f72ba790155f7a4626027b9958fd": {
+    "sample_id": "S0191",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 145.546,
+    "lufs": -31.0
+  },
+  "50ad89c262490f13c4286c4e1ac90fa0c2e5ef4bec11abda47b656804cb0f945": {
+    "sample_id": "S0192",
+    "onset_s": 0.0350000000000108,
+    "f0_hz": 232.105,
+    "lufs": -31.0
+  },
+  "8506697f5e5dc1a3063b5414ad101d86ca14451bddcd583c5a27855fbc96a0d7": {
+    "sample_id": "S0193",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "06d5a3c8601e4e6aeeaac807f21085fd10e42d7603c81beffc5a656533132c1c": {
+    "sample_id": "S0194",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 145.066,
+    "lufs": -31.0
+  },
+  "58135bbbee95f3f4146138d8fa6b3b225c5c2670ad1220528bc9b42fce6e58e4": {
+    "sample_id": "S0195",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 290.132,
+    "lufs": -31.0
+  },
+  "796f7f8fb1f7b523027d34189bca42ff2569a084a6213c35df99a60bedd5200b": {
+    "sample_id": "S0196",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 393.75,
+    "lufs": -31.0
+  },
+  "bd8159a1ff5d6aa7c4707cc31787c7863933cf8ed1365f482e8f2416f4a560d0": {
+    "sample_id": "S0197",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 350.0,
+    "lufs": -31.0
+  },
+  "37f52fd0ab3d691841d535b08daa11fb17aca270bfb096eb0af82a90e75d0b9c": {
+    "sample_id": "S0198",
+    "onset_s": 0.035,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "d728b47bed212b5507c8dbfbf6295f0851164104140e7dc3f43aaba131e4b0a2": {
+    "sample_id": "S0199",
+    "onset_s": 0.035,
+    "f0_hz": 260.956,
+    "lufs": -31.0
+  },
+  "5922376d9e4f621d1a522fdf47b735a710032a95a8a7b0398b2cf8e7a3f686be": {
+    "sample_id": "S0200",
+    "onset_s": 0.03500000000000003,
+    "f0_hz": 109.701,
+    "lufs": -31.0
+  },
+  "1d831779389a85d3c16923d5bed5a3efa482b2c875a0df8a59b32e95a7cfe5ce": {
+    "sample_id": "S0201",
+    "onset_s": 0.03500000000000014,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "d393c9e96113d94cf288bb0b61d09dfc70eb44c0186fd222b36ea8819ec56e9b": {
+    "sample_id": "S0202",
+    "onset_s": 0.03500000000002501,
+    "f0_hz": 501.136,
+    "lufs": -31.0008
+  },
+  "7c2e511cdbb128470cc320e8f889ce3a63d82d496da1c5f4b3c9f50d6852fedf": {
+    "sample_id": "S0203",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 441.0,
+    "lufs": -31.0
+  },
+  "46d91d85a99b20aa61df6a3baacd8e111d01cd5102801b60da1a4b9387772878": {
+    "sample_id": "S0204",
+    "onset_s": 0.035000000000003695,
+    "f0_hz": 294.0,
+    "lufs": -31.0
+  },
+  "6b26605e03bf5fc8f7bb2a7b8757591b46d925e5e112f593a716fefc528b296a": {
+    "sample_id": "S0205",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 185.294,
+    "lufs": -31.0
+  },
+  "b4b50ff3de1a2baaf942963ab60398e0f63aec83b7d966ef16f6aa883ab89d54": {
+    "sample_id": "S0206",
+    "onset_s": 0.03499999999999992,
+    "f0_hz": 146.026,
+    "lufs": -31.0
+  },
+  "701ab8ca2b30b5ead7290a957114e1421067548c17a12ac73e8c2dc663665bbf": {
+    "sample_id": "S0207",
+    "onset_s": 0.03499999999996817,
+    "f0_hz": 83.208,
+    "lufs": -31.0
+  },
+  "e407a5b7da943c6ad6ae7d704c50cf8b794cd47688a4008fe878f5d02fd479b6": {
+    "sample_id": "S0208",
+    "onset_s": 0.034999999999999976,
+    "f0_hz": 191.739,
+    "lufs": -31.0
+  }
+}

@@ -1,0 +1,1105 @@
+4714222ea3ec0e6588148e97ee1f90fe21438351ebd54d6316a5de2041865df5  audio/D0015/【扬琴】演奏技法 分截 第一遍.wav
+09a70c990b63b709d8f1efefaf23dc82990ea15740b79e2a4b5649c082dd9cb9  audio/D0015/【扬琴】演奏技法 常用演奏技法  第一遍.wav
+10b307fc85e9cf35020762d1ad5d9be492b753df222fe8e0a2a33d315c647730  audio/D0015/【扬琴】演奏技法 弹轮式的快节奏 第一遍.wav
+bca9e848ec6909f9c26199ca612829d921c1cdb342182ec1e58cd7430de53a4e  audio/D0015/【扬琴】演奏技法 拨弦 第一遍.wav
+c623fea9dce44598287303fc535a6ba6f9d49bafc842e92d05ad28f978bfa0a6  audio/D0015/【扬琴】演奏技法 琶音 第一遍.wav
+dc845b9f9adbb6577aa4e0b8377b3c6b37864be849ed0d7e4289f1231602e4f9  audio/D0015/【扬琴】演奏技法 轮音 第一遍.wav
+93b1c7079c414516d2c2c80bcfcbf679b9aa770f56ffdeb111c3372c369a085c  audio/D0015/【扬琴】空弦音 自然衰减 力度中强 第一遍.wav
+62f00c055af9cc7aaaf9eb61ed64cc637bddc4c9f6fac4062e35e2327b0720b4  audio/D0015/【扬琴】空弦音 自然衰减 力度弱 第二遍.wav
+ccf4b01771990b03183c1effdb9143180e3a7da86c476c20ffda067d0d6815d3  audio/D0015/【扬琴】空弦音 自然衰减 力度强 第一遍.wav
+baefe1aab7a366f612e6f00f72429e64fdc8b009314e09a78789095f751ca3ec  audio/D0015/【扬琴】音阶 中速 力度强 第一遍.wav
+72b9e52fc1a1ef4d3c7cf453815da3cf6d7dff011f61caf9465b3cf2a5adf2b0  audio/D0015/【扬琴】音阶 慢速 力度中强 第一遍.wav
+68f5b6ff96499097bebe41d941523e3844f6d784332df3d599ff7c07f2af8297  audio/D0015/【扬琴】音阶 慢速 力度弱 第一遍.wav
+872d26511aa45229d9e1f056878a6a142832c08bfb6f0d8af05caafe5203e45a  audio/D0015/【扬琴】音阶 慢速 力度强 第一遍.wav
+265fb09ce7f6699bc838f8bc11e4adb8d9d0185580327c03a5e06c0dfa25d6a0  audio/D0015/【扬琴】音阶 自然衰减 力度中强 第二遍.wav
+f90c363e2789e29eebeb236c85f20a06e623c823b6f2b8fe7e0ee4e1cea132d4  audio/L0313/【佤族独弦琴】乐曲片段《佤乐记》.wav
+6faa95c642ca7f0cea139d877dd771fc87d15ead042fc432b54c7a34618c89fc  audio/L0313/【佤族独弦琴】演奏技法 压弦 第二遍.wav
+ae039e44edd40814c719c741581eb1b6a8aa7edbe62d445f7d065ca1af629f00  audio/L0313/【佤族独弦琴】演奏技法 左手滑弦拨奏 第二遍.wav
+0b133b1f8fe441d0414b306cba313f087e2b171c126a9d978ff541703b2e158d  audio/L0313/【佤族独弦琴】演奏技法 摇弦 第一遍.wav
+6941e9f8319041531fda6d324e1ed91e334efe565526dc3cafb04319c9281872  audio/L0313/【佤族独弦琴】演奏技法 滑音 第二遍.wav
+1e672a6db57084c6f40d629543b2c7113fd5bf71908e55abd7b3bed857187553  audio/L0313/【佤族独弦琴】空弦音 自然衰减 力度中强 拉弓 第一遍.wav
+77e6e7bc7c93a79ddc2c81f2edbf3a29b38aaa0595964f6871964f9b46473f0c  audio/L0313/【佤族独弦琴】空弦音 自然衰减 力度中强 推弓 第二遍.wav
+34bfc26d2bc191cac7e03312daac8a6c05137af19219a0743944b7dd883daacd  audio/L0313/【佤族独弦琴】空弦音 自然衰减 力度弱 拉弓 第一遍.wav
+1dea4cab96c9df3220bee29f49b7d903b97d84b5ca5096919ebc74e313545fbc  audio/L0313/【佤族独弦琴】空弦音 自然衰减 力度弱 推弓 第二遍.wav
+4171a8569182283e4619a2caa407655aae665837517d40861ddd02af8875b7b1  audio/L0313/【佤族独弦琴】空弦音 自然衰减 力度强 拉弓 第一遍.wav
+68d4555284ee012a43a3b6a83a82eda4c2768d14acca95027fe8aa5efd86f55a  audio/L0313/【佤族独弦琴】空弦音 自然衰减 力度强 推弓 第二遍.wav
+c29d35fbb7901a24208ff5c20e1cf549eef7a2102bde644a91887075920868fd  audio/L0313/【佤族独弦琴】音阶 中速 力度强 第一遍.wav
+aab30a7a1c0224bfc1d48d9c4c7b45ca9ddc920266a1cdc9afef39e1d0ecacea  audio/L0313/【佤族独弦琴】音阶 自然衰减 力度中强 第一遍.wav
+262f76d71858eb01081a368af67047b30c65bd9dc65755d26e6a36e66be7b178  audio/L0313/【佤族独弦琴】音阶 速度慢 力度中强 第一遍.wav
+a45f5ea3eb3114046c5a190b087071e26561308c33c06fe51cea5993e0626553  audio/L0313/【佤族独弦琴】音阶 速度慢 力度弱 第一遍.wav
+011378a01fe5c4c46ddbfe821db6e7d4f7cfa34dc2012ca4d1b47059ab2016a1  audio/L0313/【佤族独弦琴】音阶 速度慢 力度强 第一遍.wav
+d523c5b74516b7abcd42db5870e50612c13d7c7332ac775b39682d22f1d8218c  audio/L0314/【葫芦琴】乐曲片段《山寨琴》.wav
+a56f779bae40afaae7f43657d0735d5251b742ac668782c9e3f9847c833e4014  audio/L0314/【葫芦琴】演奏技法 双弦 第一遍.wav
+4b248b27a7b91908e9e98ca02431defaec0936d45fda75a5cb91abcc8c1a50ec  audio/L0314/【葫芦琴】演奏技法 双弦 第二遍.wav
+360d3ac4fe1ff91d1fd9cc80d06dbc12d2b36985f5cffc488c72833da602aa0b  audio/L0314/【葫芦琴】演奏技法 打音 第一遍.wav
+a2ed7c83bdcd9810393d485a2e0b8ee20d74dcb199e6b40a78c7216bad6e6d68  audio/L0314/【葫芦琴】演奏技法 打音 第二遍.wav
+c5e220380ea403640e2de31918962c4b022d12ef193b24cf1984c83680aadf11  audio/L0314/【葫芦琴】演奏技法 揉弦 第一遍.wav
+ca6a253108a8feae986ec20cc4034ba09d9c167a2f86a031e8dad489759b46c6  audio/L0314/【葫芦琴】演奏技法 揉弦 第二遍.wav
+9cdff5635e47b142b5cc99318af1ef38abf713b5dfb49e5da80b9c5270320832  audio/L0314/【葫芦琴】演奏技法 滑音 第一遍.wav
+1e55d4305eec30a38c549fae38595696c6705a61c822a2675a136ed28d0637a3  audio/L0314/【葫芦琴】演奏技法 滑音 第二遍.wav
+7e8943dee8552dcf325184138b65965c2fce39ea4305e31e728cfe944051e9f1  audio/L0314/【葫芦琴】演奏技法 跪指拨弦 第一遍.wav
+eadac6750729f6b692a676e30f5f659a7330b1a27b02537386a5272c5ce5f9cb  audio/L0314/【葫芦琴】演奏技法 跪指拨弦 第二遍.wav
+fd4b1a9519a6f78fb9b2f8cde49de8b74d134d38c22009697b9967b3439aeac8  audio/L0314/【葫芦琴】演奏技法 连跳弓 第一遍.wav
+d71c9823f7e0ec7012499ea885d361f31afbc0c9ca00deb39500a900dbba77a2  audio/L0314/【葫芦琴】演奏技法 连跳弓 第二遍.wav
+352d95aa22c4552ad1837c711606c8b6ed20c916b21cd9fed2c09047db07fa01  audio/L0314/【葫芦琴】演奏技法 连顿弓 第一遍.wav
+46406318f5f8fd2255836fbf97e63d7e4e4791dad99480cf6dbddc20a8cd2b88  audio/L0314/【葫芦琴】演奏技法 连顿弓 第二遍.wav
+ed16fd75896f3b1e4d5507596d59cb491697973a054a3467a6cea6aa16df41c4  audio/L0314/【葫芦琴】演奏技法 顿弓 第二遍.wav
+139f74f8cc8ed29a3cff2f031a1bf8f8e832caea6212621d1c12aab377054ef1  audio/L0314/【葫芦琴】演奏技法 颤音 第一遍.wav
+b926b641317cb61ac6625ba5be12ff8e8be5cd630e2f963fb3cec6de49e4a321  audio/L0314/【葫芦琴】演奏技法 颤音 第二遍.wav
+0bb1025af347f4b82fea7eaf57cecf8c74d12ec347be3460d7961fc7918694d2  audio/L0314/【葫芦琴】演奏技法顿弓 第一遍.wav
+35d725b83b93e39a03dce729b0ee12a485b7ee5d1be6f2bea804537b4e552669  audio/L0314/【葫芦琴】空弦音 自然衰减 力度中强 拉弓 第一遍.wav
+1be4fa75a50f208c851544ee049c98d1fc5c60af9a27cdc7eab27c05d3e1520f  audio/L0314/【葫芦琴】空弦音 自然衰减 力度中强 拉弓 第二遍.wav
+6ac166affe991a8b7e62beddd8f11cc29ad95a679e82fe17c8cc57c69e761159  audio/L0314/【葫芦琴】空弦音 自然衰减 力度中强 推弓 第一遍.wav
+250d11b423cf2046ab97bcd962c91d91e8c80ad74de9656953fc082b4ed0e881  audio/L0314/【葫芦琴】空弦音 自然衰减 力度中强 推弓 第二遍.wav
+9e210b4e3ff96591666f990a7fea3a1bbd2f479ac117b97f52b782ed92c13fa5  audio/L0314/【葫芦琴】空弦音 自然衰减 力度弱 拉弓 第一遍.wav
+f5f92d13a1a34bf92f158da4b6232fa146e11e97a527f2c736fbcf7719f6678b  audio/L0314/【葫芦琴】空弦音 自然衰减 力度弱 拉弓 第二遍.wav
+17954582cfac8327d6b1ed71b85e61bd87f93e8e838cc840600d39f5306039ef  audio/L0314/【葫芦琴】空弦音 自然衰减 力度弱 推弓 第一遍.wav
+166397e77dd7a38e20dbbc16f4698f10d41c9082467c8ef2cf80a366dc204f09  audio/L0314/【葫芦琴】空弦音 自然衰减 力度弱 推弓 第二遍.wav
+b65087f5ec0a720ab6bede301eafc7f04b773897a61bbd2c05a8586dca0e84eb  audio/L0314/【葫芦琴】空弦音 自然衰减 力度强 拉弓 第一遍.wav
+bfc0dab7bd574852fa1fd4cbbca4a3d5b23a2bdc75f15d132df4c68ec6edf010  audio/L0314/【葫芦琴】空弦音 自然衰减 力度强 拉弓 第二遍.wav
+c4086a99630b8b00e1f3575fa9254848c4eefd31786013264fb2658f6f6916ad  audio/L0314/【葫芦琴】空弦音 自然衰减 力度强 推弓 第一遍.wav
+8c5b74695841e6ec623cf8256eff50f6d5e9a8de14ee0c4b240f65770ce45689  audio/L0314/【葫芦琴】空弦音 自然衰减 力度强 推弓 第二遍.wav
+065202e01a648f388f7b949922b0d12a6b7dad94590f8f96f45aaf6434045727  audio/L0314/【葫芦琴】音阶 中速 力度强 第一遍.wav
+18c0f95aa1ea9e1e09220fb28208d07b08bceb3613d9e1569b4912cedd5d1c2a  audio/L0314/【葫芦琴】音阶 中速 力度强 第二遍.wav
+916c5f23557e5a2fe6e532020a31936e19175c734e5156535c97655dcc087cdc  audio/L0314/【葫芦琴】音阶 自然衰减 力度中强 第一遍.wav
+01f58fdffc1a8615efd1ded83e2fdc8316b69ea2fee4b36bfa802dae9f90bc94  audio/L0314/【葫芦琴】音阶 自然衰减 力度中强 第二遍.wav
+d7969cf72c85dbcb57ad2eb38bd8aef0a75238dc1ac9ccd97290120ee31d2f66  audio/L0314/【葫芦琴】音阶 速度慢 力度中强 第一遍.wav
+5fa984d5301e19d9cf0c23f6b663a433157e22522ea5d261e332ac3e0d46a39e  audio/L0314/【葫芦琴】音阶 速度慢 力度中强 第二遍.wav
+4696ee7738a41c0942b24366476def3295d861ce9d84b41cba0dd34ec0d320c8  audio/L0314/【葫芦琴】音阶 速度慢 力度弱 第一遍.wav
+ab03edf21055177c792555ff107eeeca542da19d3686b8f72596546ae1d92e22  audio/L0314/【葫芦琴】音阶 速度慢 力度弱 第二遍.wav
+ad1f520174dbd376e337e1c1be71eac34e39a7255a7b35b8914c2d77aa1b26a0  audio/L0314/【葫芦琴】音阶 速度慢 力度强 第一遍.wav
+b1bd2d8afdedd89edf546120fdf4d004c3ba6cd33db9f6cddf8a4125b20296c0  audio/L0314/【葫芦琴】音阶 速度慢 力度强 第二遍.wav
+d80a036299d953ee72231e790968267d7aa22035ddf9051407ac14cd2f9cfcf6  audio/T0006/【陶布舒尔】 演奏技法 勾 第一遍.wav
+c49ac8d613af4d360e9adfe5e68005a40ea9c0db3086122b189d9162881ae0e2  audio/T0006/【陶布舒尔】 演奏技法 勾 第二遍.wav
+7e06325d1b0a62ed949db05e201cba3dec39d6afc51e4e2533f65ed2fd33e8f4  audio/T0006/【陶布舒尔】 演奏技法 打音 第一遍.wav
+3a7aa0164099eb49c3e560c47d4fd34538e11aa555d2d32b66ae80f0e42bbe1b  audio/T0006/【陶布舒尔】 演奏技法 打音 第二遍.wav
+4380cf4f509fbfb9fe36306e5273bdd4e2fb5f24225d479737cbe33a74c39b09  audio/T0006/【陶布舒尔】 演奏技法 扫 第一遍.wav
+6da0ec869b703013d99dbdfc0fcf4411672e6a80d01966c2fbb1fcd7e84f8b4c  audio/T0006/【陶布舒尔】 演奏技法 扫 第二遍.wav
+703956c4e09a0c2eb7b54399322c30d7692c4323e7454569067ff176d58f4700  audio/T0006/【陶布舒尔】 演奏技法 拨音 第一遍.wav
+1bd6dc80b7f0caa3081005c189adf49141fed1db05efaeff057183f1a5f6a05b  audio/T0006/【陶布舒尔】 演奏技法 拨音 第二遍.wav
+b3a293cf412a69a48054bbfd0748bcc968e20299e4efac705b3450f89d295001  audio/T0006/【陶布舒尔】 演奏技法 敲 第一遍.wav
+7c05a2de3174df4488353ca95524b53be83dbcaa436440fde5ead5b1a8a11f1b  audio/T0006/【陶布舒尔】 演奏技法 敲 第二遍.wav
+7c0aa2fe0708ca8ad96607732cb7276f1e68bd318eb76c2aff1f3032d8fe269e  audio/T0006/【陶布舒尔】 演奏技法 滑音 第一遍.wav
+be962560bc726fcd7243b4eda9a941ff8cccc48bc014b3b165963f8053311eda  audio/T0006/【陶布舒尔】 演奏技法 滑音 第二遍.wav
+00f3d7287beeacdfc94875587927a9f50c4182417d2d533621be1c42220d11ac  audio/T0006/【陶布舒尔】 演奏技法 颤音 第一遍.wav
+b8dc183ce5f6fc6b2ae350487accdf6df14b35fc47942b9e75d072460ed4d07e  audio/T0006/【陶布舒尔】 演奏技法 颤音 第二遍.wav
+9809470c040cf37bf231be8493d89b083317fbd8f0c791398f8298b60baa9d4f  audio/T0006/【陶布舒尔】 空弦音 自然衰减 力度中强 第一遍.wav
+5c45b865445a15a57998f4b4b05ae7577e01467f93f8aa169b57d401c310eced  audio/T0006/【陶布舒尔】 空弦音 自然衰减 力度中强 第二遍.wav
+851d003a15e05f203b859be65eac10db4d96ee0bbcdf4ce2c8cb7caefb75d3f9  audio/T0006/【陶布舒尔】 空弦音 自然衰减 力度弱 第一遍.wav
+8675d18ded297078674ac43dab94db7b1cda3922ba229a5e60f8e46f16451fb2  audio/T0006/【陶布舒尔】 空弦音 自然衰减 力度弱 第二遍.wav
+2ae71f73a22128ba6e12659d839dc3a5a8bcf106dd5c1247e1768a00266f13e2  audio/T0006/【陶布舒尔】 空弦音 自然衰减 力度强 第一遍.wav
+1675d4972cc4271d9f2cd0c678fde3f650dfde89f020054f4c622cc9f90ff39c  audio/T0006/【陶布舒尔】 空弦音 自然衰减 力度强 第二遍.wav
+339edb22c73e0d7c36df606e9106d1f3d2c850bd43fcc337ea31d8f636b605e9  audio/T0006/【陶布舒尔】 音阶 中速 力度强 第一遍.wav
+7a8037ec324da8b88e61d7f3f58fdb4717b7376c00b650fd9dcb730ff76716c9  audio/T0006/【陶布舒尔】 音阶 中速 力度强 第二遍.wav
+5c9db38dc575ee58694a4353d6c05ac1c657b09894a18dac68aaf50814352909  audio/T0006/【陶布舒尔】 音阶 慢速 力度中强 第一遍.wav
+e81dc42ef9993444ef1fa33bfb30584eb4917e107915a055a9a36ddc479f1644  audio/T0006/【陶布舒尔】 音阶 慢速 力度中强 第二遍.wav
+40ce2e862052f20d330bc07ce3a245fa97568a08eb7864f97a3e9c75650aeb56  audio/T0006/【陶布舒尔】 音阶 慢速 力度弱 第一遍.wav
+b39581be29fe7f58baf2242cf8a0b9557f1275f1fffb8e489bc7ff3a48ceb0d5  audio/T0006/【陶布舒尔】 音阶 慢速 力度弱 第二遍.wav
+a42d6b3464018a3dd7502467a008965bdd7af0eb2f394e198195b246786249a2  audio/T0006/【陶布舒尔】 音阶 慢速 力度强 第一遍.wav
+6ff1d0a7e1be4b0d4d1c5f7230a90550b55edd969a9dc4b0fc31197c10a84656  audio/T0006/【陶布舒尔】 音阶 慢速 力度强 第二遍.wav
+fbd478aef6a394296f5bdb7912c11a41486b2cee114c191a8a7bfe448896c4a8  audio/T0006/【陶布舒尔】 音阶 自然衰减 力度中强 第一遍.wav
+f1ba257fb05e740e9f123597d06e1ca7c668aa0d88da5bac50c01ee1b993a0d7  audio/T0006/【陶布舒尔】 音阶 自然衰减 力度中强 第二遍.wav
+4fea7a102665aa2410eddc3cbfbec233e8f073db7f13984c110384303b4b89f2  audio/T0007/【雅托嘎】 演奏技法 上滑音 第一遍.wav
+716524dd1e5b6735c31620605cb836493f3cb330741ddc26cb41f4d559d1ae97  audio/T0007/【雅托嘎】 演奏技法 上滑音 第二遍.wav
+86b55ebc02ccd2330ad36f3d3a226f6792395cc29143452b90581b1f84698070  audio/T0007/【雅托嘎】 演奏技法 下滑音 第一遍.wav
+796b05ce78d6ff7db1488e0d13172ff74b2ed4b56e290afe81b6afead0b16562  audio/T0007/【雅托嘎】 演奏技法 下滑音 第二遍.wav
+fc90aab546b07a2e78ef3498b441ec7f27630a48825bd60802d2056922186f53  audio/T0007/【雅托嘎】 演奏技法 中指勾 第一遍.wav
+a13e20ff73da64a5216f68fbce9ad53d089bf60f507ab51a61984bdd25a383c9  audio/T0007/【雅托嘎】 演奏技法 中指勾 第二遍.wav
+f35491a2ef46476ee37dad850922ff4431831f65673eb2cd3fcf572172d98252  audio/T0007/【雅托嘎】 演奏技法 中指踢 第一遍.wav
+8d82175e53b3c6dbcf1633b1e82545357b8214fe3800f16cbc477a9a0a646ddf  audio/T0007/【雅托嘎】 演奏技法 中指踢 第二遍.wav
+7902541c2497c91d18d2d94f875a4d45f3d2e4364cd57097934f65611edb8976  audio/T0007/【雅托嘎】 演奏技法 大指劈 第一遍.wav
+cb2918d4fc4e0f0cb7b749a41117e9da960b7212adfa28de70710565701ea877  audio/T0007/【雅托嘎】 演奏技法 大指劈 第二遍.wav
+c23be319b4b6047d67de1ac2302351523204a2c8e00b7b7425ade597d21a1df1  audio/T0007/【雅托嘎】 演奏技法 大指托 第一遍.wav
+96c97f57ddd35c6f9e6328aaf68df31fda8a01f3bab832a88c269368a361337c  audio/T0007/【雅托嘎】 演奏技法 大指托 第二遍.wav
+25b9a5d987a56d441bf4b2dc2deac1847993747b84d02b41932a0026d8fe5598  audio/T0007/【雅托嘎】 演奏技法 扫弦 第一遍.wav
+eb4e1263d786b6f008941d9acceedcdc6a05b4504b7f1c8e6817acacff32c11d  audio/T0007/【雅托嘎】 演奏技法 扫弦 第二遍.wav
+7286eacd460bc86151fcb6af3d78d2744def329426980e13783d565a292d0f61  audio/T0007/【雅托嘎】 演奏技法 揉弦 第一遍.wav
+3f70fc62129c133b3ec79167b6fabed414cbb0d465dd7b80b89590f67fb4bbb0  audio/T0007/【雅托嘎】 演奏技法 揉弦 第二遍.wav
+bfd44801fb3b4ff65fa418c166d89a7607e4cfeea7f561b497c90da19ae32961  audio/T0007/【雅托嘎】 演奏技法 摇指 第一遍.wav
+de977d01d3fa7702c06faf417e4bf3dd0ef4e0a28e52f70c1971db5f8c7fe58d  audio/T0007/【雅托嘎】 演奏技法 摇指 第二遍.wav
+1b27ce700eeae224200d65cab98b4bed254884c673ab5c1172586fcd800a346b  audio/T0007/【雅托嘎】 演奏技法 颤弦 第一遍.wav
+d833403bcd24da4052dc9405e95d043fc03673a935222c2b11477bc3467537ea  audio/T0007/【雅托嘎】 演奏技法 颤弦 第二遍.wav
+7809a9f14876267fc74a72ce7474a2ac23511957a4c64e88bb01bd7a85b74b8d  audio/T0007/【雅托嘎】 演奏技法 食指挑 第一遍.wav
+3fe4bf1013c6e012b77ff8fdfd3e973d4ae84599350d64971ae133249a9067ee  audio/T0007/【雅托嘎】 演奏技法 食指挑 第二遍.wav
+03d11f886a345b78e055c52087bcfb0f577eac2e553fbd89248e60e0903c8c1d  audio/T0007/【雅托嘎】 演奏技法 食指摸 第一遍.wav
+aa82f8f020c76e7cde8d0c7f4069ea148c8222510d8fdd5a6e1615a8d9e2e2e6  audio/T0007/【雅托嘎】 演奏技法 食指摸 第二遍.wav
+a1845dffcfa768235f86fa1b80bf79abb342640da4b64c2bf70ef719f03671c6  audio/T0007/【雅托嘎】 空弦音 自然衰减 力度中强 第一遍.wav
+684844e39e2e6cf211e8cd70ead8ca68a92a02b7a331b3b0a19d8a78238757e2  audio/T0007/【雅托嘎】 空弦音 自然衰减 力度中强 第二遍.wav
+b71cde2f54be541c165d48db778f9cebe5fa721019e3d2a75a790af3697f3b18  audio/T0007/【雅托嘎】 空弦音 自然衰减 力度弱 第一遍.wav
+38a9a5c22a3d8c58b60c60a92440327c17e1f60659292c551b3b008389ce19f9  audio/T0007/【雅托嘎】 空弦音 自然衰减 力度弱 第二遍.wav
+2a7fa2379a20a24572e415ef101c63db0baec9b50979a073040b4f411d55b5e8  audio/T0007/【雅托嘎】 空弦音 自然衰减 力度强 第一遍.wav
+547b49d8858c0e0c019fa67682b8c19af48f6764ce1453376d517e2555ea8db3  audio/T0007/【雅托嘎】 空弦音 自然衰减 力度强 第二遍.wav
+4d06d25ba6cb6fab5f1ebb696a4095a4d2c4320e3a104a477a0409131a69bd6c  audio/T0007/【雅托嘎】 音阶 中速 力度强 第一遍.wav
+68a47438be40d9a7f37c3e33e39d13420951bd767f90cfcc6a662cee905f9025  audio/T0007/【雅托嘎】 音阶 中速 力度强 第二遍.wav
+6c5b05caeaad50d87f92e3d07269d2e9aec6ef131578975e1819ff856a066ade  audio/T0007/【雅托嘎】 音阶 慢速 力度中强 第一遍.wav
+f934eafadaa01d937525379533034f29990037b7078fa18152147b19f381c0dd  audio/T0007/【雅托嘎】 音阶 慢速 力度中强 第二遍.wav
+5d59544d2f80137ae2ff52c6bd88275ac27d90d5f47cec5d19cbddf1d73c9de5  audio/T0007/【雅托嘎】 音阶 慢速 力度弱 第一遍.wav
+be65ab40ff7b0460cbffd6a45517eef6eb4ba9818c79470203470439dd84d936  audio/T0007/【雅托嘎】 音阶 慢速 力度弱 第二遍.wav
+8ac3ccf1bb0bc31b6b5cc3fa988490555d34e516a9ba0f336d6149ae4ca5623b  audio/T0007/【雅托嘎】 音阶 慢速 力度强 第一遍.wav
+682105f4cfbf351c9a5c1d129dbd77ca9b8d1e72e924ec0974ad2717b9282cae  audio/T0007/【雅托嘎】 音阶 慢速 力度强 第二遍.wav
+5f96fc26ffb7fbff2bba96204e03afe5b9713a99756d82a2a26dbe14a7384f98  audio/T0007/【雅托嘎】 音阶 自然衰减 力度中强 第一遍.wav
+a45270ede5862383514b12cf37ebd001af32515971552b4dcccd9e327ac1ae28  audio/T0007/【雅托嘎】 音阶 自然衰减 力度中强 第二遍.wav
+6aab6647bdf5c47dd1d9bf9bc4668a7c461a676f83e48c232a9a34bdedc53738  audio/T0078/【四股弦】 演奏技法 华彩 第一遍.wav
+e3e549bd2338421bd3a7308c08a0322dc358c527652eed0ef45ccc8cdb118f42  audio/T0078/【四股弦】 演奏技法 华彩 第二遍.wav
+e95f04573d09ecff26c5978fd1c29df2d2e77131f6e2f6da51e5ab9003feceb0  audio/T0078/【四股弦】 演奏技法 连音 第一遍.wav
+61da0a0a2be49d89dcf26fb375e73f5fb4840a68f273f4e68a0ea6f2f1b70aa6  audio/T0078/【四股弦】 演奏技法 连音 第二遍.wav
+ea3b28f1e73046e18b36735cc79fc03d5792f8a0e795e092d7e71eba7b7a9d17  audio/T0078/【四股弦】 演奏技法 长音 内弦 第一遍.wav
+05703b94919360ec106316b857c1246dbcc340d40bf742aaa5261b851a9a0aee  audio/T0078/【四股弦】 演奏技法 长音 内弦 第二遍.wav
+031d8fcc86d26b0877f5fdcbf79fcbad2b078d027e558fea33d8aff3efac68da  audio/T0078/【四股弦】 演奏技法 长音 外弦 第一遍.wav
+b072808897a18acbf9e68bd67591fc6ff9d2b0ce63433baf34aabc7cbc21b36f  audio/T0078/【四股弦】 演奏技法 长音 外弦 第二遍.wav
+0c25f2591d7d2676e8a6e2476c81e64e0e475e2931a2f8405924d7c82be0746a  audio/T0078/【四股弦】 特有演奏技法 轮指1 第一遍.wav
+0257cd7e88dcd7b8fc307d9836d081630087250e66dc8d8e20de7252d1ecdd3a  audio/T0078/【四股弦】 特有演奏技法 轮指1 第二遍.wav
+ac1049c60e820f6d38ac377daaef5d6a638af6654f5ae3fa893a2c8abfc682fe  audio/T0078/【四股弦】 特有演奏技法 轮指2 第一遍.wav
+d6be5c330e75cac7f8a1b07ce5818f41ba5b6f6b3dc883fc8a37a8bed1f7ad54  audio/T0078/【四股弦】 特有演奏技法 轮指2 第二遍.wav
+87c56c9fa5cb876543dcab0c998aee5d658f20c3122ccc6fc1053c341f94c482  audio/T0078/【四股弦】 特有演奏技法 轮指3 第一遍.wav
+b9bcefb5fbcc16e317a908f5f1fc4a757ceafdbb61e981e52f1ec7f6dfc2a157  audio/T0078/【四股弦】 特有演奏技法 轮指3 第二遍.wav
+91c09e8d125516869ea814ad13ae88f6d9e12a0eafce8652009d34374fc98c25  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度中强 内弦 第一遍.wav
+8f4c924c3a7cf16c2c520f7ba35ac5aaee58673a18ac78913c7e5ed0cb37621f  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度中强 内弦 第二遍.wav
+a988d35a3d0cacacbe34459e4cb6c2bdde5b6b0a0206cf96890b31adce39df02  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度中强 外弦 第一遍.wav
+cba6fe070a6509514ef62cfbbf222b938106495fdbb1b8579bbba549070620e3  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度中强 外弦 第二遍.wav
+139853aafdb9c3847fba9bef87a996291984171471d78fe4ea1219687d83a2a2  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度弱 内弦 第一遍.wav
+4a77034a3c926318a43124309ae9e271736d00f5ef102c53a5eee90667e062b0  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度弱 内弦 第二遍.wav
+8ad8a1b19556828e8fe2a7c869066484cd890c96c49c54fd98921c8b1f04f36a  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度弱 外弦 第一遍.wav
+06912374ac16fb94a9b008203832d7aea5ebeb9e6293335a4a48da0098695c9e  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度弱 外弦 第二遍.wav
+8f98c0233a2be0677eb7fed1dc0faf2137660003977a5a0eb6855aa5a93e33dc  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度强 内弦 第一遍.wav
+978c3430c68e2a9c8261af84dee0f2d9b4ff43f6b40e407fde0ea3627055241d  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度强 内弦 第二遍.wav
+110b439d769c208c4c83f67eb70538e88d9de279d6cd0e0ed4be0c4f38acabf1  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度强 外弦 第一遍.wav
+e762230395463a78aa22e59efe1c44508827c817d1cd857b1f519bca94705998  audio/T0078/【四股弦】 空弦音 筒音 自然衰减 力度强 外弦 第二遍.wav
+b4148ad19533c3400ca003b679e03329001a052660621d632b9c33759269375a  audio/T0078/【四股弦】 音阶 中速 力度强 第一遍.wav
+e0b9087da330a64cef2dbee2a59e3752be6fe217c177d3ae2b73812024318dbb  audio/T0078/【四股弦】 音阶 中速 力度强 第二遍.wav
+900b5458485a7cdd4a3a518ac7cd22fa3b11b19ddb94f48b8a1732bd9e4f9e8d  audio/T0078/【四股弦】 音阶 慢速 力度中强 第一遍.wav
+20b5185cf7c7d685ed0633b74890abab099bf297e403b59e11e888e8270dd3a1  audio/T0078/【四股弦】 音阶 慢速 力度中强 第二遍.wav
+fd42901450d73a2e1ca96138f29a5fbdc0d47381d01e2365755132f1bde3b731  audio/T0078/【四股弦】 音阶 慢速 力度弱 第一遍.wav
+96e70e9dfec0823bcabe4d8d24e50ddb84d73ee5c83aa3cfa5bfddc15fbc93fb  audio/T0078/【四股弦】 音阶 慢速 力度弱 第二遍.wav
+d64232e94cea7c58e5e3c7ccb3b604ce5dfdcf475d3a360f9658301db433933f  audio/T0078/【四股弦】 音阶 慢速 力度强 第一遍.wav
+24f729f5e0c091920efed661fab6d9a6bd8639395028d503e4cdab6dfee675f9  audio/T0078/【四股弦】 音阶 慢速 力度强 第二遍.wav
+0c78f4965ce4493daf5f04378df51cf70865616655b5b79781dc79f6cc8cec3e  audio/T0078/【四股弦】 音阶 自然衰减 力度中强 第一遍.wav
+a0e53ecc89a86fd3593ff6204336d2a9e408acdca7f2db1d8391b2586d366f13  audio/T0078/【四股弦】 音阶 自然衰减 力度中强 第二遍.wav
+29256e37ecb56951f600234cef4966f308048f0a8edbeb0955009292184d71ee  audio/T0081/【玄琴】 演奏技法 滑音 第一遍.wav
+ca2617f184e42faaee3de65932a40074a4dd385f195bb0b31e8654bc8fa2ff7c  audio/T0081/【玄琴】 演奏技法 滑音 第二遍.wav
+37db40d0734214c84b59b406ba54b6b4d136a09b6faafd4a3750e26391167e85  audio/T0081/【玄琴】 演奏技法 颤音 第一遍.wav
+197aa7bd227bae37081752bef8d21fcf0f00996b0f513c44dc6bbc060738cc3e  audio/T0081/【玄琴】 演奏技法 颤音 第二遍.wav
+404521d626979b1ce40c9bc8973533452d7f9049e10e27b1ce3a78042d08d54d  audio/T0081/【玄琴】 特有演奏技法 第一遍.wav
+bd6f4a9087d58c93239c633ee475366b49f63ec0525352edf4cc4972a3891144  audio/T0081/【玄琴】 空弦音 自然衰减 力度中强 第一遍.wav
+5da20805228b6b3bf4591d287c4b8c6aa713b7299d65a5d8b8c15503bb1f667d  audio/T0081/【玄琴】 空弦音 自然衰减 力度中强 第二遍.wav
+c90d5f2e7dbecbd1794bb68a4666143eb16cb5b3bc66269653430b884e0af88b  audio/T0081/【玄琴】 空弦音 自然衰减 力度弱 第一遍.wav
+5da4020dbb5d8419f0c2509e1eea58d05d5057035bf37432629f273ebda30705  audio/T0081/【玄琴】 空弦音 自然衰减 力度弱 第二遍.wav
+979b4c67c8cb9a69ef9e57dcabac95c365f00944c2e1d0cec5e031dd6c71d708  audio/T0081/【玄琴】 空弦音 自然衰减 力度强 第一遍.wav
+8771cb424a43cb98569ab01c8881642504472c1c8eb97da392467b6dd367621b  audio/T0081/【玄琴】 空弦音 自然衰减 力度强 第二遍.wav
+2d4b059af655022290ff2e0c4ad6840568aaa5a8e28d878f14475d27eb623fbe  audio/T0081/【玄琴】 音阶 中速 力度强 第一遍.wav
+f64ad91e737014c9b74492a79d3e1b26090578bf948c2ee73881d50deeac5122  audio/T0081/【玄琴】 音阶 中速 力度强 第二遍.wav
+6f6536972a26710be1f21686c5dd3c26aeba9266b2bc113197d6eed135f7acca  audio/T0081/【玄琴】 音阶 慢速 力度中强 第一遍.wav
+4732d66ac53793051ca2308ac2ff26310e0843d0fe4f59d33991153b70445188  audio/T0081/【玄琴】 音阶 慢速 力度中强 第二遍.wav
+7b41b673a7c37e41fa0dc3adc7bcd9a783ae6b607b3beb354449380652547a42  audio/T0081/【玄琴】 音阶 慢速 力度弱 第一遍.wav
+a2bd2f495570d604bbd9e0f8ea7fa574b881abac2323c0fe07f628ebb9982b9e  audio/T0081/【玄琴】 音阶 慢速 力度弱 第二遍.wav
+2dfd1c90aae8632772f28bf2a60ef5e8661d97e1382092cab05582c25870a0b0  audio/T0081/【玄琴】 音阶 慢速 力度强 第一遍.wav
+a49e01ef9376da2b3c81873da492fb735495349fb1bbed7666264fa7e19f0892  audio/T0081/【玄琴】 音阶 慢速 力度强 第二遍.wav
+136c63ffb469cfdbb40f751e385d5fb5d2f62ccae18335a5df7c0e032c389e00  audio/T0081/【玄琴】 音阶 自然衰减 力度中强 第一遍.wav
+d1b7281c2798fb45d39644719723688f896aa95374f64422cd9ee4ddb7ebb101  audio/T0081/【玄琴】 音阶 自然衰减 力度中强 第二遍.wav
+b18a88bda9be7a57d1ccbf5b14789d16af2e6a7f21c6531ab63d637553875c60  audio/T0082/【伽倻琴（改良）】 演奏技法 滑音 第一遍.wav
+aae79efd2113a50d883adae6d6108c27f54c4b07b64bea2f1cc0340cea7431d6  audio/T0082/【伽倻琴（改良）】 演奏技法 滑音 第二遍.wav
+8afd3f39c841e04955f76403292ac9d476f34491c10b67a4fac2a7ca7b65df93  audio/T0082/【伽倻琴（改良）】 演奏技法 颤音 第一遍.wav
+d6617018d60d2d97aeba44f5bba22609ec52cfbcff68afe024f529f450da4090  audio/T0082/【伽倻琴（改良）】 演奏技法 颤音 第二遍.wav
+7f5502fa49ec020b3fa27bc735a0c5362c9e2c3ec644b39b3d6be7b20d3ada74  audio/T0082/【伽倻琴（改良）】 空弦音 自然衰减 力度中强 第一遍.wav
+2d89a8887aa16f15b5322e665e507f36800a51c75c9dc72e228d379a6cf338c3  audio/T0082/【伽倻琴（改良）】 空弦音 自然衰减 力度中强 第二遍.wav
+7691a5afdbd17550bb70b947dfa9199509341e4589c459544a928e21a429a32f  audio/T0082/【伽倻琴（改良）】 空弦音 自然衰减 力度弱 第一遍.wav
+38d10a24913bd799bdaa8c01ab8b06efe37b2ff2d528b0f25424ccf0454c32cf  audio/T0082/【伽倻琴（改良）】 空弦音 自然衰减 力度弱 第二遍.wav
+bce6269a0d20a361f7b7cc9508baaf479a46d79d378a83922b4a28893afaaa06  audio/T0082/【伽倻琴（改良）】 空弦音 自然衰减 力度强 第一遍.wav
+9e7e7e303785423e9ab58e5336e78af6d7df586bce563de883e4075514415595  audio/T0082/【伽倻琴（改良）】 空弦音 自然衰减 力度强 第二遍.wav
+8a4220d99ec969a404551a7bfb31671fd7a9c719a140d208c555a0ae4b0fabf3  audio/T0082/【伽倻琴（改良）】 音阶 中速 力度强 第一遍.wav
+7fdf963120cde6a60e84242278da6efc971bfc8c85b1185ba4d10098e4175485  audio/T0082/【伽倻琴（改良）】 音阶 中速 力度强 第二遍.wav
+500f77a32a714ffeb5edcb8c39eedcdbe657dd89507343e0b69374cbfb444443  audio/T0082/【伽倻琴（改良）】 音阶 慢速 力度中强 第一遍.wav
+5437ac81b80a3a764857e346cbd7654c2af8adea94453c8d9df014dca4539399  audio/T0082/【伽倻琴（改良）】 音阶 慢速 力度中强 第二遍.wav
+669e941cfaa1666f508b2563c7991a59e2e75d141691921bc9c74a0b8b7a1eb4  audio/T0082/【伽倻琴（改良）】 音阶 慢速 力度弱 第一遍.wav
+cef995de4abfa242561919469b6d5a8d4e404b643aa72762e30144dc59e39f47  audio/T0082/【伽倻琴（改良）】 音阶 慢速 力度弱 第二遍.wav
+7ca1d90598309965ed3fd3721b1f0852795dbfcaa80843f9d7c4954839584149  audio/T0082/【伽倻琴（改良）】 音阶 慢速 力度强 第一遍.wav
+5b312e6bc33b4a2d5326ff2ebc7ef2e8560de7c8666fcef7e7a703d0a3739196  audio/T0082/【伽倻琴（改良）】 音阶 慢速 力度强 第二遍.wav
+9e932aa1cf76b16001d81b20dc78ac0d0242c9003ad1c458efa1b0bc024bc4f7  audio/T0082/【伽倻琴（改良）】 音阶 自然衰减 力度中强 第一遍.wav
+d083106cf1f133f58b8f63d6f60ba308af57f2f46a85123caa4903ae9c6c3dba  audio/T0082/【伽倻琴（改良）】 音阶 自然衰减 力度中强 第二遍.wav
+a817950ce0850008a5023a57bd68639491f11c67d556f7cc125118815497ace3  audio/T0083/【伽倻琴】 演奏技法 华彩 第一遍.wav
+e83e757a1cbb8ea3f633df1299036b26e124ec7832cb8357e9fb78eb58fe9e1d  audio/T0083/【伽倻琴】 演奏技法 华彩 第二遍.wav
+c0cdb9b045c11f815275fb224e36a41ebb270c1338a2bd06c9975786231661d5  audio/T0083/【伽倻琴】 演奏技法 滑音 第一遍.wav
+7237dd00f5e9c426d18b4b5c94f5e10de69ada58d87277b9ae528cc6b653f17f  audio/T0083/【伽倻琴】 演奏技法 滑音 第二遍.wav
+aff413504bcb21019d29d807b64fe441ed295fa13586a09fd7adf13c69c32ad2  audio/T0083/【伽倻琴】 演奏技法 连音 第一遍.wav
+3d71ef72a46f6c6ca794c8339118564b13d8937dc6eb27adc66391090b26439a  audio/T0083/【伽倻琴】 演奏技法 连音 第二遍.wav
+44eded38c7115acc49fd5bf05920ad7df676cbb194f34d1d5987032c6e8ec67a  audio/T0083/【伽倻琴】 演奏技法 颤音 第一遍.wav
+accad167e340d77d1d9248979e75f1abd2e93cb42566e11054d9abe8765a99a5  audio/T0083/【伽倻琴】 演奏技法 颤音 第二遍.wav
+222591834e3fb529f4ba0a5a01f80e8aafa19b596337d70a4be6cb9fad7eb3b6  audio/T0083/【伽倻琴】 空弦音 自然衰减 力度中强 第一遍.wav
+1f10b9421e0db38a6618faf0e24c81c97df7ad91ec76674f8785e26e12f4fc10  audio/T0083/【伽倻琴】 空弦音 自然衰减 力度中强 第二遍.wav
+e3a0e0aecc2b9bc5451d5f361f89c1e4ad64dcac6ba24a18a46e3d8e79fc74b1  audio/T0083/【伽倻琴】 空弦音 自然衰减 力度弱 第一遍.wav
+60f6e51929bc99acf80769d6b47d1ce67fff688ba46131ab6eabcac87b8ccbe8  audio/T0083/【伽倻琴】 空弦音 自然衰减 力度弱 第二遍.wav
+0132eca4872fc4f71d60adef6de04cf750a8d8f4708eabedb711ac7319445197  audio/T0083/【伽倻琴】 空弦音 自然衰减 力度强 第一遍.wav
+1181dab2c200d3846713bf67b0998ba909ffb2bdf3474db08b3796b0ed35350f  audio/T0083/【伽倻琴】 空弦音 自然衰减 力度强 第二遍.wav
+44ff0ecbebdd37762cd68e17541f1b8829479add3e89573ba1693aac7753a68a  audio/T0083/【伽倻琴】 音阶 中速 力度强 第一遍.wav
+54fe51d93cf54a08551c0ae261e9bb87d24432a6e834739237b83892acae7b9f  audio/T0083/【伽倻琴】 音阶 中速 力度强 第二遍.wav
+306b3e4d476ad3cb25ab3e4c864b633324aca53b97a5c6414b0940a3c8ef9248  audio/T0083/【伽倻琴】 音阶 慢速 力度中强 第一遍.wav
+2f9f192d3c4a100ad505011991861522b3ef541cac900d41ddce85bc230c3962  audio/T0083/【伽倻琴】 音阶 慢速 力度中强 第二遍.wav
+a127956d1b3d21ede48eaf7db418fdea08ea1aa396242e26f5d4a3b84f2b8c4d  audio/T0083/【伽倻琴】 音阶 慢速 力度弱 第一遍.wav
+08aa27bfcc4b5374541105d9d192de8d101f8c72dcd911052ac8d7dc06ef58e2  audio/T0083/【伽倻琴】 音阶 慢速 力度弱 第二遍.wav
+2de7bfd80d26e70f1c9ba14f15c4434b685f3a30d923354cd0880c06cda1751f  audio/T0083/【伽倻琴】 音阶 慢速 力度强 第一遍.wav
+aeecedcbd6e16ab393e6069fb284df782cc0905c9ec2291df4b9f5c48b60e228  audio/T0083/【伽倻琴】 音阶 慢速 力度强 第二遍.wav
+b368bbb7395962d696deb6210cba0bf12fae6e334e5078e25bd7e5117194e975  audio/T0087/【雅筝】 演奏技法 滑音 第一遍.wav
+a9c9240e7a66986ccfc62b85394426161c88d6a406d44fae79cac19b1d434198  audio/T0087/【雅筝】 演奏技法 滑音 第二遍.wav
+9d83e237d62ba920c674db0fcfa0eef81398d0413b221965797118c674635f0a  audio/T0087/【雅筝】 演奏技法 长音 第一遍.wav
+dc8b8cd51f109728781a6345847c31e28c444285773bd1961ce5057368c4b729  audio/T0087/【雅筝】 演奏技法 长音 第二遍.wav
+6f6e6b308370e66219a788bb0fec062ac1808297dfbce3d1eec4534ed8bd0151  audio/T0087/【雅筝】 演奏技法 颤音 第一遍.wav
+81b1cafc5ffbbcc38d97f0cd35e0034fec17402641cef83955c611e026f51c87  audio/T0087/【雅筝】 演奏技法 颤音 第二遍.wav
+df70a26e453aa277bc51088f89dd0f788b0d84a265cf52a130cfdc03bc97c1ab  audio/T0087/【雅筝】 空弦音 自然衰减 力度中强 第一遍.wav
+96f6da8f97d7b9381283067d7717a5d3a4d6da1817650c8bdbd21fa137729a8e  audio/T0087/【雅筝】 空弦音 自然衰减 力度中强 第二遍.wav
+9de109c12242287af92058b965627e9de9d91df75ae7822e41c117b7235ff173  audio/T0087/【雅筝】 空弦音 自然衰减 力度弱 第一遍.wav
+f9261b0cc7fcc4dda56bd3913569da5eb441beed30ff9aeaaba8fd10b126f9bb  audio/T0087/【雅筝】 空弦音 自然衰减 力度弱 第二遍.wav
+50491e67d62c6b0b0699f3f13da7232cb2300778e6974da5d668a471b532677f  audio/T0087/【雅筝】 空弦音 自然衰减 力度强 第一遍.wav
+082fe5ea6788edfee72b0d6ee6f4219d613fdaac4844e8c416075f47babeed22  audio/T0087/【雅筝】 空弦音 自然衰减 力度强 第二遍.wav
+4c298fb1bff7f108891aa8c158cdc555543e398a22bed67080b5afa0e225402e  audio/T0087/【雅筝】 音阶 中速 力度强 第一遍.wav
+b97db66fb6cc34750d314489cdf5b5f3c695e126ffc6d5f7dfc74713ff406735  audio/T0087/【雅筝】 音阶 中速 力度强 第二遍.wav
+0e760d60b5c52e673ea767b7b204b156f0342a13ba9f3819c866d0fdb1b3b02a  audio/T0087/【雅筝】 音阶 慢速 力度中强 第一遍.wav
+be1bc6543ed29b2a3616a0cdd3655580e603c57ef84a41ac235684cad07cd4f6  audio/T0087/【雅筝】 音阶 慢速 力度中强 第二遍.wav
+3730299ef697bca53bbec3a7e0e975dd1aead8dbb1a1ddd786202340e43bf263  audio/T0087/【雅筝】 音阶 慢速 力度弱 第一遍.wav
+c2301653a7ae520726dacfb5109c7213049457019cc01511a8a06d4ac0fea6ea  audio/T0087/【雅筝】 音阶 慢速 力度弱 第二遍.wav
+2b9adc94588a9dce3eaabe0b1af1ee69071f55b6e39a8359c27bfe31c7156e39  audio/T0087/【雅筝】 音阶 慢速 力度强 第一遍.wav
+8ea4060f3c7b5e6e94eace9f249a79d695010810926824a8ed56ac49d14020dd  audio/T0087/【雅筝】 音阶 慢速 力度强 第二遍.wav
+7b5e1549cffd0d17787ae43a0206302f83b12ba67045ed401290d5c6c1eb0050  audio/T0087/【雅筝】 音阶 自然衰减 力度中强 第一遍.wav
+7296c8cb676ba1bee4ae56ab66edc51406a06353bda55d6aba4182eda5d440b0  audio/T0087/【雅筝】 音阶 自然衰减 力度中强 第二遍.wav
+0ef766eb3b51124c33b183a0ee2c377b2bd904dc9eaa1f7d5ae50d9a19ed0faa  audio/T0088/【扬琴】 空弦音 自然衰减 力度中强 第一遍.wav
+e6560d2bc169a5f4f508f01b1c4eda99174d882e0e03ee43017eb8181102a7bc  audio/T0088/【扬琴】 空弦音 自然衰减 力度中强 第二遍.wav
+fc7e3bb74b8beae2b127ea0a1f846d4811d85d1987a734b2f1d85d54e7c4d055  audio/T0088/【扬琴】 空弦音 自然衰减 力度弱 第一遍.wav
+8afb754213d9494cca5f6c30ba31be89f5587d5e89290589a44068d6de788572  audio/T0088/【扬琴】 空弦音 自然衰减 力度弱 第二遍.wav
+5955aabb5321835afc2da67ecd28acd1028b1869d1585e3bf70b04c0ccd39e64  audio/T0088/【扬琴】 空弦音 自然衰减 力度强 第一遍.wav
+b602832218f294539266b2888d4336d390dc7c3e4f12f103e025a35f500ef3de  audio/T0088/【扬琴】 空弦音 自然衰减 力度强 第二遍.wav
+1f9081d619f793285981b594e87cda39bec0e5e6c4301319ef5fa2012ae75fa5  audio/T0088/【扬琴】 音阶 中速 力度强 第一遍.wav
+d7b24306b7c67b867b10561a7cbbc8beb257d9b800dfe4fb74e561bff664d1cf  audio/T0088/【扬琴】 音阶 中速 力度强 第二遍.wav
+59eac3d8e48b5cd5fcbcedcd9ffc3987a1df850cfe4e7fb09a24f6023f58ae90  audio/T0089/【扬琴】 演奏技法 滑音 第一遍.wav
+53fbfe73caa6f6b064934f8dea4aae433f8f0ba439d4a1c3667603be33826afd  audio/T0089/【扬琴】 演奏技法 滑音 第二遍.wav
+690aee1c60eb8620988612c036db9bf00c97427519a6e1ccd0eb7ca54c083949  audio/T0089/【扬琴】 演奏技法 连音 第一遍.wav
+f79506bc63f6c70f179a079009d9760f5fc245058158999e17dbea63d7a0eac7  audio/T0089/【扬琴】 演奏技法 连音 第二遍.wav
+8875df70aa3501dfe9ba94884a95880194893fe4108d8ea55c25e43d813deaf4  audio/T0089/【扬琴】 演奏技法 颤音 第一遍.wav
+51c9b5740c750b44e1b9cb946da416e0df22dce09bdc343789f3196bd788b2d5  audio/T0089/【扬琴】 演奏技法 颤音 第二遍.wav
+7019a3264679347d4c579e2d059e8601506e513a5d70ae9741a150b4df1c75a4  audio/T0089/【扬琴】 空弦音 自然衰减 力度中强 第一遍.wav
+33dc566582a58b419f03bee6f6035462b457a6ec0aa86e453508972cee59fae9  audio/T0089/【扬琴】 空弦音 自然衰减 力度中强 第二遍.wav
+a6b572e09056fb152116326cf687372286b986063278d1b3b61941e66e0fe186  audio/T0089/【扬琴】 空弦音 自然衰减 力度弱 第一遍.wav
+efd9d878810219015b570b786a5f416b9de7d948275b1949151b34214a14226e  audio/T0089/【扬琴】 空弦音 自然衰减 力度弱 第二遍.wav
+e6ad3268c6dab0ea3f0dcfe6f4b00432cfe9307bd8a5b447f206b2ef668e4b0e  audio/T0089/【扬琴】 空弦音 自然衰减 力度强 第一遍.wav
+7a799329f61da338ee04449b8814d3d5c1e76f76998e462a776d85665d9eae08  audio/T0089/【扬琴】 空弦音 自然衰减 力度强 第二遍.wav
+9ce46ceaca87548b0d4ee852ed1a10e140c743e1d73716bae547e89138128310  audio/T0089/【扬琴】 音阶 中速 力度强 第一遍.wav
+c835e591e485e147486bac82fa4539819479e3473128aec802507c106bec5a59  audio/T0089/【扬琴】 音阶 中速 力度强 第二遍.wav
+5263252e15ec48cb4ae9f2ec74e629d268fe14e561434eec7bb3f004c8c44bc1  audio/T0111/【三弦】 演奏技法 华彩 第一遍.wav
+3db56b3cf5aa39cf6523453e8e74e74e2c9baf2f2872bf37b0c2bfcc49b90fc0  audio/T0111/【三弦】 演奏技法 华彩 第二遍.wav
+d6ca37bf83482c0e9a63565c72e0927a6d746024de3aa40b170221cc46025a2d  audio/T0111/【三弦】 演奏技法 打音 第一遍.wav
+0b4a7ffb7e5a615788d1f26e4f568706b19f71d550598129d793e4c9912b5664  audio/T0111/【三弦】 演奏技法 打音 第二遍.wav
+648cfdda6f2dbd2a5b03b902ea3ea5967135bbcfab36e95e6d7ff501857abc6a  audio/T0111/【三弦】 演奏技法 滑音 第一遍.wav
+7969de2c79e72db550fcd217a69dae8d88a6f06a490932212abc3aff78dcf10a  audio/T0111/【三弦】 演奏技法 滑音 第二遍.wav
+87fa513d56bd40808f8fec82db705788073d220b8cc9940ffc4851f6b3fa80d5  audio/T0111/【三弦】 演奏技法 连音 第一遍.wav
+e6ab57b95cef50b9f07649b40e549fa124e903c4f382050eab4b48c21749fa2c  audio/T0111/【三弦】 演奏技法 连音 第二遍.wav
+8770bbbb5eca0cc42e165d9d438929f86996ecb501e8ebaeb5cf7845b1f04b81  audio/T0111/【三弦】 演奏技法 长音 第一遍.wav
+e8d8e1b2bc2175c2cdae5723c9940459b0881680d8e04c5ab0e534fe015e089a  audio/T0111/【三弦】 演奏技法 长音 第二遍.wav
+4dc76dadf31dc119516b7fd8d610295a79af2f6f95d24de090e7892204d728d5  audio/T0111/【三弦】 特有演奏技法 三滴水 第一遍.wav
+24012aafff09e17bf81a73c723e5c71b035656bcec63b3c42ad8dee938c70316  audio/T0111/【三弦】 特有演奏技法 三滴水 第二遍.wav
+61a6108c1645eb4b4647d7d4ac346ad9ff6b7b4bcbb24748697497c5c2d27e48  audio/T0111/【三弦】 特有演奏技法 吟弦 第一遍.wav
+7b9611a04c0ee40dedb53babf10a698c193232fedd33f1a5814eb6af1bb8d8eb  audio/T0111/【三弦】 特有演奏技法 吟弦 第二遍.wav
+ea41d2cdeeabf48782442c45e5cbe5502831036f5ee698a551d6b7184b12e4c6  audio/T0111/【三弦】 特有演奏技法 咕噜声 第一遍.wav
+d42791237b980e051666afea3a9ed01d447e79ca4cc04f470e40603dba3bb430  audio/T0111/【三弦】 特有演奏技法 咕噜声 第二遍.wav
+5bf561b9f931feec4aa18ddc83bb883813236666f39fccaba5cfb6c83bb54742  audio/T0111/【三弦】 特有演奏技法 轮 第一遍.wav
+fbb0011619ba9413ee0d237cf4d684f5e4a9862807a9925d83de14b9ff0855fc  audio/T0111/【三弦】 特有演奏技法 轮 第二遍.wav
+9280d5dfda3afba56ef97935866566fa729e69a341ce5c2c7698e572de031477  audio/T0111/【三弦】 空弦音 自然衰减 力度中强 一弦 第一遍.wav
+dec37436720f0e5a41ecbb2654ad2ce754049a78c489e6ad98fd5fc12963a0e4  audio/T0111/【三弦】 空弦音 自然衰减 力度中强 一弦 第二遍.wav
+945958dd17433f37e835de620d5c80594b243c83e7bfc99389038d2861e0b3b0  audio/T0111/【三弦】 空弦音 自然衰减 力度中强 中弦 第一遍.wav
+f86bbfee7ee844a53126f43e8812269b6eb849b37721c686953f4cdf2256bdc5  audio/T0111/【三弦】 空弦音 自然衰减 力度中强 中弦 第二遍.wav
+2393d3a6e637da19342939eee9c23ecd9000c45fd42741f9bbcc24e70c876e3c  audio/T0111/【三弦】 空弦音 自然衰减 力度中强 老弦 第一遍.wav
+5275e439b0e0be00733502a3f609d904335856a9faba26105f665c6f5e03cddf  audio/T0111/【三弦】 空弦音 自然衰减 力度中强 老弦 第二遍.wav
+071960995e11efd82e05b902f119c24a8604bb7c396d089111aa99b3078fe1d7  audio/T0111/【三弦】 空弦音 自然衰减 力度弱 一弦 第一遍.wav
+eb739a527bfa840c3514ecfca449207a349537ca8fe4ed0ba1713f97cdc49afd  audio/T0111/【三弦】 空弦音 自然衰减 力度弱 一弦 第二遍.wav
+9cbef28fed461256bf6e1662caa9394a75984fa90d56b1cdd0b6d70fc923cbe3  audio/T0111/【三弦】 空弦音 自然衰减 力度弱 中弦 第一遍.wav
+edc7a579126ab5f385a2632063ff4201dd2c955cd0df192f75911717a239fbc4  audio/T0111/【三弦】 空弦音 自然衰减 力度弱 中弦 第二遍.wav
+93659ccbb87e512bf69cb51461440737d1ceeda4884650802f9e47e44652bba0  audio/T0111/【三弦】 空弦音 自然衰减 力度弱 老弦 第一遍.wav
+9e8ea3d5e3925ead4cf87544d8563f2563653f0deb8387835d084c8424ed9121  audio/T0111/【三弦】 空弦音 自然衰减 力度弱 老弦 第二遍.wav
+845a3e856638a89ab38d248866c7ad2a1fdcbca7738ff1757db0e70010bdfec9  audio/T0111/【三弦】 空弦音 自然衰减 力度强 一弦 第一遍.wav
+068c52d93142e616928340ed8992015763b9c6b21ba5512816d6a2a7562428cc  audio/T0111/【三弦】 空弦音 自然衰减 力度强 一弦 第二遍.wav
+ec396d5b23df4313a1fcfe06d9821982ab3c5efc4ccbed35271f274961d4453f  audio/T0111/【三弦】 空弦音 自然衰减 力度强 中弦 第一遍.wav
+d69f990a26bd81018ec0984559e145cbd62237cb35701cdf118c812592ba77a3  audio/T0111/【三弦】 空弦音 自然衰减 力度强 中弦 第二遍.wav
+781a58fb63b108f77680865ace3f905d8275d137ab9fbb225b22e1bf05145f88  audio/T0111/【三弦】 空弦音 自然衰减 力度强 老弦 第一遍.wav
+700c1135e0ca7ce09caf79b5eae027f9ee3b50bb072e43f2b7aa97225302407d  audio/T0111/【三弦】 空弦音 自然衰减 力度强 老弦 第二遍.wav
+674f843e475b8dbddbcbbd9b2313e6a76f4b9e8e3258e2d02abe59c64faea820  audio/T0111/【三弦】 音阶 中速 力度强 第一遍.wav
+68f7178c870284219171a77c2b54c835ead3020b35cb9a6a52829a5941aea61f  audio/T0111/【三弦】 音阶 中速 力度强 第二遍.wav
+ebbb86e6ad70c8b5cb7d8e589398d63254e4f07f1f37dff635892cf08179ef2d  audio/T0111/【三弦】 音阶 慢速 力度中强 第一遍.wav
+ff9dedf1b73456f20a60dfd1d301ec9b54628bc355dad8b5db8e5edf3a2ba8cf  audio/T0111/【三弦】 音阶 慢速 力度中强 第二遍.wav
+ae77f256594f09532d3ca103f74e542a6ffcc5c1882863bde99a9db57d1fce51  audio/T0111/【三弦】 音阶 慢速 力度弱 第一遍.wav
+d8484c5f5c2ce7ca8dbc4ec92fb597814461c0503ae3ca823963b4f774280540  audio/T0111/【三弦】 音阶 慢速 力度弱 第二遍.wav
+7ccd368464df59515bd0999f92e103c465a8ed25ed9ec611ffe50dd7306bfd53  audio/T0111/【三弦】 音阶 慢速 力度强 第一遍.wav
+f6e14bda05f7d2fde17590aef30d77bf9a04bae59a579548e720fb830a3ed2d4  audio/T0111/【三弦】 音阶 慢速 力度强 第二遍.wav
+8a4c1b5f9ff3b5f6e877e7b537dbfb19e49b9a904fbbb10fec3b6e019ca74113  audio/T0111/【三弦】 音阶 自然衰减 力度中强 第一遍.wav
+a8454b3622e59eab18a31d64118be2e8f4c797f85044ccf56a6e782c6cfd9a7a  audio/T0111/【三弦】 音阶 自然衰减 力度中强 第二遍.wav
+706d123b4858f4b4d9c48a76d3cf0e130c0ca4031326fd8c50ac74cafbcd6b06  audio/T0116/【八角月琴】 演奏技法 揉弦 一弦 第一遍.wav
+8135d2b095b2f74ac11f8a93a9c13a82fb2cfb35eaf58159b95f0bb77705e4dc  audio/T0116/【八角月琴】 演奏技法 揉弦 一弦 第二遍.wav
+d408d2ddbbd5abc9edd984bb08d4747a289b133117cdf4f9892cdf1bd2494bfa  audio/T0116/【八角月琴】 演奏技法 揉弦 三弦 第一遍.wav
+5de3f1e08bffb97296c4cadc203c582bdaa6fe737fee84de0bc957a4ef11e0a4  audio/T0116/【八角月琴】 演奏技法 揉弦 三弦 第二遍.wav
+6c0c66537f2e7f023119c7999756e4b5b404e5cffa4d7afa0124a84822a19b52  audio/T0116/【八角月琴】 演奏技法 揉弦 二弦 第一遍.wav
+ee64cd0864b622e3792e28921a36893f4f5d436b47eee1787a9df902766542c4  audio/T0116/【八角月琴】 演奏技法 揉弦 二弦 第二遍.wav
+a01a8f8861c6127bdefb1bbd1fd2ab234380a2f4374fc9d99dfa85aad74d48c0  audio/T0116/【八角月琴】 演奏技法 滑揉 一弦 第一遍.wav
+d91b32eb6302de51db039dc3167213501ede348d74342585ad11bd2fb278c484  audio/T0116/【八角月琴】 演奏技法 滑揉 一弦 第二遍.wav
+5d57601f81d8f98fb6f366691a7651b70a9338e0106bc88d4555f4751ea24acc  audio/T0116/【八角月琴】 演奏技法 滑揉 三弦 第一遍.wav
+5c3b7e1dd2386ceb517dc66e821ab4204b49d241d3affb3111b4551e681dee45  audio/T0116/【八角月琴】 演奏技法 滑揉 三弦 第二遍.wav
+2345a8f71989b2ecab50686a325a48a43bf588a1f7223c0112ea5bdf9c8189ef  audio/T0116/【八角月琴】 演奏技法 滑揉 二弦 第一遍.wav
+ffc26395c5e93e758f7431dbe08906bcab81ef77bf03e551ef0844e7b856f236  audio/T0116/【八角月琴】 演奏技法 滑揉 二弦 第二遍.wav
+270b408d26312480c36acf690d34a42e02a4f23269e383443d29d16d83c63d5e  audio/T0116/【八角月琴】 演奏技法 滑音 一弦 第一遍.wav
+5bdcc594da934ba34692746d8cfdb4c4d69fa936e5a43c75f8d53a40161fd51d  audio/T0116/【八角月琴】 演奏技法 滑音 一弦 第二遍.wav
+24e8088b27609e8490a1457dd99543e943ec2a1d0fb9d4fbc3a49a4f0bf76bdd  audio/T0116/【八角月琴】 演奏技法 滑音 三弦 第一遍.wav
+a31a56759cacad7c8aa53ed1b41aaa9505ab7fa010ee1767d300721f569cf565  audio/T0116/【八角月琴】 演奏技法 滑音 三弦 第二遍.wav
+0a33758ab66ddc8fcba5be3aae91b9689495017ef489a8dd05046a3449c7ff41  audio/T0116/【八角月琴】 演奏技法 滑音 下滑 一弦 第一遍.wav
+46d188566de2d4c487cb122e4c36df09d77ffb0aecc396bf86c4861f40e6cd48  audio/T0116/【八角月琴】 演奏技法 滑音 下滑 一弦 第二遍.wav
+c0687a2796eb478de7da56314e5bf2b1f38339899b3ed6faf789f1412e74c416  audio/T0116/【八角月琴】 演奏技法 滑音 下滑 三弦 第一遍.wav
+fc4752f22e31ba9d9b3df19c8c2cfb1a2c7ff48daa287af9af5054af51fe6247  audio/T0116/【八角月琴】 演奏技法 滑音 下滑 三弦 第二遍.wav
+dbe2e6345146ce0aeaf3633ad0371314fde23894ee5e72664555939c75b6f61d  audio/T0116/【八角月琴】 演奏技法 滑音 下滑 二弦 第一遍.wav
+1cdd4e30932d86c4cddf5fccc17e320ffa5c55f4da1b86ec061bc13b70c3fb42  audio/T0116/【八角月琴】 演奏技法 滑音 下滑 二弦 第二遍.wav
+5a49852d47952c40819d7015d3150288e9be228182821c4a60c8db9728daec10  audio/T0116/【八角月琴】 演奏技法 滑音 二弦 第一遍.wav
+e22de44300ddcdd1fe2db9e4f42c2b4027fef20a5bd229679f8fbae2f116a0d5  audio/T0116/【八角月琴】 演奏技法 滑音 二弦 第二遍.wav
+a18b25aafb6fe679973cdac55c2a6f1b57151207f99097744ed0784454f62efd  audio/T0116/【八角月琴】 演奏技法 轮指 一弦 第一遍.wav
+f584229705ebe0c4475e7a7400b8f1e34b8f65862c48f097bc068e56a65a33d3  audio/T0116/【八角月琴】 演奏技法 轮指 一弦 第二遍.wav
+9cf72356ba56a1d3fe272b965ad8198d8807ac8defa09e92853ae5b90e2c90ee  audio/T0116/【八角月琴】 演奏技法 轮指 三弦 第一遍.wav
+578f975eb93cfee2aaa6ffd64b721624ad6e0418c0d381f029ecbda046addedb  audio/T0116/【八角月琴】 演奏技法 轮指 三弦 第二遍.wav
+3bacba67b5e9263c3dd5ce377b84591499b80ea8ab14c534c7a6565db1396d3a  audio/T0116/【八角月琴】 演奏技法 轮指 二弦 第一遍.wav
+815464c9a0b378551b2d7272537798de0a41eb2b4fe39e7c66571c21597a293a  audio/T0116/【八角月琴】 演奏技法 轮指 二弦 第二遍.wav
+eccfd47a74e60d5e74b7de7d6e478b7f124c63fe367b7b08a2d5665729455bd9  audio/T0116/【八角月琴】 特有演奏技法 华彩 第一遍.wav
+a96c0f3bf6411fdf803afaa47842ad6c646ec1332bb7b4b89f4e654b355a8dec  audio/T0116/【八角月琴】 特有演奏技法 华彩 第二遍.wav
+bb2994c2c6d5b25bf2f386b63db43331c023d05b260263dc402a6bab426451bb  audio/T0116/【八角月琴】 特有演奏技法 同度音交替 第一遍.wav
+714b5f2e7bffab4cf63e3f862821f12d62d16dadeb08b29be1a650cf8b5c9e31  audio/T0116/【八角月琴】 特有演奏技法 同度音交替 第二遍.wav
+832049a2303af419f2221b1e813da315a228f02514f1d4cb6b2ceeef4f3c2b5f  audio/T0116/【八角月琴】 特有演奏技法 扫音 第一遍.wav
+40364f78189324f6e5b9449d24e8a4e7f839f3d3a14b54f557e507b6419a7035  audio/T0116/【八角月琴】 特有演奏技法 扫音 第二遍.wav
+64f0a5b638c6f95bcd1ca5725cc3a0e8ab3d1e6d2943f881d455f7bec31c4451  audio/T0116/【八角月琴】 空弦音 自然衰减 力度中强 第一遍.wav
+9167322cb3984facca670a2a0bd831cdfa994889d434bba3dfc93401384bd245  audio/T0116/【八角月琴】 空弦音 自然衰减 力度中强 第二遍.wav
+52190626dde19fe123308fcdaa9ec9b846dfbaa5e46a6c1c95868ad2c262d4d4  audio/T0116/【八角月琴】 空弦音 自然衰减 力度弱 第一遍.wav
+bcdb5c0fe3e0145fcd77a06bdba9680f683bb8bf6a63d3e168bba496ba6c996c  audio/T0116/【八角月琴】 空弦音 自然衰减 力度弱 第二遍.wav
+2e6ea6d6718195b4d57d9f481e37993be15faf21d7f14afc520a9ab7bc8153fc  audio/T0116/【八角月琴】 空弦音 自然衰减 力度强 第一遍.wav
+b3fa5a111791da2445e672b86e6e0a7cd7f40d35083cf3256d443c656c740c7c  audio/T0116/【八角月琴】 空弦音 自然衰减 力度强 第二遍.wav
+04f5aba269a40739f7428aa0563af9878faf9fdf4488145510eedafcecfbb903  audio/T0116/【八角月琴】 音阶 中速 力度强 第一遍.wav
+5ad2e46f785152e18f3c857b7328068545a09922d4517e2a15d5199ecd8c5590  audio/T0116/【八角月琴】 音阶 中速 力度强 第二遍.wav
+04cbde87458b0b4771f2f5b1ff75d74aa72c471f314625ba9280d45f81949365  audio/T0116/【八角月琴】 音阶 慢速 力度中强 第一遍.wav
+ce72c8207575ab7a6cea045ad66177c7f1c33bc3d2827c01c7ec3d225a7b89f7  audio/T0116/【八角月琴】 音阶 慢速 力度中强 第二遍.wav
+73d55dade530649cbf76be975a004040aabff7003a006b93f73143f818645041  audio/T0116/【八角月琴】 音阶 慢速 力度弱 第一遍.wav
+848f8aefcbf12456c2910577b7dc13e20dd12608d9b4c1213b6eb64d9db4f2d7  audio/T0116/【八角月琴】 音阶 慢速 力度弱 第二遍.wav
+c05d62a6cd6246b5b26be9978f45a9691db3c2dd6385db73489247b61d3aa464  audio/T0116/【八角月琴】 音阶 慢速 力度强 第一遍.wav
+3ecaa838173ea6eecebbabdb60a3885741c0853659f0c19df88200c7c70ae481  audio/T0116/【八角月琴】 音阶 慢速 力度强 第二遍.wav
+6e0aaf6176f0cc33510a16cc964a2c3ba70bdeb814041bcd642a4a08a8fb9672  audio/T0116/【八角月琴】 音阶 自然衰减 力度中强 第一遍.wav
+497ed5ddf2062ab9e11879d3d37816df89490db9d932273837d82be334943389  audio/T0116/【八角月琴】 音阶 自然衰减 力度中强 第二遍.wav
+8cb807c14cc36ee29ec35a8baef0ce8494cd5c9aaecbe6ceba962a9c8fdfdc4f  audio/T0159/【双清】 演奏技法 华彩 第一遍.wav
+28c765c5a518977c48538b03d7b09686e262da747d17f06f81f2ead312116421  audio/T0159/【双清】 演奏技法 华彩 第二遍.wav
+8e9d3c22f25ca49cf696dfa4e9438bae0fbcdf93a5a29aca11be6cbcc308f202  audio/T0159/【双清】 演奏技法 揉弦 内弦 第一遍.wav
+e6958c06813cfb317089bdcf8126e6d7de49326aa80d89789b62f51bcfe98a2d  audio/T0159/【双清】 演奏技法 揉弦 内弦 第二遍.wav
+d2281dd51831175e35ff4eba7d8b13a5182e766848c82add61fcfa58a38f744c  audio/T0159/【双清】 演奏技法 揉弦 外弦 第一遍.wav
+bce756760a7865babc25d5c3e419ffdcb5536d9b180edf8150bcd34503be9d69  audio/T0159/【双清】 演奏技法 揉弦 外弦 第二遍.wav
+8593c7d929451352c1357cd605f116a3b93836a3afb8441bbcd487345871e5b2  audio/T0159/【双清】 演奏技法 滑揉 内弦 第一遍.wav
+d7c90d5572999a60ad4c0048374a307d71fb422911026b1dd9d3b440362a1ef9  audio/T0159/【双清】 演奏技法 滑揉 内弦 第二遍.wav
+015596fdd1404abdff2a30ab69c9beea4a0ba0a64311f5f75540de7ae52a2e96  audio/T0159/【双清】 演奏技法 滑揉 外弦 第一遍.wav
+a7cfff1f5b0d0c1fe6d9eb7f18c827cf9a87c598c8d9a79e16571b96a7ca3b40  audio/T0159/【双清】 演奏技法 滑揉 外弦 第二遍.wav
+9a593626116abecae6f8e02550111b710b797cc60423556bf96f75f95a1ee648  audio/T0159/【双清】 演奏技法 滑音 上滑 下滑 内弦 第一遍.wav
+87b76c9c6a8cecb7081d5f4512a96892ddd4c164e4acb871f18b1d722cde7bd5  audio/T0159/【双清】 演奏技法 滑音 上滑 下滑 内弦 第二遍.wav
+2de5c81a90dea918a023b310ebd4cb46011ba28b36fea843f030795501009551  audio/T0159/【双清】 演奏技法 滑音 上滑 下滑 外弦 第一遍.wav
+471acf875ff136f343e0e496f169948d7bc64d83c4358f7a7a50b01dcfce9ed1  audio/T0159/【双清】 演奏技法 滑音 上滑 下滑 外弦 第二遍.wav
+a05fd454911c8f67fe7e479acb5685c86ba9a8b776c04d79eb0a1ed151b48872  audio/T0159/【双清】 演奏技法 滚奏 内弦 第一遍.wav
+6957f7c038de266b2ea11fa591a80741c87f621dd11f9e439140bc40a5c105b8  audio/T0159/【双清】 演奏技法 滚奏 内弦 第二遍.wav
+e6be340304490ca64e1031deab5e3cb311a5ea55fca4763a51473c9d17752f07  audio/T0159/【双清】 演奏技法 滚奏 外弦 第一遍.wav
+273d41c7f6abdf5f3af71ed3567c917c3b0151d65f3bde7108ef5d92c58efef3  audio/T0159/【双清】 演奏技法 滚奏 外弦 第二遍.wav
+86b7132cd91a965d1927a7587e031ce8357a35ea66d6e2c9575b7c8260d25a83  audio/T0159/【双清】 演奏技法 轮指 内弦 第一遍.wav
+e1a3a8bd9ce0e4bd10b5537521446346330ea55aa093dade734e298b92203eb0  audio/T0159/【双清】 演奏技法 轮指 内弦 第二遍.wav
+9134b059f57158e25c17fb73187244820623328b68abcd78f14cb4af67cb3f2c  audio/T0159/【双清】 演奏技法 轮指 外弦 第一遍.wav
+d7d834c27b8f5c5689d6b9145ae0629bb3781ca566b8e95b7fbd677bae8526bf  audio/T0159/【双清】 演奏技法 轮指 外弦 第二遍.wav
+2ec2e9d6ae1fc4983bf9189ac537b260c1234bc8d49716e3c86e23cacf54d80c  audio/T0159/【双清】 空弦音 自然衰减 力度中强 内外弦 第一遍.wav
+8c467e7f1525d2a7b0379403e3c71dc61c6b15a491f58c78a34e4ad79680adce  audio/T0159/【双清】 空弦音 自然衰减 力度中强 内外弦 第二遍.wav
+64f7ea93625f140162ed5ccfc42e7faf3934c7daa69e2a922e5d13fc4f0723c7  audio/T0159/【双清】 空弦音 自然衰减 力度弱 内外弦 第一遍.wav
+4e93b948983bb60f9f14053dc1b0ea43ca0757aad86e323b40f9b7eec5ad994c  audio/T0159/【双清】 空弦音 自然衰减 力度弱 内外弦 第二遍.wav
+14c77bc6c973c274b5bcb4104a483945836823b7779d8d49b96f2d5803ec3352  audio/T0159/【双清】 空弦音 自然衰减 力度强 内外弦 第一遍.wav
+1e76a91cbed32fa54c2e2a85290d738afe18d99c2550799a80a53594ea52610f  audio/T0159/【双清】 空弦音 自然衰减 力度强 内外弦 第二遍.wav
+07495d347de730099978a0937a2ed9b0f3ceddcd67d1bac0806c648f9024dea1  audio/T0159/【双清】 音阶 中速 力度强 第一遍.wav
+3ae7bc6f5025b3979944322dda61bbd0180a86da9c4900060a1d26ada891c2c9  audio/T0159/【双清】 音阶 中速 力度强 第二遍.wav
+306b488e50c6fea71635036b3ce785f00ebae03769d0e5ae12e06d8ec14751dc  audio/T0159/【双清】 音阶 慢速 力度中强 第一遍.wav
+045d40d16d62e5e8d634abbe98af613b2bb734bfd84b080a9e94f8c9e854cbc5  audio/T0159/【双清】 音阶 慢速 力度中强 第二遍.wav
+24e5818c96a15fb46cdb67b361d580132c8d816085c346f16191370c779b98ce  audio/T0159/【双清】 音阶 慢速 力度弱 第一遍.wav
+253206b441813631bc7470ec386dc6939dce150fedf4537906b6c644954844fa  audio/T0159/【双清】 音阶 慢速 力度弱 第二遍.wav
+a78db2c34fb0490245dfdef884b3919f9bf7de9de81da365a27587b3a9c353b3  audio/T0159/【双清】 音阶 慢速 力度强 第一遍.wav
+b8e62eb95e7b35495ae11226864177e20edf89b83e60a7e363a8240f37548211  audio/T0159/【双清】 音阶 慢速 力度强 第二遍.wav
+50926f354e8294ad4504a5ad7ec8b51c2c88c9dfd4c1d0b3c10d2f976d5c1a04  audio/T0159/【双清】 音阶 自然衰减 力度中强 第一遍.wav
+abade4e82c9e4ce7e9893566802f741da44e9de9f6050d05ab943780bf16e162  audio/T0159/【双清】 音阶 自然衰减 力度中强 第二遍.wav
+f3395a6ef24dfa5b80d1fef13536826cf17bc47cf00c47ebd6bd6088a693333c  audio/T0171/【月琴】 演奏技法 华彩 第一遍.wav
+ce430a30e2e750ce8ed0f547694ef445a10b2ff0c5cde76935158cca9ee96e02  audio/T0171/【月琴】 演奏技法 华彩 第二遍.wav
+8e919410ac23be77e1d576d978d9c15bc912d8b7962f18c76995617fa2d63072  audio/T0171/【月琴】 演奏技法 扫弦 第一遍.wav
+0d9a71c7c34449183cdf9130c66f4f2c4cb1ec6b81bf9eb87c036e08bf51d10a  audio/T0171/【月琴】 演奏技法 扫弦 第二遍.wav
+f6d7125a38053a918a29304a81422dcfc5b1eab58d4419af0a93df3ad9e39938  audio/T0171/【月琴】 演奏技法 滑音 上滑 下滑 内弦 第一遍.wav
+98abc03da021be54a6f65addcdacf3a20ab5b6c32ea42312018575521986dd62  audio/T0171/【月琴】 演奏技法 滑音 上滑 下滑 内弦 第二遍.wav
+e69cbd9cbe4922a199227f01b26735ea5c1c5f70543d0819ff56c9a702dec6eb  audio/T0171/【月琴】 演奏技法 滑音 上滑 下滑 外弦 第一遍.wav
+824d516e2e40eae2823ec4c0e61e8a6c74685c598e64d162ab77e60202ace137  audio/T0171/【月琴】 演奏技法 滑音 上滑 下滑 外弦 第二遍.wav
+307d99329064a2da60eafd1a983b4e06285999e23c73b41a88b6702f27b232ef  audio/T0171/【月琴】 演奏技法 轮指 内弦 外弦 第一遍.wav
+6a0d1a6c30473a003d21a41465f53087e046b34a48266915e70c66bd7608579a  audio/T0171/【月琴】 演奏技法 轮指 内弦 外弦 第二遍.wav
+fb8e50fdd83c640b073055e407e6527354e6a1e0c5df7e63c15955e7718f1147  audio/T0171/【月琴】 特有演奏技法 慢板唱腔的伴奏技法 第一遍.wav
+0361476956293d758d6ab66fd11cf74c1cfe2ab0102279768de25062044f0283  audio/T0171/【月琴】 特有演奏技法 慢板唱腔的伴奏技法 第二遍.wav
+785e6a76e32f9430c3e96d05704ee4a78e437bc5eb6b2dec1a525b5680e68b8f  audio/T0171/【月琴】 空弦音 自然衰减 力度中强 内外弦 第一遍.wav
+3508331b7362233f76a5107b26f295ca54273bd7dba8008b05402e3b912d8fd1  audio/T0171/【月琴】 空弦音 自然衰减 力度中强 内外弦 第二遍.wav
+47d1a6d64ce8286f8163e4de910dc4f3dbf0abaf9c6b1db3fc59cb2976be9a29  audio/T0171/【月琴】 空弦音 自然衰减 力度弱 内外弦 第一遍.wav
+ced36037167c51cfa679ef6e726de8034f29ab372d0b784f35409948b10d3fb4  audio/T0171/【月琴】 空弦音 自然衰减 力度弱 内外弦 第二遍.wav
+2d6b2d0bcc43e0d55588e41baa60b1a8cf058471e33259c44df7dd991c439166  audio/T0171/【月琴】 空弦音 自然衰减 力度强 内外弦 第一遍.wav
+97135f6e411ad545477585ab85b3b6f632fff17f931e293b5ad24879e46022c4  audio/T0171/【月琴】 空弦音 自然衰减 力度强 内外弦 第二遍.wav
+eb1d4757df52fc38f513208462c18da3ffede2a10336cf7958b1e81483e916ef  audio/T0171/【月琴】 音阶 中速 力度强 第一遍.wav
+fdfb305461482c0f14802e8d376b0464e3d21777ee55a5c382c3d25c10b0e899  audio/T0171/【月琴】 音阶 中速 力度强 第二遍.wav
+942f7cbfabaab17a2a2c410aefa5fa455a452099c2f42f4ac093fb80de4ccdf2  audio/T0171/【月琴】 音阶 慢速 力度中强 第一遍.wav
+c019a1200d67ee2eda73ebd2ff0b86f3cd4cf29e48a5cc9b67e2b52d6c957c82  audio/T0171/【月琴】 音阶 慢速 力度中强 第二遍.wav
+32600f7f075e4e9669a737fe417623009f61fd4e5b42e11e86b5059e4437c2c2  audio/T0171/【月琴】 音阶 慢速 力度弱 第一遍.wav
+bab72f00e27a948f9cbe1dbb471624e154205377098e92768323acf683d7df07  audio/T0171/【月琴】 音阶 慢速 力度弱 第二遍.wav
+61b0df8a02ded7c355ae33c9f6be58e69c1a42f207e2561dfeb147c0acadb6b2  audio/T0171/【月琴】 音阶 慢速 力度强 第一遍.wav
+2f1308c9ce96856319deb8575602d4ac1879b138f89f05b049fed3ce757d3b2e  audio/T0171/【月琴】 音阶 慢速 力度强 第二遍.wav
+80dac78b7df77c70f95f830556c9061482517f1e430aa13c4f40d873d66abf90  audio/T0171/【月琴】 音阶 自然衰减 力度中强 第一遍.wav
+06f8466e51f5222153ea6ea95672048780cca67dafc4bd3b2a7ce6d5aef36211  audio/T0171/【月琴】 音阶 自然衰减 力度中强 第二遍.wav
+95f0703c906a465e6fd5757a446c0a350c18e89ec64af4fd1de82f665a1a2f46  audio/T0238/【大阮】乐曲片段《丝路驼铃》中段.wav
+d30dd5f5f022ab1e42e939cc3125dd9db99d3e5744fd41caa65533235cea9207  audio/T0238/【大阮】乐曲片段《白月》开头.wav
+6baad47ed07128038de8167c63f98ea4ea99ad841d9ec7adf58d947cdf1257b5  audio/T0238/【大阮】演奏技法 勾弦 第一遍.wav
+9e3257fec75c0b006571a5048ad5c97f9d1841e6f9be1aa4fff75dcd517da9d8  audio/T0238/【大阮】演奏技法 勾弦 第二遍.wav
+7fcb0374919574586da22059784ef1ff7992ca5ef4435a65c00aa96646aaf449  audio/T0238/【大阮】演奏技法 双弹 第一遍.wav
+fd742f19cd25770d196e24acd828fabc36485c0c2c6a0eb979d6c6562512b231  audio/T0238/【大阮】演奏技法 双弹 第二遍.wav
+441836db59f2877efa422639bf2fbca57ea492455d6ea8b585e2fcf31bb97f31  audio/T0238/【大阮】演奏技法 小轮 第一遍.wav
+6e9c86b5e753c0895c6e5b5c51a189cefa4d6f26651bdb008881b8a4c86815d8  audio/T0238/【大阮】演奏技法 小轮 第二遍.wav
+904aeee71e8694e8c8f47ed47b2a5136c71a4f30a2e9e33e9d30f7083183b529  audio/T0238/【大阮】演奏技法 弹技法 第一遍.wav
+43e090cc5bcf12147804d369bcdfe6a45e1df91e98f8c380458a33dada45eca4  audio/T0238/【大阮】演奏技法 弹技法 第二遍.wav
+5e2083796fe827ad52d36158f90959401da4c51142c4f71981f638c0f97b447f  audio/T0238/【大阮】演奏技法 打弦 第一遍.wav
+abbacd3ec263d42c6faeb3444361a7003568cbe6fdccd45f4196974f83531de1  audio/T0238/【大阮】演奏技法 打弦 第二遍.wav
+597ba219bb8aacb6f3de9c1c4e4bf9ee86d6c1e68d4500fa57e15a55f89bb364  audio/T0238/【大阮】演奏技法 扫 第一遍.wav
+f9d248da1c56f8e8040574ef5898c1388577ed4f8ee5f1601ed36cc0854d211e  audio/T0238/【大阮】演奏技法 扫 第二遍.wav
+9cf90d807b9067a2a7854e63a0bdadf9d2950413f00a550d617bb90c817a0434  audio/T0238/【大阮】演奏技法 拂 第一遍.wav
+227242a205b221fc4ae7b0ec64c6ffab63b57713ac9f94f81b4eb4355274cae1  audio/T0238/【大阮】演奏技法 拂 第二遍.wav
+7aede643641f7375da49a60c5aaa527de5be3aad876ef2b3d8336b5e6caa0d2a  audio/T0238/【大阮】演奏技法 拨弦 第一遍.wav
+46f3a70ce4f8c0b8aeb3f0405c4edf5f1753923ddfec1ec4d6f23777e6b1866a  audio/T0238/【大阮】演奏技法 拨弦 第二遍.wav
+e8604da20fa4d7aac80876fa552cdbc824a661d8e7534fec167b76871dcfa3db  audio/T0238/【大阮】演奏技法 挑技法 第一遍.wav
+edf28436d9dfb0dffd24f5e011f2474f30945e0e52420c40fead55ee09b1ea33  audio/T0238/【大阮】演奏技法 挑技法 第二遍.wav
+9687a9c22968655e6145264f433e8b4a8481c4ef71f32f6f178968c25e92c84e  audio/T0238/【大阮】演奏技法 滑音 第一遍.wav
+475d9e4dd492e10c813d98b4cf1cb639fbfec7ba77fe49f4e47cc942233cbb8e  audio/T0238/【大阮】演奏技法 滑音 第二遍.wav
+6ad81d5d0648f8135c4f917000efa490e84531ef67d198913f8763161c478c4f  audio/T0238/【大阮】演奏技法 琶音 第一遍.wav
+53f7a5bede1112a2495d6f0339d8da9f63a10c16c4fb9d62b5da16a323b58863  audio/T0238/【大阮】演奏技法 琶音 第二遍.wav
+93825248ddc2ab0796d89175fcee9772a6a9e1380f284608953b6674aa1f103a  audio/T0238/【大阮】演奏技法 自然泛音 第一遍.wav
+a4d878bdb27603b19ef8d529ebf1ad1399d3695cdef5ef83d2fae69ddfdc7e0d  audio/T0238/【大阮】演奏技法 自然泛音 第二遍.wav
+c2b154c47b84625cceed3523bd4ca2f9d01e9e5556f359ada26b9b02d99c7644  audio/T0238/【大阮】演奏技法 长轮 第一遍.wav
+e6534085aadc227ee9b8b9d5f68409abd37ae1b1bea966ca9685d8447fb1f9b5  audio/T0238/【大阮】演奏技法 长轮 第二遍.wav
+299b0f689d727f9fb5957bd51b0a556ba0545b70ac8c01e233a7b05542b6b45e  audio/T0238/【大阮】空弦音 自然衰减 力度中强 弹技法 第一遍.wav
+8a04bf300c8d62c6f2bf9beab2fc534e6f7dd38ec3d4f32d5d8f3305c1fa7f5d  audio/T0238/【大阮】空弦音 自然衰减 力度中强 弹技法 第二遍.wav
+b9f8dd610e00ca6297a45229ee89ed11738d29efe4e9d498220236f76ba61ab8  audio/T0238/【大阮】空弦音 自然衰减 力度中强 挑技法 第一遍.wav
+71944a3545cdd0e02be3db548741724f0fdff5e79c91a7e8bad8d08154c06801  audio/T0238/【大阮】空弦音 自然衰减 力度中强 挑技法 第二遍.wav
+33a3281e6744bac865f5a4391580ee427becf75654336b15ad69100a5fe4bb16  audio/T0238/【大阮】空弦音 自然衰减 力度弱 弹技法 第一遍.wav
+8267ab0a83afa1eec33f49c9dbb94accfa95bf186dbfa2f3a5ea12f890318d7a  audio/T0238/【大阮】空弦音 自然衰减 力度弱 弹技法 第二遍.wav
+6fb4fd7395ba5493a3760cbb9f321381bec1e865f616449b9a1c9f681d060772  audio/T0238/【大阮】空弦音 自然衰减 力度弱 挑技法 第一遍.wav
+a9683e2c772215fd19bb01b49d00174fe9696045534cb7024b7f1b8b7f531bbd  audio/T0238/【大阮】空弦音 自然衰减 力度弱 挑技法 第二遍.wav
+1d2315cfbae0d7ea005253ec49d354e9701330bb2b7073ba3a7bed92e2aa97ba  audio/T0238/【大阮】空弦音 自然衰减 力度强 弹技法 第一遍.wav
+b238d079b8916e829c5496d970b0dd20ac82ee31bd95c1bd092d05b308a1f947  audio/T0238/【大阮】空弦音 自然衰减 力度强 弹技法 第二遍.wav
+d9d1fe6a6b8e9023a01cce9ec132cc6c55fe9efca8938bdb08c8ce388aa3aa7f  audio/T0238/【大阮】空弦音 自然衰减 力度强 挑技法 第一遍.wav
+76528235de4b493e24347cd792035036a47c6a6afebec8eb55cb32f975af46ca  audio/T0238/【大阮】空弦音 自然衰减 力度强 挑技法 第二遍.wav
+069bd60ae07e8f212b665dc316a4aab2e6a7c0508aa70ea2412d4ff85e23f2e8  audio/T0238/【大阮】音阶 中速 力度强 第一遍.wav
+6bd546030d43137a16b177edaae517e4e66bcbe114b87925c30cefaa5e72b047  audio/T0238/【大阮】音阶 中速 力度强 第二遍.wav
+14dd599370bc091a1409487f4c3dfebc1fb6b0148a032778dad2581d4ac34054  audio/T0238/【大阮】音阶 自然衰减 力度中强 第一遍.wav
+44452c47598cc7c8b7588a6af26390ff4f32213bf486b5cdccc1cfc5ed59457d  audio/T0238/【大阮】音阶 自然衰减 力度中强 第二遍.wav
+d6c8d230213661c2f94b061041deefe4c7b3ca9b5171c651c2408fc315d3013f  audio/T0238/【大阮】音阶 速度慢 力度中强 第一遍.wav
+ca132e255db01f1166931b84d43a2f3fbb959929fd168e38a5209a515350e4b8  audio/T0238/【大阮】音阶 速度慢 力度中强 第二遍.wav
+335cd145b88996c1881c2ad3952c128304b476daff391e59c0c4f6da43352038  audio/T0238/【大阮】音阶 速度慢 力度弱 第一遍.wav
+9530a563259d7096e498f544573cbc0a1c8ec201636e29b2e932a4d26f966530  audio/T0238/【大阮】音阶 速度慢 力度弱 第二遍.wav
+56c287d24930229225bc453217a8e8b0d7a7fdf9feb600510973a4dd9f64341d  audio/T0238/【大阮】音阶 速度慢 力度强 第一遍.wav
+c69874233c49fcd759a534c0c12be958e5c00d4bea623dd4d56d1da73fea4214  audio/T0238/【大阮】音阶 速度慢 力度强 第二遍.wav
+96a85e31ecc964a78646e05f10da9e9a716c652bd41b995e776af65e813408e8  audio/T0254/【箜篌】乐曲片段《伎乐天》.wav
+b9ebbfeed3277af6a2a0393e703fd8102f4406b3493584deafab358e078c7185  audio/T0254/【箜篌】乐曲片段《清明上河图》.wav
+112a301875288cdc9d849f1632e0e64972ea4d82d128cc706abf5c23e9715758  audio/T0254/【箜篌】乐曲片段《空谷幽兰》.wav
+400061bd276729f9380663fecd74abe1f0b8f00214e8764dd76a0e4beed3701f  audio/T0254/【箜篌】演奏技法 刮奏 第一遍.wav
+8a5462392e93e681c19769714a591339db6424993ffd3410cefc65a126ad5fc2  audio/T0254/【箜篌】演奏技法 刮奏 第二遍.wav
+b335c6e5662a13185b5ac41e77bf772743ae1ac2ce7776cba44a886d83a42b15  audio/T0254/【箜篌】演奏技法 和弦 第一遍.wav
+52dce4791f25f443417e71db8243f93ce86534733b9cf247fa4f564a37e8e5bc  audio/T0254/【箜篌】演奏技法 和弦 第二遍.wav
+1c51ab87665f6e0222aa4aa2cec55f9304de8d444e6678ce96e57b748da2e4e1  audio/T0254/【箜篌】演奏技法 扫弦 第一遍.wav
+4f9da676df27209569bd11159d54a812dc91ce2f389508cd1512e390cc1155e1  audio/T0254/【箜篌】演奏技法 扫弦 第二遍.wav
+d15759a908a0bdb37b1fb30f44ea5be23a36eaaa6f4811f0e529785f5c629ffe  audio/T0254/【箜篌】演奏技法 拍弦 第一遍.wav
+92586e0e6da83e3f23cf9cc22ab07103f06e238906c32980140cc71721fa9d2a  audio/T0254/【箜篌】演奏技法 拍弦 第二遍.wav
+5d449b1f8fcb1cf54ea201920f4bddfa5e38af43bcc894888895f0b601a451e8  audio/T0254/【箜篌】演奏技法 摇指 第一遍.wav
+8de6f8f9fc54474af905ae088bc91e535ee761f79a1bd3677644412c325ca682  audio/T0254/【箜篌】演奏技法 摇指 第二遍.wav
+84d65dbbfec51c180fa6b55dfa80773f3c4c0432ef65dbbb003132e20304f463  audio/T0254/【箜篌】演奏技法 泛音 第一遍.wav
+397d8b0782dacd596678ced93c9c99ba0d8356268ffe75ae7694710a7f906e15  audio/T0254/【箜篌】演奏技法 泛音 第二遍.wav
+1c174643a3dcf052b2557facfb78ad54f93fdaa9c90a67bd2b4413110ef5cff9  audio/T0254/【箜篌】演奏技法 滑音 第一遍.wav
+0a9cbbbcc03f134bcc97c196f339858521e66787631eca1302857087459f9044  audio/T0254/【箜篌】演奏技法 滑音 第二遍.wav
+9f304742d780cbbaf18d687fc782af68eaca728554a18979ab9d5f10d7e84eb6  audio/T0254/【箜篌】演奏技法 琶音 第一遍.wav
+2d82a872f310395070f66fc6e3578494eb0ae5f9a14329913e12b3bc2e7503ca  audio/T0254/【箜篌】演奏技法 琶音 第二遍.wav
+1aff05962d1216163f3b46d81fd7363e1a42e3d03ecdd0325229253831325863  audio/T0254/【箜篌】演奏技法 靠近琴码演奏 第一遍.wav
+89de625a9f1978e8398d881465d8b63535766621ca5825f69881191bc2920c60  audio/T0254/【箜篌】演奏技法 靠近琴码演奏 第二遍.wav
+79d1ae508d1b49703690d2a9ee652049d7262e3634ddb0738d29274b5085faae  audio/T0254/【箜篌】演奏技法 颤音 第一遍.wav
+fb14086c8599f1a7fcd3e25ec612cc2bb557f11acd8f26f8cb6d8a7dc25c03d8  audio/T0254/【箜篌】演奏技法 颤音 第二遍.wav
+43309cb285dcb9d06b6a20a1eba3a16c878ede85733cbcc709283dd80c3f7693  audio/T0254/【箜篌】音阶 中速 力度强 第一遍.wav
+e76d4c8d7d3b2faa6cb9445272b33f81d33b2ad65efc7c9a1da5525d8afdeaef  audio/T0254/【箜篌】音阶 中速 力度强 第二遍.wav
+f20bd649ee23820c0f16a1f13eaa88a88e7fbe13a7380e07f537d74b6ed3c70e  audio/T0254/【箜篌】音阶 自然衰减 力度中强 第一遍.wav
+9e85d475254e01cf317d106cc4f929dd22c1e9dc0782d1ac5eb629e66f18587a  audio/T0254/【箜篌】音阶 自然衰减 力度中强 第二遍.wav
+de5b5be904bd43f4a5c4d70ac205df47a2af315217ac9558c2449234512465b6  audio/T0254/【箜篌】音阶 速度慢 力度中强 第一遍.wav
+92fe104b0ae6baed4a73d05d4d26d47cf41158ad9084a91e080c81c4a38d5516  audio/T0254/【箜篌】音阶 速度慢 力度中强 第二遍.wav
+52c7971976bc1acfea5cce0205173b5177fe46b7b5d5b9ce70fcd87ff5bddb18  audio/T0254/【箜篌】音阶 速度慢 力度弱 第一遍.wav
+f19ef73fbc93214182f6f8dd5c0594d7b6b2788acf9d146808371b864e25fb6d  audio/T0254/【箜篌】音阶 速度慢 力度弱 第二遍.wav
+a40a5cb4bdd3272a72c7b1ef34d64f738e34d1771791f37bf9a7a746a22f27e4  audio/T0254/【箜篌】音阶 速度慢 力度强 第一遍.wav
+e9a6057095d1ec3ce4b3b7ef1a6735efc36afb45a96a15eea8d87dc786fd8332  audio/T0254/【箜篌】音阶 速度慢 力度强 第二遍.wav
+2fe709aae52d5fe24299e66dd7c483fef8f7415fe73b9efd689e7f9657c99686  audio/T0255/【古筝】乐曲片段 客家筝曲《出水莲》.wav
+e0f1ec051056a7e2dc17dcebd064d8a169f6355f57035cb9e8bede976598344c  audio/T0255/【古筝】乐曲片段 山东筝曲《高山流水》.wav
+c3335e1222acef7db5c2c70abe830c41dfa469a91efb54e2e1f0a02f1e48734a  audio/T0255/【古筝】乐曲片段 河南筝曲《苏武思乡》.wav
+48c369876a38a5f4205ec4e19b649a866acf7db9c8e68c6ea8be699d937dbeb7  audio/T0255/【古筝】乐曲片段 浙江筝曲《月儿高》.wav
+a2f2ac7b50a1aa86ded06e75754bbd14ec69a8ebc8e5d026d0b76eb1bd781f0e  audio/T0255/【古筝】乐曲片段《粉红莲》诸宫调.wav
+7aecc096e9213850597687f0517ef3afecc9617763a0e87812efd0e3bfacb498  audio/T0255/【古筝】演奏技法 上滑 第一遍.wav
+b86052c832a09a53dd53cb9cb9ae7511bf447af6ca0bb1d5c01a692ccf7891a5  audio/T0255/【古筝】演奏技法 上滑 第二遍.wav
+f9eff83e13e1d33107414e34bcfca604245ccef875f5a47b0f068ca01e2ab42b  audio/T0255/【古筝】演奏技法 下滑 第一遍.wav
+b01a8946cb6529d72f7a72cfff906c3b211c386b06f9d77ce0b95924f4c22d54  audio/T0255/【古筝】演奏技法 下滑 第二遍.wav
+8ab72ffff9a087732d379ce948d6edbdeac7e0dfc88e20e701fbbad9f60a15a1  audio/T0255/【古筝】演奏技法 刮奏 第一遍.wav
+91051a8a0bd5e74be11eb529fcf61a2d263caedd598b408c3b09546dcdc6423e  audio/T0255/【古筝】演奏技法 刮奏 第二遍.wav
+535c45bf1be7dcff9c1bd9a3045999e90f5ed889c1b28d4013d476637c6fce67  audio/T0255/【古筝】演奏技法 扫弦 第一遍.wav
+ed46a27f6230bbff2a971d6c7453d27b96529678f531455861e5f1301db76077  audio/T0255/【古筝】演奏技法 扫弦 第二遍.wav
+04c8349d070768201c8784b9b880bb48a371f188ad3ca1dd1d77603d546941af  audio/T0255/【古筝】演奏技法 拍弦 第一遍.wav
+b7b446468d9186196e0297628bc58002f75e12e66d9610403da2c81807f19744  audio/T0255/【古筝】演奏技法 揉弦 第一遍.wav
+39359a45fdc2de1d07bfd7dc8194e1bf6005424d15372cae2ada557ba4b5b090  audio/T0255/【古筝】演奏技法 揉弦 第二遍.wav
+3d63a02356160e5aa71357ca3b61fe4002a2fff72aac09869d5b2ff798f4b18f  audio/T0255/【古筝】演奏技法 摇指 第一遍.wav
+9d7fe21545c88f1d2d83b6898ce82f8f3a28e8ec22305303fa819172b3362c2b  audio/T0255/【古筝】演奏技法 摇指 第二遍.wav
+38438d14bd38ebdb5fac3f18c37ac4284e36842bbff740be0370577e104885e0  audio/T0255/【古筝】演奏技法 泛音 第一遍.wav
+d0a55df98111fdadf941276d0bdaee715095672d7ef7fea8c6a22dd4c1f750dd  audio/T0255/【古筝】演奏技法 泛音 第二遍.wav
+bc562bd97db6bdc9a35e8b87d0060362a19d9a1c71d8fcd35917edf291d2b204  audio/T0255/【古筝】演奏技法 肉拨弦 第一遍.wav
+47336ce5cdfe226ada3dafcc173dc161135e8be5be482c7094588dce990faa42  audio/T0255/【古筝】演奏技法 肉拨弦 第二遍.wav
+acda24857518e4642c93899fbf86797d43f81bc08af0ca0fe41edcd9dcb9499f  audio/T0255/【古筝】演奏技法 轮指 第一遍.wav
+e217b897e5e8a2be4e7d4668c1d157c7bdd3ce63f235a01d32f927f2116ab478  audio/T0255/【古筝】演奏技法 轮指 第二遍.wav
+79fd9c6db82a7cd91c59aea20a5f0b7ead56ffc7439624905365ee80bf2e5aa2  audio/T0255/【古筝】演奏技法 重颤 第一遍.wav
+e3c4f186259421b663c5c334313ae88120f2c89d1f13754b9023a49a75069e3d  audio/T0255/【古筝】演奏技法 重颤 第二遍.wav
+7d862205ad771b8096f9eaa2f8b82f8be2aa4fe4ac410c30e6c80a430a4e992b  audio/T0255/【古筝】演奏技法 颤弦 第一遍.wav
+70506153d9843ef6a68962817eb2833e85a1644e895fff25e4fa9d634ec6af8b  audio/T0255/【古筝】演奏技法 颤弦 第二遍.wav
+1cea50bd510afc969582a928b966231f138d6d85fef6aa4dfafa21919d341947  audio/T0255/【古筝】音阶 中速 力度强 第一遍.wav
+2bff5c9eee84092bd14f7431d79d6273cb2e74c8bb1f74efb49a683caf863402  audio/T0255/【古筝】音阶 中速 力度强 第二遍.wav
+4622974107d2a128f64a9f11b84eaccb84e31af5493fa0894f475708b27eea16  audio/T0255/【古筝】音阶 自然衰减 力度中强 第一遍.wav
+0302b78699a87766b02c8846513a631d96b755bdf8a9ac27d484ba77c5af4cfc  audio/T0255/【古筝】音阶 自然衰减 力度中强 第二遍.wav
+4770264cea866aab3bad7f0ea398fc9399cbe6246ece0d67b436cfd3264fdb24  audio/T0255/【古筝】音阶 速度慢 力度中强 第一遍.wav
+7067c0d09fe8b0f50d4912f629b83ed7738760579f1793b44e240a1e7e7367fe  audio/T0255/【古筝】音阶 速度慢 力度中强 第二遍.wav
+4b9f42ca294fb75d3cbdee008b9ef0e8687d6cc8327fea887872a3614171f92c  audio/T0255/【古筝】音阶 速度慢 力度弱 第一遍.wav
+316243c8c17958c371adbe63869b779a5306e4e62a48931ebfd0f91730d3c9e7  audio/T0255/【古筝】音阶 速度慢 力度弱 第二遍.wav
+023d1ceca4e7b9149dbb43ca75e50c4d97aaad70ff3a8c3071b0801078fb316b  audio/T0255/【古筝】音阶 速度慢 力度强 第一遍.wav
+4f17a8635084d0dff81001f645516b76d4f00d93e49c3a7127b401252d2efeb1  audio/T0255/【古筝】音阶 速度慢 力度强 第二遍.wav
+b03192478feaee1dae9a9bac413b3133888f37d1f9e27892e3c082d4445b24e8  audio/T0260/【中阮】单弦音阶 力度中 弹技法 指音 第一遍.wav
+b66752eca8a34cfeb56c918c134f1e68f2de91389e04c26c27bfa2f604aa5df2  audio/T0260/【中阮】单弦音阶 力度中 弹技法 指音 第二遍.wav
+860bf12abc991d46213433131103776978b6e9f45f19792f0cb3a956038ed4aa  audio/T0260/【中阮】单弦音阶 力度中 挑技法 指音 第一遍.wav
+29daaa238aaa6d3edd066c8ac6dc57ea4d9acffa8b0aa3f0d140ffa27e88edf4  audio/T0260/【中阮】单弦音阶 力度弱 弹技法 指音 第一遍.wav
+f910ad76a6e92cbf9da62ee1aa2f776991538ef2f75f91b53eb529d1bde35da2  audio/T0260/【中阮】单弦音阶 力度弱 弹技法 指音 第二遍.wav
+2ae63a424f48618ed57ca997d8c2032244a50c4bcef18a35648de89fdb1b13c3  audio/T0260/【中阮】单弦音阶 力度强  弹技法 指音 第一遍.wav
+1f1e49edc15636a2127a15c489c72c758b749aea14b6d463925c359395cfb71a  audio/T0260/【中阮】单弦音阶 力度强 弹技法 指音 第二遍.wav
+0c62951fb115565d94a1d05a94b67fd19f0df3c7cb6cf8f0b2ed4d437df559ed  audio/T0260/【中阮】空弦音 自然衰减 力度中强 弹技法 第一遍.wav
+1f5d3cf1dc82295174ae58119fad430465297ddf43f7ba1ab4dae2f8724fa32f  audio/T0260/【中阮】空弦音 自然衰减 力度中强 弹技法 第二遍.wav
+de1e4849a883f6274ffab3ec03adca34b702b7d6d5ab8f090aaabcb4a5cf9714  audio/T0260/【中阮】空弦音 自然衰减 力度弱 弹技法 第一遍.wav
+f02d3f4ca54f15f7ceb9995847683255ca13fb492791b9acd03e478a270c856e  audio/T0260/【中阮】空弦音 自然衰减 力度弱 弹技法 第二遍.wav
+62970078feaa299fbfc1bf5eb67ed84d36f1c8490f0aa45a0036b02aa377d323  audio/T0260/【中阮】空弦音 自然衰减 力度强 弹技法 第一遍.wav
+8732248d6139faa4ae28a4ad2a652a86cd10a7a27778e685fe808d32183a9f74  audio/T0260/【中阮】空弦音 自然衰减 力度强 弹技法 第二遍.wav
+fcf677d61fef4314f33577b8c97f2eca81d732c6f61ff6cbfa29be0962a38013  audio/T0260/【中阮】跨弦音阶 力度中 弹技法 指音 第一遍.wav
+a7a742dcd5020dca67f3d68cafb0db3aa3382d950750ea0c658f9c50ed552b92  audio/T0260/【中阮】跨弦音阶 力度中 弹技法 指音 第二遍.wav
+2836f18664f9e2b82d146a95f711eb30a1d70c9076210e6cf4ee761ff79c3312  audio/T0260/【中阮】跨弦音阶 力度中 挑技法 指音 第二遍.wav
+93a21d860e0123030e138ae34035601988574552165021ed8e21050fc2bd7077  audio/T0260/【中阮】跨弦音阶 力度弱 弹技法 指音 第一遍.wav
+5da9862ad530aed16a47c4ba8c20e651369a90b35ad3436b506db30b330ff24b  audio/T0260/【中阮】跨弦音阶 力度弱 弹技法 指音 第二遍.wav
+e4a704cd6e153ca98d6a7ab4221bf2d4023a9ea02c632f44270ed637b0d7d4de  audio/T0260/【中阮】跨弦音阶 力度弱 挑技法 指音 第一遍.wav
+003b141e0dd7a7a0919e15dc6a1019e744288e5da0021534631abf09c166d6fe  audio/T0260/【中阮】跨弦音阶 力度弱 挑技法 指音 第二遍.wav
+ada56be6dd655906479b29b4a5914b78f933a704694df4fdbbea3c96b61824a7  audio/T0260/【中阮】跨弦音阶 力度强 弹技法 指音 第一遍.wav
+5ca4f73699a54ab0752cb655241729ac2916b3262a2a6fd52582a734d3382f21  audio/T0260/【中阮】跨弦音阶 力度强 弹技法 指音 第二遍.wav
+2fab1b29bcd1179de72754e1f520227167a3fbf661fa4b59eb8f3e1ebac04cbe  audio/T0260/【中阮】跨弦音阶 力度强 挑技法 指音 第一遍.wav
+24cba666fea154aecb281923e3a3ff099d18ee67dfaaff596476b0875593f61c  audio/T0260/【中阮】跨弦音阶 力度强 挑技法 指音 第二遍.wav
+3f15d83f79778ce5ef947d561750e44a6c6386b43100c927c41391813b9d579c  audio/T0260/【中阮】跨弦音阶 自然衰减 力度中强 弹技法 第一遍.wav
+2382198e17fc9865668555116e381c70b6e3f7ef4740f09be08a3f4e23bac6c4  audio/T0260/【中阮】跨弦音阶 自然衰减 力度中强 弹技法 第二遍.wav
+b033ab7a08c2ab02e1f4a9767e4924809c9e32a9a09e8c031a17446650e5c1bf  audio/T0260/【中阮】音阶 力度中 双弹技法 指音 第一遍.wav
+a76276305d82feaa9f3d1942f00c09d0ea202bbf08dbfda61643e13610750e79  audio/T0260/【中阮】音阶 力度中 双弹技法 指音 第二遍.wav
+10a7f2a117bb106b636f853dfc091c0aa2272fd854d1cea8e2fc1b16157ff120  audio/T0260/【中阮】音阶 力度中 双挑技法 指音 第一遍.wav
+450bee35ff0d5682dc69975f8e8407aa75a96e95321c2565f5820cabf56ca0f8  audio/T0260/【中阮】音阶 力度中 双挑技法 指音 第二遍.wav
+21469c6507f13e256af30ec17e3ae433ea84a2974f059139564016686c0c9acf  audio/T0260/【中阮】音阶 力度中 扫技法 指音 第一遍.wav
+b3519454046b28e6804d262281d504b412c21c364dc5e03bcdcfafd1bd237a13  audio/T0260/【中阮】音阶 力度中 扫技法 指音 第二遍.wav
+3ca9c6f0cd69680573209c4529362f23ca549a66b04fff190c26cb6af1469704  audio/T0260/【中阮】音阶 力度中 扶技法 指音 第一遍.wav
+72efa2c702696714b153afa2cfffef1c11f20a54b51eeaedbafb77f64aeafd03  audio/T0260/【中阮】音阶 力度中 扶技法 指音 第二遍.wav
+1317252ba4a0c98a76404d27a6168c92f855a193e2b17fef00631c8767baa5f2  audio/T0260/【中阮】音阶 力度弱 双弹技法 指音 第一遍.wav
+46c6365ca189c6cef6c88b2b835f4bd53c312ff87cd0cb721bfd5bf62890974d  audio/T0260/【中阮】音阶 力度弱 双弹技法 指音 第二遍.wav
+8597d98ba43c76e3e9a2730197d3c75c65ddbdee1c83399cb41e28c6c3f32ed9  audio/T0260/【中阮】音阶 力度弱 双挑技法 指音 第一遍.wav
+eb4f947e96b1034113372844a371127271cb9fe526c5c153abee425a15f02583  audio/T0260/【中阮】音阶 力度弱 双挑技法 指音 第二遍.wav
+883c4789169c5ba2179d0aefac277b77a6748dbedc9d34e9001f37f117f7b87b  audio/T0260/【中阮】音阶 力度弱 扫技法 指音 第二遍.wav
+d22f996e62b3d2e438daaf9668f725dbe35897474a4f4ee7af072b69b72405e5  audio/T0260/【中阮】音阶 力度弱 扶技法 指音 第一遍.wav
+c20885480f3be0e5742bea1a4d078e2cae7f5851ef115852dfd28061e45fef5a  audio/T0260/【中阮】音阶 力度弱 扶技法 指音 第二遍.wav
+6b0f9bad8952c854db81536853207d68eb5a8b930bd080e9008bc656afcc0974  audio/T0260/【中阮】音阶 力度强 双弹技法 指音 第一遍.wav
+5a48c37acec21eaf562baa57a4a4841094b62e93b96f144438b37f790318321e  audio/T0260/【中阮】音阶 力度强 双弹技法 指音 第二遍.wav
+ff7aff2d58fbe3d1eaca70f5d3cf021fb19d45704d15d3002909d64a4730f583  audio/T0260/【中阮】音阶 力度强 双挑技法 指音 第一遍.wav
+7aa765cf3463a8bf1c4302ffa77a239ea4dd446b2bdf506e28591114f50a4f83  audio/T0260/【中阮】音阶 力度强 双挑技法 指音 第二遍.wav
+a52ee645e56326883ea81a392ce5779702672c0822adae4b6a80194a16dc7dcb  audio/T0260/【中阮】音阶 力度强 扫技法 指音 第一遍.wav
+284d1948eb22d2ead74a85331c832e8b7d787df3274a5ca0301bba27c03acdb2  audio/T0260/【中阮】音阶 力度强 扫技法 指音 第二遍.wav
+201f92942779f4044784fdf0d20b645f55acf32b257149e0cdb1ee97aa4fa74c  audio/T0260/【中阮】音阶 力度强 扶技法 指音 第一遍.wav
+0981b58cc616494e2d054c55b530cfcec7cb5c9bd8360803d8d29c2999c59214  audio/T0260/【中阮】音阶 力度强 扶技法 指音 第二遍.wav
+77db9bb8e2269c9cd4f8e52ce5cdebcb52506b57c883c0b0452812217350d004  audio/T0261/【柳琴】乐曲片段《剑气》.wav
+1386ec77ab333ecf68e7c7641ed2d335a7014ac0a7604e83b849d709e441fe21  audio/T0261/【柳琴】乐曲片段《春到一盒》.wav
+e851edc6e879903f5ed2d8fe3395741a40ef78549b21464eec1f9b8c290b5eb7  audio/T0261/【柳琴】演奏技法 代轮 第一遍.wav
+21037c3aa9b70b3c9ada34093a687c1b15f5986a5e6bc98a5f8b0417109256ae  audio/T0261/【柳琴】演奏技法 代轮 第二遍.wav
+d951be22a70ff6468e8f56be4e74494818df09667a0add983761167a3c19aa82  audio/T0261/【柳琴】演奏技法 双弹 第一遍.wav
+08073d3e6c6a9acd1483891e6b54304a6a6491d4d92a3a022b4f83e52288a88a  audio/T0261/【柳琴】演奏技法 双弹 第二遍.wav
+1fae14a0534b45172d430a1bb692e85ccaea3992c65dbb09b58036d135f4336e  audio/T0261/【柳琴】演奏技法 双轮 第一遍.wav
+059918e427af818c42856197f388c441161e727633f3c1bd3cf13fdcd4720675  audio/T0261/【柳琴】演奏技法 双轮 第二遍.wav
+e5a2fe10eecbec09d3a29d6be4835b98f1d40b97f2fa6a36b31c3137844624c4  audio/T0261/【柳琴】演奏技法 实音勾弦 第一遍.wav
+f0d23829e317eb5f5c0e6371eeec024c85222c39e8e3a3bfaad5da87f3f048be  audio/T0261/【柳琴】演奏技法 实音勾弦 第二遍.wav
+5064c5db61fc7e1697c3d242a35e5ec9ce9a221bee5aeb7bfc1babf449a0cfb6  audio/T0261/【柳琴】演奏技法 小轮 第一遍.wav
+06a0a5bcc645307c43a146953b13543e87e77875e0edb204dc0ec7902e8fffdb  audio/T0261/【柳琴】演奏技法 小轮 第二遍.wav
+fe1a6604c8c58db204856dc20f60b4d675d8a31af403275088d3303e69e38ae4  audio/T0261/【柳琴】演奏技法 弹 第一遍.wav
+92b4f883328fa026a07e575b6ff54f1cc9fdb736c7abf9316dc808816366b982  audio/T0261/【柳琴】演奏技法 弹 第二遍.wav
+f5d6cd91d0d38a5b301b1c4748bc29a8edb9cf97d9801e5a07208e525ecb93d7  audio/T0261/【柳琴】演奏技法 扫 第一遍.wav
+61ada5e00b4cb3ef35e399ae38c3a8258e0f928ef437d1746938e86264f278d5  audio/T0261/【柳琴】演奏技法 扫 第二遍.wav
+be748b6b66b746c26c72bcbb4896a3ff2744b6b8a6e594d2fdb58bfeda71f5d3  audio/T0261/【柳琴】演奏技法 拂 第一遍.wav
+6ac2ca7047a9afaab001ab250f5696d8ba385747db1062b27beb5a92db4dcd51  audio/T0261/【柳琴】演奏技法 拂 第二遍.wav
+d82b9aec486821d28dc73e0fdb25c72da1ca9df2bf80a380e5ebe9e03e889a82  audio/T0261/【柳琴】演奏技法 挑 第一遍.wav
+09bc7f1987c9f105bc7b9d017016fa43a69c20079b0ba365fa9e034285e39fa2  audio/T0261/【柳琴】演奏技法 挑 第二遍.wav
+0ffc18cde42c4c099b7af2f9f23186a0ee5b5fee68ade30d5741e6024861d6a3  audio/T0261/【柳琴】演奏技法 推拉弦 第一遍.wav
+f328ed95bc29faf8ae716a422636ece1a36c177c029e8888931207818984a2cf  audio/T0261/【柳琴】演奏技法 推拉弦 第二遍.wav
+283b90e4ff206ac2cf67f26dccde8ebe9271df7988d4918df492fd7459cdcff8  audio/T0261/【柳琴】演奏技法 揉弦 第一遍.wav
+732cee86350da10bee003f0a3fce5f9b34a9402f6eb0911eb3b3250ddbb439c5  audio/T0261/【柳琴】演奏技法 揉弦 第二遍.wav
+4e258312169640ae9768ad81998f4851a01df22779be430f8629d41039feb701  audio/T0261/【柳琴】演奏技法 泛音 第一遍.wav
+353238caa6a97b70d845b782fa8e2a5d4882922d0d8a51a068cb79a08a4371b3  audio/T0261/【柳琴】演奏技法 泛音 第二遍.wav
+7a6fc0ecf07cc0a996dc620652b02d0798e9b04d8a864031a4bb28a4f94ea85b  audio/T0261/【柳琴】演奏技法 空弦勾弦 第一遍.wav
+1491cf8404e647cb4dbe93afb77bb8fae9809e3178c4d0a8959384c4db05fc0c  audio/T0261/【柳琴】演奏技法 空弦勾弦 第二遍.wav
+28da10b1a5be41656ca4361188a2a224b972b80b03e36cf8c17c0a842d7f623f  audio/T0261/【柳琴】演奏技法 长轮 第一遍.wav
+9ca40e64edd8e1349d5883af629d0ab3338edc77703a5ffec6c754df690709c6  audio/T0261/【柳琴】演奏技法 长轮 第二遍.wav
+66f3a1911aa7c719fe11aa029f90a9fc7060288709726962ed3bf7c075d9e797  audio/T0261/【柳琴】空弦音 自然衰减 力度中强 弹技法 第一遍.wav
+b3eca13b6b9770f4e6fac3cc53e2f1c2f174068008b1c6bb7e99e448ead16487  audio/T0261/【柳琴】空弦音 自然衰减 力度中强 弹技法 第二遍.wav
+3dbe054775cd1afa5ef737b128883eb99e608245d457a25d4edb2f010ecaa9d9  audio/T0261/【柳琴】空弦音 自然衰减 力度中强 挑技法 第一遍.wav
+2840d1f4ff876df28e6f97284301775d16193d0bc964d0f90486aaa9eb30623c  audio/T0261/【柳琴】空弦音 自然衰减 力度中强 挑技法 第二遍.wav
+b43a24ab9595123b41ae039b2a31349492a7acac77fed2419446dfba7cdcd866  audio/T0261/【柳琴】空弦音 自然衰减 力度弱 弹技法 第一遍.wav
+e08df2354e80a3f1cc825ac9b735c6fe5dfec809778ca53b478fe26941a37bc8  audio/T0261/【柳琴】空弦音 自然衰减 力度弱 弹技法 第二遍.wav
+ec412dcd2cc6ec3a212a027b3c65dfe379c35689a418b850ee6e6157a490d0f1  audio/T0261/【柳琴】空弦音 自然衰减 力度弱 挑技法 第一遍.wav
+ef54e869d713ffee8b65a4c1f95581feecc3116db7e26cc74a3ed1e090a38842  audio/T0261/【柳琴】空弦音 自然衰减 力度弱 挑技法 第二遍.wav
+e2947f341ef28ff232b7b3838b75e8ed729433e5df8ce6ecc8ee7f6829ed9332  audio/T0261/【柳琴】空弦音 自然衰减 力度强 弹技法 第一遍.wav
+d4514d4a770be06b5687b70440661cc57c2939c63c415595991082cc6e077e81  audio/T0261/【柳琴】空弦音 自然衰减 力度强 弹技法 第二遍.wav
+c14a67c5eb4ac033cc2f6c0d35ff23435b35c1f9e45ba02be93bfc051241df1c  audio/T0261/【柳琴】空弦音 自然衰减 力度强 挑技法 第一遍.wav
+f461648d21894822059003ea48852c26e44c4ec4a6004b77c78314bbf1c9f78a  audio/T0261/【柳琴】空弦音 自然衰减 力度强 挑技法 第二遍.wav
+69d4cbb4cdd4cc480689e9955a278dba0620a8cc522bd196224aad4720f5e8eb  audio/T0261/【柳琴】音阶 中速 力度强 第一遍.wav
+1f79e97b0db3559ff881dab8814fa4fbb816923ed6ffd5b4488e6400fd647b98  audio/T0261/【柳琴】音阶 中速 力度强 第二遍.wav
+2a2ea61ca2deeb8ae2fb92509c724621989a2f321beac09673f04801dcf139c5  audio/T0261/【柳琴】音阶 自然衰减 力度中强 第一遍.wav
+41284919d7fc9c5ca760771a03de6c0999e4d5397ad3668de97453a45532b6f0  audio/T0261/【柳琴】音阶 自然衰减 力度中强 第二遍.wav
+c8a8eac028f3dbe7d0297ac1ea16e6b12a27f399ba9189fb2ee44718a5ac4607  audio/T0261/【柳琴】音阶 速度慢 力度中强 第一遍.wav
+3b9b25b0f75e8af4a5817421fc2414a5958cb5ef1831a2045a8ef6873e5a9396  audio/T0261/【柳琴】音阶 速度慢 力度中强 第二遍.wav
+e07bf15eb8a66614e170648ff84ccabd42b1624bc7413a072f896049aa9febaa  audio/T0261/【柳琴】音阶 速度慢 力度弱 第一遍.wav
+695c891c038c9d1c1ed937ce11332ee38b26dddefee1af9cee59fd5588b639c4  audio/T0261/【柳琴】音阶 速度慢 力度弱 第二遍.wav
+6b6ae4a6ea93daca1d74d925ca7c7a546878428a9e1fd4a0a7fc60b1c85fbd2a  audio/T0261/【柳琴】音阶 速度慢 力度强 第一遍.wav
+0a4398f0ac474e063f762c60560e46c0a886c79bf189e15897c61cfd7ea46c3b  audio/T0261/【柳琴】音阶 速度慢 力度强 第二遍.wav
+9aa557544c68f2079d2ecb11e82f33aac56def83a34818df4aa685266d9bac1e  audio/T0262/【琵琶】乐曲片段《十面埋伏》.wav
+a4cdf6f8c74009c2a497b6d90c1184e1e5b3d65c2b5a9e8364098524ddb41ee2  audio/T0262/【琵琶】乐曲片段《春江花月夜》.wav
+f3352de5c4b89fa027864577aea9558ddab3882c86a141839e633ff1b8a681e5  audio/T0262/【琵琶】乐曲片段《茉莉花》.wav
+6c68d98aae86bea9c08b4891dc0cc78b10fd47a3fe663c058a948509067e4bb7  audio/T0262/【琵琶】乐曲片段《阳春白雪》.wav
+fc172b2a98ad3cf86e2785b330e5015aba1d980f62a7613b61ed046c5bbd77d3  audio/T0262/【琵琶】演奏技法 会组织法 第一遍.wav
+b38722a0cfab61ae551660fef1af1cdd270c991973892a63d1316a883e45068f  audio/T0262/【琵琶】演奏技法 会组织法 第二遍.wav
+642ee23dff461053419d190b54e637e41d825a1dc43b6306cac988b396f4bd81  audio/T0262/【琵琶】演奏技法 击板 第一遍.wav
+45fa15b6ca92d003c50c382447304f1fc586a0a8b120c90fcb2ed40b42fd40a9  audio/T0262/【琵琶】演奏技法 击板 第二遍.wav
+aa8be4b1bb64f14a9d36c38c4c5b4fc006b541683faa3815bbe177f236ac9623  audio/T0262/【琵琶】演奏技法 半轮 第一遍.wav
+1248e6715d1cbca9e74a572192448842a151c565ed3ad920049ec898c0fa7709  audio/T0262/【琵琶】演奏技法 半轮 第二遍.wav
+fd38f73af3931cc5ec7db901beb47a8a332e49edba41117e8a91b8da50b67f21  audio/T0262/【琵琶】演奏技法 吟揉 第一遍.wav
+b121f4b7b6fed6e9c3ce76a965c1a46643669a894025c646f64a73363f056832  audio/T0262/【琵琶】演奏技法 吟揉 第二遍.wav
+82e52a02930b64dd3a41a96820c8a6fd6880df23b08c587ba7fa38fac21cdd48  audio/T0262/【琵琶】演奏技法 弹 第一遍.wav
+76538049d6bcf92eafa88a0dc6581d05e87ce42da00aa5f3d712e81e7c6a92c0  audio/T0262/【琵琶】演奏技法 弹 第二遍.wav
+0e19b315a01efffa184067f9472f0db4279540ad64555e7b2f11133ae97d0636  audio/T0262/【琵琶】演奏技法 弹打 第一遍.wav
+0f0765764ed981ab84f3ece2647df7fce40baa3e30711466d4ca663c515e4ca4  audio/T0262/【琵琶】演奏技法 弹打 第二遍.wav
+0594f20ae1a3fe65036635a1370f6ce1bff40902358e1075458b903e1f60afa3  audio/T0262/【琵琶】演奏技法 弹挑 第一遍.wav
+ee0884791697a8174873481d5ade27ed7045832053c2881b159013511ad9ef24  audio/T0262/【琵琶】演奏技法 弹挑 第二遍.wav
+8d23b59a9f79afbfb77dc0146668c681c575381eaa3119382f86422c0a0daea1  audio/T0262/【琵琶】演奏技法 打代 第一遍.wav
+568605cf781a3a5e5cd388b8559fc3d7f7e84c50b727b6bd953974070fc7a2e2  audio/T0262/【琵琶】演奏技法 打代 第二遍.wav
+7b966ffdd363472e6de8afeff1d9240b89de1ecdab503c0e130ac3457ffe4534  audio/T0262/【琵琶】演奏技法 扫佛 第一遍.wav
+8503d9b84b45555faebafd9c7473d99ea11cccc162a891d56b5cbf7cd7a6c370  audio/T0262/【琵琶】演奏技法 扫佛 第二遍.wav
+5780a914881f7e67813e623e0cc8dcd7b6e49ce78e8c73d7f3bb1a003919901c  audio/T0262/【琵琶】演奏技法 挑 第一遍.wav
+2ed2972b5915bd328bde077c595619bca442179195a9e212f933178c8f1728d3  audio/T0262/【琵琶】演奏技法 挑 第二遍.wav
+fc7b89f5f64d62de569d181baf4353681a36921a98a579bf2c9bd270188edd11  audio/T0262/【琵琶】演奏技法 推拉弦 第一遍.wav
+0579b75f69168cf2bad141b8d05cb55e756576536e708f9e1d9839d76ae7d4b8  audio/T0262/【琵琶】演奏技法 推拉弦 第二遍.wav
+3f0619363d985dd898e492e5f76ab2e3373cb5b2e8b6ab862996c73de838d06b  audio/T0262/【琵琶】演奏技法 摘 第一遍.wav
+12f55035b43d7b0ba7f82eb51320efab59d6c18e79f242ebbe7fc56b8ebeaced  audio/T0262/【琵琶】演奏技法 摘 第二遍.wav
+36c7085ac71a0e5fbb0f0f34a71b17239bff762ba1d81c4ae897064cf3776db4  audio/T0262/【琵琶】演奏技法 泛音 第一遍.wav
+41b53d3a7145f2d1b0840ee6cd1012ce00375940019d016ce95b7d09dc99ef6d  audio/T0262/【琵琶】演奏技法 泛音 第二遍.wav
+f41da1adf6c5f836a57f18a7ba1d94da4fcad64715bd866e6615aaeba3ff48fd  audio/T0262/【琵琶】演奏技法 绞弦 第二遍.wav
+7d70d716df09e44c1263cd0e1c66f49ec8a053fcdeb90e85df69c5b1f2713395  audio/T0262/【琵琶】演奏技法 长轮 第一遍.wav
+08027fdf4b9d94df337d5ae35eb214867a7b23325a24f45a2c9b588d1581ba41  audio/T0262/【琵琶】演奏技法 长轮 第二遍.wav
+fb30de69e0d248b85da6564dff5483e66a539bee6df24c77e44fa71827be39cd  audio/T0262/【琵琶】演奏技法绞弦 第一遍.wav
+d0e989c57b2717b168a944204656623943edcb2de0142d230fbedf5b20c81fc2  audio/T0262/【琵琶】空弦音 自然衰减 力度中强 第一遍.wav
+25c7c92d1dba2ade8a8bd10ab2ce502fc3e1e7fa09f52fa09b4efac70b2d7fcc  audio/T0262/【琵琶】空弦音 自然衰减 力度中强 第二遍.wav
+7917d6feb4b3425c8a7677a0df30bab20c81b03fdf72952d6458de9b319d0c2c  audio/T0262/【琵琶】空弦音 自然衰减 力度弱 第一遍.wav
+11c4ffa1734f32f750881eeac70ed6dbf04877348736504f97d5af64628df852  audio/T0262/【琵琶】空弦音 自然衰减 力度弱 第二遍.wav
+53a62e0e2d96999d3d866ebc0e586b8f41db238902da60cc76dab54d914cc4ff  audio/T0262/【琵琶】空弦音 自然衰减 力度强 第一遍.wav
+466feb27b3a26c38816c4b6b3e0822c176a590f8221769df5f6d9db02824b239  audio/T0262/【琵琶】空弦音 自然衰减 力度强 第二遍.wav
+1669005c0aea5ae0d1af2b2bc67eafb472ee75c0d3a2bd2732c82f66b31f6ab1  audio/T0262/【琵琶】音阶 中速 力度强 第一遍.wav
+9ef09f8e112b88579dbd7eda011256d94b597b62d9a9ceae7cfae9f70af97018  audio/T0262/【琵琶】音阶 中速 力度强 第二遍.wav
+403585216281a03dff66c79ea3012ed02b5f1108a9f712d104bfbcb2b47ca7ba  audio/T0262/【琵琶】音阶 自然衰减 力度中强 第一遍.wav
+f4b41295d5867181d5fa33feb81649a90f7011ea2826ff72fa3f5ae0b57c2d0f  audio/T0262/【琵琶】音阶 自然衰减 力度中强 第二遍.wav
+af9c9024f3462fbd232a26e6d61421b2c775515f6862625a6b60433fbbc0c3b8  audio/T0262/【琵琶】音阶 速度慢 力度中强 第一遍.wav
+47f77a01f0dbef85ae90c8b9f8facc7a64da5a277b1f35462a8d1213b6684a9e  audio/T0262/【琵琶】音阶 速度慢 力度中强 第二遍.wav
+a37a1f40083628b12ca944464cd01f2c53dc1125ada531449700cd0f1bdcbde7  audio/T0262/【琵琶】音阶 速度慢 力度弱 第一遍.wav
+4eab021fcd3c0ba13661db811b771e4180723399f093bf8e44f4da46f99401a5  audio/T0262/【琵琶】音阶 速度慢 力度弱 第二遍.wav
+d4faead0b6daa5790ec7228a4525cd61e4d402c7d5fde83abb4a12616b45d0f6  audio/T0262/【琵琶】音阶 速度慢 力度强 第一遍.wav
+10c14ce4b9e76f4b9b42a5fba526f1262d6233ad4408a476e7f368885a68e185  audio/T0262/【琵琶】音阶 速度慢 力度强 第二遍.wav
+ee30c8d8fe4f77bc6f2c0f2844468388a6af3c5640d0ce5f6e63a7960b255a76  audio/T0267/【扬琴】演奏技巧 无序滑音 第一遍.wav
+734c6370e91fd2ebb968465e72a717eba7f115ae07f9f63e3d1e199386a6c774  audio/T0267/【扬琴】演奏技法 击板 琴盖 第一遍.wav
+22dc677e15458dc2210728ea450bf8d62e4c1fdca4451a40e954a99039893151  audio/T0267/【扬琴】演奏技法 击板 琴盖边 第一遍.wav
+03233bd92864e07986d617ab0d772e2041ac7ed4d979439e12aa3d7bfd899d87  audio/T0267/【扬琴】演奏技法 击板 节奏 第一遍.wav
+c14c5c68aee52e4af4d9e69860f2a07b69d98d923171a16ae2313c3c5cce1c9c  audio/T0267/【扬琴】演奏技法 击板 轮奏 琴盖 力度中强 第一遍.wav
+52c091506ac26cf91c47a11062cc01404b981bca79a7b2da8dc3c7856e591c28  audio/T0267/【扬琴】演奏技法 击板 轮奏 琴盖 力度弱 第一遍.wav
+bfabf4f9bcf2a4ac6f5f76cba2d6f05a1eeeecff5c7e8b914036229c7a8aa685  audio/T0267/【扬琴】演奏技法 击板 轮奏 琴盖 力度强 第一遍.wav
+3f59af15b57ca73b9d9ba72e7c55a41562620d747a548928b44b9fc355915fee  audio/T0267/【扬琴】演奏技法 击板 轮奏 琴盖边 力度中强 第一遍.wav
+8df4affb15962d68298d5f71799278991071bba4874fcededae05c205f48f36c  audio/T0267/【扬琴】演奏技法 击板 轮奏 琴盖边 力度弱 第一遍.wav
+e242d097dfc4ca5467171121a5550758fb3141d7f8455ece30eead07ff8e3b07  audio/T0267/【扬琴】演奏技法 击板 轮奏 琴盖边 力度强 第一遍.wav
+f4413b9166c19d905da565bd982b11966dd7a06f09a9e15baefd5094f13a4687  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 上下行 力度中强 第一遍.wav
+12e0cd09f8fd0560b036bb6c019aeb5e2791f7ef46b4c80a963d283c5af7d6d4  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 上下行 力度弱 第一遍.wav
+dcaa6c709bc7cf98f240b66e8fb000217c94512cdd8469502a676bec709ea7b2  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 上下行 力度强 第一遍.wav
+72ffe06bf8233e3bd506c06f15ba78019bbd2d995c75e030712da6ab4c980e75  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 上行 力度中强 第一遍.wav
+1c55c334edd3be294430136ddffa0509c6e855039b0cac75bed7317a9abc67ef  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 上行 力度弱 第一遍.wav
+cf33aa63dde955f0a3093f346036694f62407547aa1918880205f0ff6288141e  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 上行 力度强 第一遍.wav
+8666f84d241da6e8fad931dac57ae824726840bb72c51eb7b21b4455a412a13c  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 下行 力度中强 第一遍.wav
+d78bed085267023f8d5b1daad03664b62c8ea6b84d1a959957b4e15a7581659b  audio/T0267/【扬琴】演奏技法 右山口外上下划拨 下行 力度弱 第一遍.wav
+7ed555648600a12413cf473dba9961ff2316df5b5fbd5b391ce81d3c022447dc  audio/T0267/【扬琴】演奏技法 山口内上下划拨 上下行 力度中强 第一遍.wav
+4025615511657886eb8aa653db5bff16d15c4340d6605c2d6e3b960f9ddcbccc  audio/T0267/【扬琴】演奏技法 山口内上下划拨 上下行 力度弱 第一遍.wav
+37f643c1701bea0c14d3d0122eaea1856b0d9ccb19350333919d52dff5e94f87  audio/T0267/【扬琴】演奏技法 山口内上下划拨 上下行 力度强 第一遍.wav
+602a704412b296698cc2375315bebdf239f4cab0e1b5013d6834c9c546c42dc9  audio/T0267/【扬琴】演奏技法 山口内上下划拨 上行 力度中强 第一遍.wav
+1c6aaca12a071452ec470730a37a26b48931ec2925d7724c517744b482403223  audio/T0267/【扬琴】演奏技法 山口内上下划拨 上行 力度弱 第一遍.wav
+dbd2f5506fc02201b9d5c886077e53ef1a1bd615c870d0ee2532acf94de7c89f  audio/T0267/【扬琴】演奏技法 山口内上下划拨 上行 力度强 第一遍.wav
+c072a4847a7ffee537ceae251178d3b2e24581b92967d85dc18455d3581c39b9  audio/T0267/【扬琴】演奏技法 山口内上下划拨 下行 力度中强 第一遍.wav
+c20d15c8059a2cb8211b15c15edb0597e3783eb27c0dd91412b2f7375acee9d6  audio/T0267/【扬琴】演奏技法 山口内上下划拨 下行 力度弱 第一遍.wav
+487553ec0d425faba817b179a712aa2895f272885c2d3b6c49815f0f28512208  audio/T0267/【扬琴】演奏技法 山口内上下划拨 下行 力度强 第一遍.wav
+e57a2a7f7fc8d00e8fad62a48be75ff0a639a88470132ab59221dbf6af6a99a3  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 上下行 力度中强 第一遍.wav
+61d2405db44252521b928072de7a6b1dcd919eaf2452622caf07a4e5d868e80f  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 上下行 力度弱 第一遍.wav
+2d4c43a4c2d46261f263e474be17c689be8f57b88f1b7580e7d6e0b75e49c302  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 上下行 力度强 第一遍.wav
+b074bcb669855b500e3defc1ed0b289c013ef1e7ed277b382e5543357a1498be  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 上行 力度中强 第一遍.wav
+d454ac4d62198bb89b9c31c06115a2880ea58973b57aa1951c784fe1a5fc9dca  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 上行 力度弱 第一遍.wav
+7b393a6db203906a22fe8935b71f804cdea2f1ccd37ed87ac3dea63f1b072723  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 上行 力度强 第一遍.wav
+ef00726004e246b0c3242fe7974be953a4a927efc31c544509823b12824bc397  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 下行 力度中强 第一遍.wav
+841b7723d900f3640dc8d51da14539d994c50984cf2f9023e53baf4f9e06e7a7  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 下行 力度弱 第一遍.wav
+d50081fff44306a7f348bea4e4a54461be9164f3ea4efa44a3b711cc55cf928e  audio/T0267/【扬琴】演奏技法 左山口外上下划拨 下行 力度强 第一遍.wav
+46113d552b81f82ff7e0d41305b0b1575246971893425324ce0035b4e5847e55  audio/T0267/【扬琴】演奏技法 指肚上下划拨 力度中强 不加增益 第一遍.wav
+ce2c368753a89fabaf4044d058b45eca8266f7b368bc5f63d2c46ab62a12fafc  audio/T0267/【扬琴】演奏技法 指肚上下划拨 力度中强 加增益 第一遍.wav
+9754c204f413c8418dac2521664599079e01a7915b8291a6d39caf285f8ff03e  audio/T0267/【扬琴】演奏技法右山口外上下划拨 下行 力度强 第一遍.wav
+0215e051429677656371f45f7a2481dc1b8501425d4aa83a31a569eac1213837  audio/T0267/【扬琴】筒音 四拍指音 二位 力度中强 第一遍.wav
+e1c818e7503685b80a3029b666f154d70276c582e67c45c4c652d262edcf1278  audio/T0267/【扬琴】筒音 四拍指音 本位 力度中强 第一遍.wav
+fa30bbd21a7f8ce0bb609b38b10ba15d8a8b4ca3d7d3df8a8584ba44458fa223  audio/T0267/【扬琴】筒音 四拍指音 本位 力度中强 第二遍.wav
+8c6dbf21729a95d3295bcdeef4e6e502e786b5bc3848c3fcd3a5e9270a097dad  audio/T0267/【扬琴】音阶 单音轮 四拍指音 力度中强 第一遍.wav
+f362bf169cfa486c9b34c938411ef18d1c908597e0c40eae284dfba99df16d27  audio/T0289/【三弦】单弦音阶 演奏技法 弹 力度中强 第二遍.wav
+aa58400fb9b8a751d92a60debaff8a1f5f4155c3c786eb6243adcdd676e6c585  audio/T0289/【三弦】单弦音阶 演奏技法 弹 指音 力度强 第一遍.wav
+d60375abd262490e3d9d037256a1bd29a1739e2ad0530d2633c511d23ab3896c  audio/T0289/【三弦】单弦音阶 演奏技法 弹 指音 力度强 第二遍.wav
+b57236487eff23c1b348fc02b71f4d8cafecbbe085e4e4c93172dcee05d1c109  audio/T0289/【三弦】演奏技法 上弹 力度中强 第一遍.wav
+09c23483dd1c139d86858ee083ba5d7009404f0a865847c830e212365da782b7  audio/T0289/【三弦】演奏技法 五指轮 力度弱 第一遍.wav
+12b826a55fc4379c4c21b5af59afd82c05eeaa2d0ed29dba5a5f63cc67df6ddf  audio/T0289/【三弦】演奏技法 五指轮 力度强 第一遍.wav
+74d37e536081c17d4bd181daf057267d6fe221c99a06aefb60a9420d0a55d24c  audio/T0289/【三弦】演奏技法 剁弦 抽要 第一遍.wav
+c1a0750247ac7dd11e2d92d49704947a3ffd8ac9c7095b718359befefa424dcb  audio/T0289/【三弦】演奏技法 勾弦 力度中强 第一遍.wav
+fc2ed60a701f222620c71d08acd7976548826be5d4a19b5fb0e89edfce06646c  audio/T0289/【三弦】演奏技法 双弹 抽要 力度中强 第一遍.wav
+bb86f3be6891d1f2569b952eee3bfa896550ee32cb3d056a6a66ae6fb1c6fadd  audio/T0289/【三弦】演奏技法 左手打音技法 力度中强 第一遍.wav
+534e4034a57a290ad63a458fca6af61c386bc2667d6fefd6732de70d538be741  audio/T0289/【三弦】演奏技法 左手打音技法 力度中强 第二遍.wav
+07885576d3ad92e715afe9c9c2189dd2c707ff89bcec85d6b5188f3550da0dc5  audio/T0289/【三弦】演奏技法 左手泛音技法 力度中强 第一遍.wav
+6138e7586b5683209d88210fce1da9dfc44355fb81f3d1b398cbf52955e38c6c  audio/T0289/【三弦】演奏技法 左手银音技法 力度中强 第一遍.wav
+d5aaa85e29dec00cd3c742000dc0ee1fe830b2e172b1c4ea410fd91d78a126e7  audio/T0289/【三弦】演奏技法 左手银音技法 力度中强 第二遍.wav
+c49c73610523ff0e20bdb2995d318b21ec41a828471f1beb541c5f7d30b0a15a  audio/T0289/【三弦】演奏技法 打音 力度中强 第一遍.wav
+73e13ac6b5e265a599cfb0667e7897ded27102f45d93a198b725fbfd1f4ee136  audio/T0289/【三弦】演奏技法 扣弦 力度中强 第一遍.wav
+d44a5ae1042aa2722f0ca549342e6b8aacae3aaac77611bc5d40cd41d69e9da6  audio/T0289/【三弦】演奏技法 扫弦 力度强 第一遍.wav
+64d273a43bd10b6c7c0be85a9325958b8e38e28419b296277e4a9e25412d0a68  audio/T0289/【三弦】演奏技法 扫弦 抽要 第一遍.wav
+595e40b45bc490fc80463e144c1f2eafd438ae6af9f125ac76e48d75ab2cdde2  audio/T0289/【三弦】演奏技法 扶弦 力度弱 第一遍.wav
+50c6907e471e379fe2687f050ad64d0daa8533bdd3b593fe472b19c4d619ec89  audio/T0289/【三弦】演奏技法 扶弦 力度强 第一遍.wav
+94270d83cc7b55d39cf9af3a867028666bcb49d430c87061d306825019f2bcc2  audio/T0289/【三弦】演奏技法 抹弦 力度中强 第一遍.wav
+ecd4e4ee9662df524128ed07d8f5d35f4cfe8a911372c169e3e285698fdada7a  audio/T0289/【三弦】演奏技法 挑弦 力度弱 第一遍.wav
+c1822f31502bcfdbfbcce76cd2ebe9de31d9d3894b546e803fa05fc6c87863c2  audio/T0289/【三弦】演奏技法 挑弦 力度强 第一遍.wav
+1a6e7baa7c8237237385f6b898e25363f084ebc7e444474ac21127c0b3aa725f  audio/T0289/【三弦】演奏技法 摇指 力度中强 第一遍.wav
+66aeab579353f7cd7074dd5387f42dac9d3da4bbf7500fd50ace1c8cacc9794e  audio/T0289/【三弦】演奏技法 滚弦 力度弱 第一遍.wav
+bd8af5b687480a865ec064db649ba9463e44b58065e6931a3d9a41e81e74a6f8  audio/T0289/【三弦】演奏技法 滚弦 力度强 第一遍.wav
+b5c041e354cc5745cd5bbe21f863920bf1506b8d4c1d2fcf8ba46974e5e12ae7  audio/T0289/【三弦】演奏技法 直弦 力度弱 第一遍.wav
+1aad5bd13280347105e39e95e40aec5d7addccfc5f43e1a4d5db062d99498c87  audio/T0289/【三弦】演奏技法 直弦 力度强 第一遍.wav
+070d321844fef6f2e73820279dff7d0f9567470e6c3471f0976a8ccf099295c6  audio/T0289/【三弦】演奏技法 砖音 力度中强 第一遍.wav
+1401dcc4d81c436f17bc473e8d76747458f5cd94b126b683fcaae1fe40c0d67c  audio/T0289/【三弦】演奏技法 闷弦 力度中强 第一遍.wav
+271344999b0459bf5d44d88b3e97dc685b7e6be7984f27309e99d07ee9fe3615  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 指音 力度中强 第一遍.wav
+97c166e2442982cb3374f3f0e9d7d1c9c41625b97eb170a6e86035ede5888635  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 指音 力度中强 第二遍.wav
+fa7c4145e1f3f3ceee08021c3bd4794534a22d456edde9c002b66719d5be888e  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 指音 力度弱 第一遍.wav
+a57d443a494a6f9603c0990be4c2059aae95f79ee05314eeadf0250f8bf9bdf0  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 指音 力度弱 第二遍.wav
+9ad646f3aa2f69e1556fd2ae00ab4ad0fffb5c32e2b5c777b06909b888c8ba0a  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 指音 力度强 第一遍.wav
+53c6e24c9da657993df8d1151955394a7a0e5b6b4bbe4966068c8463ec73a972  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 指音 力度强 第二遍.wav
+3e4c0853aa3af494da033ac5a949039de886213a976ac0e63535c2f9a14cc5bd  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 自然衰减 力度中强 第一遍.wav
+44fe91515f6e972db79fa59f5eaf6027a96d20325bdecd8cc047acef647ef616  audio/T0289/【三弦】跨弦音阶 演奏技法 弹 自然衰减 力度中强 第二遍.wav
+565e56c99cc2451a322634a536b3fc15353e82a71b8e3309ce25b2a480f90091  audio/T0289/【三弦】音阶 演奏技法 弹 指音 力度中强 第一遍.wav
+afb13cea035b906099b67eba13c808434fc28da4a6c0b642fddb1091c9f7cc82  audio/T0289/【三弦】音阶 演奏技法 弹 指音 力度弱 第一遍.wav
+8aa85ba03e95d3f160064d149d63d7430e55b11776aaaf7c53e0deae11788240  audio/T0289/【三弦】音阶 演奏技法 弹 指音 力度弱 第二遍.wav
+2c81fc34807d8f2efa72481382b976face333274146da963d25a36cb5418d636  audio/T0294/T0294A2-1b1-1.wav
+bd14f3b7b715e5998cf695fce23c9f5a78ff9f79e9c8d67cd2351880c52eed40  audio/T0294/T0294A2-1c1-1.wav
+b3abb954bb4f7b89939ed97ef6079861346e47b1d4a15670421921c71cf8dc6a  audio/T0294/T0294A2-1c2-1.wav
+5e9ba94c2d958ac8fd8f838db379eaa3ee25be50f60460677fa7a92228a81b08  audio/T0294/T0294A2-1c3-1.wav
+12106e9b882f596a31b22ce74bf8cee0a757c6ec8f4e7f4617e98d8fdb82981b  audio/T0294/【南音琵琶】乐曲片段 梅花操 点水留香.wav
+8ee0842bdd74c5b2b1a06a5c649454c18261e9c75cb29373cf534c1606ae3bc2  audio/T0294/【南音琵琶】演奏技法  jiaxian 第一遍.wav
+b1c31de8310580a40b8adeda87b21622baefa71a0c4857dfdf93fc74abaa6b42  audio/T0294/【南音琵琶】演奏技法 luoci 第一遍.wav
+e32a3d13f80861751fc7a11961bfda9b3616b40c188c9a3199633c3659453942  audio/T0294/【南音琵琶】演奏技法 假挑  第一遍.wav
+080141d833f2465020b1a9ebedf2543e29765dce5124626e5969937ec6ce4e59  audio/T0294/【南音琵琶】演奏技法 勾 第一遍.wav
+dd4148d749264ee7464c7257a47531311b91039b93ce484c2566bb6a0e8880e8  audio/T0294/【南音琵琶】演奏技法 弹 第一遍.wav
+1494ca8658c7e2839187ca449ff1b78660f476268232e22326c551d819079bf9  audio/T0294/【南音琵琶】演奏技法 快连 第一遍.wav
+4d6abebd94eebc8892544ddbd6df971f378495c478a0769f92fca26ee8531434  audio/T0294/【南音琵琶】演奏技法 慢连 第一遍.wav
+217c1de5d1de63b4a5fe504c85b355ad24f2dcdcabac9cd4391f89505d87122c  audio/T0294/【南音琵琶】演奏技法 挑 第一遍.wav
+7ef0e56031ab2e352d5fe3dd5b86b821ba062496fcfd877694085f30e82837d6  audio/T0294/【南音琵琶】演奏技法假勾  第一遍.wav
+3e50da123f2a8d08875c430f64df77c2d273e3d49d81d6ff64cc537de9d639a2  audio/T0295/T0295A2-1b1-1.wav
+c8f3b16ee9f27538d53f617be000955c8faf9760ea7b3cbb32e78487f0ce3cbd  audio/T0295/T0295A2-1b1-2.wav
+9ef841a22d43edd48dbf815b7838b5855c06522519ab0639a81ca4db2303fdd0  audio/T0295/T0295A2-1c1-1.wav
+9c526890e0dd384fe1a4ec0739e4be70eac1c766277177a612c44c0df7a8aa11  audio/T0295/T0295A2-1c2-1.wav
+ea137be99ec0f968bee5b1ea013583900afbc394ce1253ec7b3c81019bf2c9ed  audio/T0295/T0295A2-1e1.wav
+ddcbd116f03ee74c65a948c5c808007299a89f59f7992d835cbe18b74407a3a8  audio/T0295/【南音三弦】演奏技法 弹  第一遍.wav
+c79a4c9b23b8655c8a6171ecc8e91d3b5df8d0b73e1c301463ceeff7cecb7152  audio/T0295/【南音三弦】演奏技法 快连  第一遍.wav
+6221dee84f5e535c2bc73ff78be2e31d14ed58cec03b4b5923bd7199c611f4d5  audio/T0295/【南音三弦】演奏技法 慢连  第一遍.wav
+43547db03b07659a9d10831a8d3eeb9c30f76a75601e5ba0904c99fb3b653fb8  audio/T0295/【南音三弦】演奏技法 挑  第一遍.wav
+da87622ceff1ad487658db33b4b21b2f1cc3360377386f02c2ca6e87f350b043  audio/T0295/【南音三弦】演奏技法 摆音  第一遍.wav
+9144817bc8691665a635409d4a3372306cfc6a22bf560d139b1e9581f296f046  audio/T0300/【澜沧小三弦】乐曲片段1《神秘的澜沧江》.wav
+0bed7aa9367bdc23662c6cd349f41d7d0f42d061a914183c8c592151d4c1728c  audio/T0300/【澜沧小三弦】乐曲片段2《马莉花开》.wav
+816aac0577e29c85d42a91bf26f9b4642c00a1f710300c4edcbe72b3173ffaf5  audio/T0300/【澜沧小三弦】演奏技法 弹挑 第一遍.wav
+b3dd2ba50b90f36a1da86ee0f40e7c9b7940ea941d9c66dd9c399f4ddc70d92c  audio/T0300/【澜沧小三弦】演奏技法 弹挑 第二遍.wav
+2981316557ee203315dd497049799e2dde8731c2600483cbfedfcdc80f9ab837  audio/T0300/【澜沧小三弦】演奏技法 揉弦 第一遍.wav
+a974c33aa627c888b29b40d5d7f5dacf6315f5d54c6e42d641ab07f4d6e11138  audio/T0300/【澜沧小三弦】演奏技法 揉弦 第二遍.wav
+ef572b392bb0b3f5696b34f8792111e243e559271deb4388dd6354c614f1364a  audio/T0300/【澜沧小三弦】演奏技法 泛音 第一遍.wav
+e09b595c5b0821a7ee6d5809d9d8969a27fd67ed25458b70d9ae4b96d768313e  audio/T0300/【澜沧小三弦】演奏技法 泛音 第二遍.wav
+42a157ce34c09d8d4981534b88baa0eb79b59bf0765bfb4fef5a94a7d71979d6  audio/T0300/【澜沧小三弦】演奏技法 滑音 第一遍.wav
+1f4d1ac899246cef6ec1ac78fec25e27ced75950b052a3e221d53c223ea63019  audio/T0300/【澜沧小三弦】演奏技法 滑音 第二遍.wav
+7ff2c6878b706ae71111e58ff0b1029e3c2c233129c35ee8bcfdf22c481c97b4  audio/T0300/【澜沧小三弦】演奏技法 轮音 第一遍.wav
+5e9e876c8fbadd2f8e5d8bf62fdc5b1bc709b187d5f997cafd6a820587254667  audio/T0300/【澜沧小三弦】演奏技法 轮音 第二遍.wav
+31e000e40d7e5b0d5b8d250db4908be6711dd0a5b7c614e93fabd4c2cacf95ee  audio/T0300/【澜沧小三弦】空弦音 自然衰减 力度中强 第一遍.wav
+8a77bd6c15b0eb2a2e056b6145c58d887adeada3738d3ce3fe163103b0acb2bc  audio/T0300/【澜沧小三弦】空弦音 自然衰减 力度中强 第二遍.wav
+29d0d9dcca09615035280b82b64129b0cfbf071a3692de5dda04a58ad58519d3  audio/T0300/【澜沧小三弦】空弦音 自然衰减 力度弱 第一遍.wav
+3115d2fa141bb43196454ec8da8e752971a3ed139d06e241650fa3e57b48f4c7  audio/T0300/【澜沧小三弦】空弦音 自然衰减 力度弱 第二遍.wav
+b790e7312e140cad5b6d84fffcdff4109bfcc006c5bdc732362bfa74e025126f  audio/T0300/【澜沧小三弦】空弦音 自然衰减 力度强 第一遍.wav
+bff3d5009d25550a507109b386bbf3fc7c78ce410e4f1fa7662c861ed53882da  audio/T0300/【澜沧小三弦】空弦音 自然衰减 力度强 第二遍.wav
+4845c9acadd06362d1397e71bea037a3f6238073898099049fd1af44791e6e4d  audio/T0300/【澜沧小三弦】音阶 中速 力度强 第一遍.wav
+b95afb3cae2b06df290a537de4e678a5a3a0cefc95cbb7d28cc48adee45aee2d  audio/T0300/【澜沧小三弦】音阶 中速 力度强 第二遍.wav
+8f4dde911665b07cfe8324404e940b61fd6df6ec4923f4047895f179ab55fc0c  audio/T0300/【澜沧小三弦】音阶 自然衰减 力度中强 第一遍.wav
+0397a443245c1977f3ab969c76140550a2b8912a1af13d8014d44499a15ff4a2  audio/T0300/【澜沧小三弦】音阶 自然衰减 力度中强 第二遍.wav
+b52c14a5fc0a428c0c9eaccdd4ac30563833eda47c032538b1089aa233690f43  audio/T0300/【澜沧小三弦】音阶 速度慢 力度中强 第一遍.wav
+59f4e4100c1032ea0c323d681e449d8d86ac744adbc3d33dde88605878c9091c  audio/T0300/【澜沧小三弦】音阶 速度慢 力度中强 第二遍.wav
+bc7f446b0648fbc51981c1c760c4293d6f429219440961b03a6ba8abefd12044  audio/T0300/【澜沧小三弦】音阶 速度慢 力度弱 第一遍.wav
+0f5aef56aa53e7bd050e74e77112e2cd34e86952abdfcd6c6bd664fa16c8e2f2  audio/T0300/【澜沧小三弦】音阶 速度慢 力度弱 第二遍.wav
+2a9a3c71d5f06f8a79226cf907103597d4b84e081135f24ab159765c38c6febd  audio/T0300/【澜沧小三弦】音阶 速度慢 力度强 第一遍.wav
+1ce6f1cc36eeafaae435b81690710dfe3e351ce8ca5e7828a9d30ce11a1f5679  audio/T0300/【澜沧小三弦】音阶 速度慢 力度强 第二遍.wav
+fad27671956788ab407db7487864e5c860b5f0fb18cdefe83be6112eca964295  audio/T0301/【玎】乐曲片段 舞剧《泼水节》选曲 （蜡条舞）.wav
+fb6057976c37130db8a98a6319e409fb175159e66dc20dee6f230e8313ccba1a  audio/T0301/【玎】演奏技法 弹挑 第一遍.wav
+54324ceeac93700cc5ddab39d81a5018840792c883d4d17bf1ec64f520b608c6  audio/T0301/【玎】演奏技法 揉弦 第一遍.wav
+57864397fbe64f08dae1e80705496a4da8084e5eee6672d47e275cf1141c7a4e  audio/T0301/【玎】演奏技法 泛音 第一遍.wav
+fcf8ed94252dda2f64e4fc7244e4e71c653cd5f2065e5ece5012cc5f86ad3495  audio/T0301/【玎】演奏技法 滑音 第二遍.wav
+a3314a60a534a841ed29b4440c36d0fbc25a6da919443130095059bd3c4a4aa8  audio/T0301/【玎】演奏技法 轮音 第一遍.wav
+71a042a7dc3c69424716642502503431980cdd990030c4de243cb6312fe7da29  audio/T0301/【玎】空弦音 自然衰减 力度中强 第二遍.wav
+bdebaf4b06e4d3b2c99ebfa0cd92fcc088a7ec18ee12ece1b6ef8bbd276d61f2  audio/T0301/【玎】空弦音 自然衰减 力度弱 第一遍.wav
+7d80239e319036de6491b14e57f57148cca21e2132a8f33966c7ce64130028af  audio/T0301/【玎】空弦音 自然衰减 力度强 第一遍.wav
+45ae7f1e69ee4456255f6e2c44fe279978f12fc892efe27bdd4f6c3240615817  audio/T0301/【玎】音阶 中速 力度强 第一遍.wav
+2e5ad46abb7b62ec3bd0430c319568a23c5748cccfe40d6d8efbce4fb69cdd41  audio/T0301/【玎】音阶 速度慢 力度中强 第二遍.wav
+0c01b4855321ecfc4c0cd3c83108a01df04a5497f794c6d924ba213a33fe6eb1  audio/T0301/【玎】音阶 速度慢 力度弱 第二遍.wav
+107c8a4c278c8eaed63b6337afde96d85d6647b1868b869b34729860ee91a059  audio/T0301/【玎】音阶 速度慢 力度强 第二遍.wav
+6c77928fd4db627223377e4d3f2e06929f761d111c19dcc1272998b005f9e093  audio/T0302/【傈傈族奇奔】乐曲片段《耍龙调》.wav
+6342d256a2704fb13cf58325a1f3684bcdf0726a8dd901bd1b12920ff670b07d  audio/T0302/【傈傈族奇奔】演奏技法 弹挑 第一遍.wav
+3d1efe894be0cf727cc7846742624947dcf17741024efb34d416e667b0354186  audio/T0302/【傈傈族奇奔】演奏技法 弹挑 第二遍.wav
+6ee302fc2f9358348d909e511619ec95743ec8462222c8f3a50b82b12e6dbdab  audio/T0302/【傈傈族奇奔】演奏技法 扫弦 第一遍.wav
+944a87e57632bbb84b83539c87465cfbcb836b8d3008ad14b22048d99ae5cae9  audio/T0302/【傈傈族奇奔】演奏技法 扫弦 第二遍.wav
+75e1f02dddaeb042c40190e4195802526920d622c4ab41aa0fb58f7ca4bce593  audio/T0302/【傈傈族奇奔】演奏技法 泛音 第一遍.wav
+2e01ee93e392279c4f27e824d839f4da410959e6a9bfd4a2efba4a82d5c54b85  audio/T0302/【傈傈族奇奔】演奏技法 泛音 第二遍.wav
+71db7140848ec01098da5916128e4b3015fbdd3a55d56272207d3cf2e51c8e3e  audio/T0302/【傈傈族奇奔】演奏技法 琶音 第一遍.wav
+1501d5776012fe80e54d0848f2ca4d51c02ea0e5df07bfa03c347a598376b57d  audio/T0302/【傈傈族奇奔】演奏技法 琶音 第二遍.wav
+0edf75529710d2d4cbfdffd1a54e5a637ccaac1db0e91ae0fa57d2fde5fbe190  audio/T0302/【傈傈族奇奔】演奏技法 轮音 第一遍.wav
+f825a9ba969b7a674107ea00d7220e9bb7a54556ef0ab3eea69fd5f7635c38c2  audio/T0302/【傈傈族奇奔】演奏技法 轮音 第二遍.wav
+31505ad45cb7bdf324bd27cb4991ff0e5c1908a76554e3f8cc81b5328df7016a  audio/T0302/【傈傈族奇奔】空弦音 自然衰减 力度中强 第一遍.wav
+2877f7b9dd26be1ef51b3b229291f11897e57e9302e04ca6ac39d0f24df1931d  audio/T0302/【傈傈族奇奔】空弦音 自然衰减 力度中强 第二遍.wav
+a5007b303969a9ba7531a5facabd8ffadca254a27ccd08628cacffdfa3a715e9  audio/T0302/【傈傈族奇奔】空弦音 自然衰减 力度弱 第一遍.wav
+4e01543b4da16f002b3757005cff3b33185778c1acdcae1e88e18c53fa9ce801  audio/T0302/【傈傈族奇奔】空弦音 自然衰减 力度弱 第二遍.wav
+034c03387f928b995cf5a7526164f9b5963155fd5217b6411ef1d79fcc73c75c  audio/T0302/【傈傈族奇奔】空弦音 自然衰减 力度强 第一遍.wav
+12e20fd2302d26b32af95fb952cc43073f93a8c939e56e40a8fd692fb0e1282c  audio/T0302/【傈傈族奇奔】空弦音 自然衰减 力度强 第二遍.wav
+5ae7eeada34d68d1bef694455fd46bc6091052ae54e53d49b4c903752ef7df8f  audio/T0302/【傈傈族奇奔】音阶 中速 力度强 第一遍.wav
+c526259f367e312388b6723c62f472071b093a36b4d44d2066c6de4ec423c109  audio/T0302/【傈傈族奇奔】音阶 中速 力度强 第二遍.wav
+dc16fc1cce4f5309674958e76408ca6fb9f8196c1369618c5abc924999f356e5  audio/T0302/【傈傈族奇奔】音阶 自然衰减 力度中强 第一遍.wav
+bfe944821f37a917efcf956103884a82b46d5500705610331ac90dbfbff52ab6  audio/T0302/【傈傈族奇奔】音阶 自然衰减 力度中强 第二遍.wav
+7006b51a8c3b92b479ee43d12095031cfd5efbca60683a3f3718322964a1f169  audio/T0302/【傈傈族奇奔】音阶 速度慢 力度中强 第一遍.wav
+6fe207cfc9dc1a91483014401fc48fde824a80e8ec6f0db96714672d6ba1e8e8  audio/T0302/【傈傈族奇奔】音阶 速度慢 力度中强 第二遍.wav
+145782016a310cf441690a5dcf5cb74f3e319a5dba72699df526cb53766c1f89  audio/T0302/【傈傈族奇奔】音阶 速度慢 力度弱 第一遍.wav
+55d29e89d14d9c9721e40748a9f80ef1d06eadeebbea4a7a2b4cae6c12f9a961  audio/T0302/【傈傈族奇奔】音阶 速度慢 力度弱 第二遍.wav
+87e41e4edfdaf4b93ec22f4a02d233b1bc605de975b0b929b8b1ffda4a2332b9  audio/T0302/【傈傈族奇奔】音阶 速度慢 力度强 第一遍.wav
+ccd722585776a6f79cd6d59fd30d167770792963362e8f890075e6f7d290f7c6  audio/T0302/【傈傈族奇奔】音阶 速度慢 力度强 第二遍.wav
+a1555ec99cfa8826c9ceeb8726c1631c87825f28137275aa1d7fc6050527d6a7  audio/T0317/【独弦琴】乐曲片段《穿针引线》.wav
+7cd845668ebd4346645d5055faff45b9191b2d83f18b392de57f640023c1b4e5  audio/T0317/【独弦琴】乐曲片段《问月歌》京族民歌.wav
+51cbc96702c579cf60d20289cfe1be5bf4659511f6f8c538d428da010edda318  audio/T0317/【独弦琴】乐曲片段《高山流水》古曲 王能改编.wav
+c2a9202580bfd742b4d0becdf4f737448fdb0e158832b20d4887290b2204694f  audio/T0317/【独弦琴】演奏技法  泛音点 自然衰减 力度强 第一遍.wav
+9d79780f465a5abc5d27994b7ca265f71f7bd36791f596528ce9a5ae74a993cb  audio/T0317/【独弦琴】演奏技法  泛音点 自然衰减 力度强 第二遍.wav
+67a77ab631d147b25bd56ec347bdea7960ad7283ca22c8c1f1a2f53899c6b74f  audio/T0317/【独弦琴】演奏技法 拍奏 第一遍.wav
+06b42030301f4a9a3251b25deace69e746fab595e3720d21a2889cfd2e780a36  audio/T0317/【独弦琴】演奏技法 拍奏 第二遍.wav
+38a8d0217c25728428a48e576ddeba4a54b62194dc68dcaf3ee8260bec527f4b  audio/T0317/【独弦琴】演奏技法 拍弹 第一遍..wav
+5b5750cb0ac640a9c4dde122387bbb090039d87df7e0c3dc3ae8c862c7fe58bb  audio/T0317/【独弦琴】演奏技法 拍弹 第二遍..wav
+6d2063582fee55894118ff698df3fcbbd89f81b178d7348093f441035ee0dc11  audio/T0317/【独弦琴】演奏技法 碰杆 第一遍.wav
+0b293f329362a3e6ab14033bd2f007058e52e20ef65aa360d9f5abcdd542db4d  audio/T0317/【独弦琴】演奏技法 碰杆 第二遍.wav
+aa0581917cc447971d7ee86e13092168dc840ebfb6a6021e336e3923ceeefdac  audio/T0317/【独弦琴】演奏技法 颤音1 第一遍.wav
+05e4e1b906966295795ce8ba16ba25d36ad39687bace26c9ac699e34ef30f173  audio/T0317/【独弦琴】演奏技法 颤音1 第二遍.wav
+65159db1685ac4b69c9e8e5a3d0962afebd4b62caee62780d2cf49ac6ea6ef84  audio/T0317/【独弦琴】演奏技法 颤音2 第一遍.wav
+077600baa0980998352536bb3eed99827324c60c86f5f875f87cf72eb3d43306  audio/T0317/【独弦琴】演奏技法 颤音2 第二遍.wav
+666489023d15cab015e638f7e6b4f3eac12fd2b5b27e6950004349221438799e  audio/T0317/【独弦琴】演奏技法 颤音3 第一遍.wav
+01943cf6bf9284a7c5f64281c7e81b6d5db51a3862608d0a7dc0ed07fedabc8b  audio/T0317/【独弦琴】演奏技法 颤音3 第二遍.wav
+71548c26ed540d4a0372cd6f183169118f89408b51b5ef0e6d76af1293bd58d8  audio/T0317/【独弦琴】音阶 中速 力度强 第一遍.wav
+fe81fe70c70038c3574004db22512a7b02eb78807f6facaebf7f4dc38291463b  audio/T0317/【独弦琴】音阶 中速 力度强 第二遍.wav
+fb36a19c1a3b4d44e91693415df6cbc57bf56dd7fd8321bd7bb7bda1cf98b74e  audio/T0317/【独弦琴】音阶 速度慢 力度弱 第一遍.wav
+52049b18c841badc99a87f35c67fd1130161cdbc9aa5f5b9fe32f89051de4187  audio/T0317/【独弦琴】音阶 速度慢 力度弱 第二遍.wav
+7c0e9b49e476ebd2df2bfc39eafcbc2ae5e09430fe4ad566cfa6390017baa1ee  audio/T0317/【独弦琴】音阶 速度慢 力度强 第一遍.wav
+ef22f6c458f05a7e5e3bd3fd842ab708520c1543a58cfd7d24242df94df933da  audio/T0317/【独弦琴】音阶 速度慢 力度强 第二遍.wav
+2989e1b3626cf828a192efc7c3019ca09321b23c4dc6115d333803f269b8dbd1  audio/T0318/【弹拨尔】演奏技法 滚奏 第一遍.wav
+69d0aaa200d247c71399b12395eecb71b7d60b113165f5effaf39bb93b9b6f67  audio/T0318/【弹拨尔】演奏技法 滚奏 第二遍.wav
+a25dbdc3b71c39e45f690de7ed845a8fbd82b7a880301b5303368b869a7940cf  audio/T0318/【弹拨尔】演奏技法 短拨 第一遍.wav
+be9ef9eeb7bbc50b16c2078651b0e49a7dbb38793f1de4a365d8b7eeeb10d46d  audio/T0318/【弹拨尔】演奏技法 短拨 第二遍.wav
+174660d1fca4a211a30c38e19f88a264a23c6a22f73037cc4e07a270fd2ed00f  audio/T0318/【弹拨尔】空弦音 一弦上拨弦 自然衰减 力度中强 第一遍.wav
+3530f76919d5628ce56c7f018f6b5333956f099a003cd804d2ccdaefa4872ca9  audio/T0318/【弹拨尔】空弦音 一弦上拨弦 自然衰减 力度中强 第二遍.wav
+2d2ee91fddca8fb807153fc1974ba076ddeaca0fac7484cc6f5b1bc8b1ce0be0  audio/T0318/【弹拨尔】空弦音 一弦上拨弦 自然衰减 力度弱 第一遍.wav
+e0b25fc385210b05b82321a549d9b39e17345f5a627d56ad1e6452ba36aed5ec  audio/T0318/【弹拨尔】空弦音 一弦上拨弦 自然衰减 力度弱 第二遍.wav
+4bec79d2462278a5561f074aee001c8316974492e0eeef59691a9f9f24d75748  audio/T0318/【弹拨尔】空弦音 一弦上拨弦 自然衰减 力度强 第一遍.wav
+e627715ee0307960eeda795a90c68268c6bcd2954e55f92d9cc4be8e66a6c802  audio/T0318/【弹拨尔】空弦音 一弦上拨弦 自然衰减 力度强 第二遍.wav
+f0d98777e550484153a69dded67e1a4bdf392c49f80259364eaf13256cbd84bd  audio/T0318/【弹拨尔】空弦音 一弦下拨弦 自然衰减 力度中强 第一遍.wav
+3fd1c4af0a308db57ab3c50eb74e59a768a746579a64f30dc25b3e8c4c1546e5  audio/T0318/【弹拨尔】空弦音 一弦下拨弦 自然衰减 力度中强 第二遍.wav
+2b4259c2d0a338686fcaa5e7b4ecd6ebabd1f359f038bf282fcb8e1fac18eae0  audio/T0318/【弹拨尔】空弦音 一弦下拨弦 自然衰减 力度弱 第一遍.wav
+5bb114d16ee906ef46adefcb7000afa8e34d27a3a16f9ebe95416cf92172f967  audio/T0318/【弹拨尔】空弦音 一弦下拨弦 自然衰减 力度弱 第二遍.wav
+39b93713beeedb6013ad027cc3e0ebe623f22025af520042288d3fa84423e4e1  audio/T0318/【弹拨尔】空弦音 一弦下拨弦 自然衰减 力度强 第一遍.wav
+463587316f1f6e10a9ed8087fbeb28cfb433f51296a07043a9a018c2d6dd3f16  audio/T0318/【弹拨尔】空弦音 一弦下拨弦 自然衰减 力度强 第二遍.wav
+0d2393733ebbcf3f3ea1ca321cfe2089ab4b25d2ec8e16b5d5fda9c355e33a8e  audio/T0318/【弹拨尔】空弦音 二弦上拨弦 自然衰减 力度中强 第一遍.wav
+45dd33565128a0759fd14774d1495725fd5a86b70060759e5629247cc148d391  audio/T0318/【弹拨尔】空弦音 二弦上拨弦 自然衰减 力度中强 第二遍.wav
+58ce0f4bcb7d9170b8bd1add6dbc8ff8dced547b5c883fff85bc186cfb0d4684  audio/T0318/【弹拨尔】空弦音 二弦上拨弦 自然衰减 力度弱 第一遍.wav
+50c36eb5e67fd47ab67808183469ec2b3c4d6594739498dd2a1a926830f03807  audio/T0318/【弹拨尔】空弦音 二弦上拨弦 自然衰减 力度弱 第二遍.wav
+e737d6a488d8b17b164f030db54b9999116a62c77c76c3846f60522fce1b8f45  audio/T0318/【弹拨尔】空弦音 二弦上拨弦 自然衰减 力度强 第一遍.wav
+8db85e9dfc84dfff9a3c2c67f9db23e0f76eef685996cf55e933097e70f07bc8  audio/T0318/【弹拨尔】空弦音 二弦上拨弦 自然衰减 力度强 第二遍.wav
+5b79a59bb88d81c3b5fe3bb7fabe37972c9279a09d6f19c00d773c7f5d46ed9d  audio/T0318/【弹拨尔】空弦音 二弦下拨弦 自然衰减 力度中强 第一遍.wav
+d8e3a98c1d213de09922bcf84750d1dcef6e005403884ab6c4271bb0e4bfe1df  audio/T0318/【弹拨尔】空弦音 二弦下拨弦 自然衰减 力度中强 第二遍.wav
+458e4c72d3cfc6eee32809c617a24c2af9e96d28f9754b44e8b0f587debe53e1  audio/T0318/【弹拨尔】空弦音 二弦下拨弦 自然衰减 力度弱 第一遍.wav
+4b77871ccc063b8a187ee66a09d8e0297bc7dbb0b30d2d9daf69cde89ef97ef8  audio/T0318/【弹拨尔】空弦音 二弦下拨弦 自然衰减 力度弱 第二遍.wav
+dce792e2939e817aa389c8b2cff494111d397ca22f69b357052de48aedf60774  audio/T0318/【弹拨尔】空弦音 二弦下拨弦 自然衰减 力度强 第一遍.wav
+affea35889bb389b37ed5789301367964b36cfad5fd20ebde8575e55bab1deb2  audio/T0318/【弹拨尔】空弦音 二弦下拨弦 自然衰减 力度强 第二遍.wav
+b016069ac243e2da970be2bac725ff8f2df4261a89332e4022adf1ecb3514698  audio/T0318/【弹拨尔】音阶 中速 力度强 第一遍.wav
+c8a098615fcc38d072988f58a30f55ec74d6223c91b12ada4ba37e1a4f91b20b  audio/T0318/【弹拨尔】音阶 中速 力度强 第二遍.wav
+aac68d570f679e1be7adc16aee0a60d91403fc60eda54f62d6741e9a297b4d50  audio/T0318/【弹拨尔】音阶 自然衰减 力度中强 第一遍.wav
+0b04074f0548d48a2c9f0ac2192537446794d2c18a53330711d923536f297104  audio/T0318/【弹拨尔】音阶 自然衰减 力度中强 第二遍.wav
+ba53729aeb9a696f8fa7fe1f157107502d240331eae2cc0c01a5151d78b3a4e9  audio/T0318/【弹拨尔】音阶 速度慢 力度中强 第一遍.wav
+f830c9c7f54ad4b1eb400795ae3be2c4c3edea7b1f9119fee5cfcf283b95995a  audio/T0318/【弹拨尔】音阶 速度慢 力度中强 第二遍.wav
+19d855d4996dd131efd339c1d96cf676aaf12f35cac338efdcb67a81c2de7a30  audio/T0318/【弹拨尔】音阶 速度慢 力度弱 第一遍.wav
+9b0e735be85a49c5b67598495c9a954812c2cd505c479537cb653795ff9e1c92  audio/T0318/【弹拨尔】音阶 速度慢 力度弱 第二遍.wav
+9bac5c6b0a9d3bacbcb047f73d650b5b6d711fd48a634e573b521b55348624d5  audio/T0318/【弹拨尔】音阶 速度慢 力度强 第一遍.wav
+a323ab93d3ea4236f207599f21650dcbc4a2273c564f2190cd726a75599dc3f1  audio/T0318/【弹拨尔】音阶 速度慢 力度强 第二遍.wav
+326a0811ce7f6d875c6cb5ff1e64e5e20bd0edde670ba792964d1426e157f479  audio/T0319/【低音热瓦普】演奏技法 上拨弦下拨弦连拨 第一遍.wav
+4a417f430f221be2167a5b502de9415c1b2d4d8d79df3ff20824c5279203e8c3  audio/T0319/【低音热瓦普】演奏技法 上拨弦下拨弦连拨 第二遍.wav
+ad49def819c66accbba7d25072920e953033a4663730e0ec0fe472483a39f1ba  audio/T0319/【低音热瓦普】演奏技法 滚奏1 第一遍.wav
+17115c0b1ac834049c243db39631b96370a59ae37dac582e65fb2868d7a14cd5  audio/T0319/【低音热瓦普】演奏技法 滚奏1 第二遍.wav
+fd39434c8a5a4085987902434f15a85214ca18583869be50937eb0faa1fbe577  audio/T0319/【低音热瓦普】演奏技法 滚奏2 第一遍 .wav
+e41bfd79eeec1675b50067d8381bbecac6be42ce0bb43975299ccd4f0aa2fd2f  audio/T0319/【低音热瓦普】演奏技法 滚奏2 第二遍.wav
+94a33a46984647f2aaa5c35bb046c6709651dd6626511ba868bd608c244d2e2f  audio/T0319/【低音热瓦普】演奏技法 滚奏3 第一遍.wav
+74785e2a66ceaa9c5b0fb36bc0371d7699496fea0f6fa3eb716bd214535aa6c0  audio/T0319/【低音热瓦普】演奏技法 滚奏3 第二遍.wav
+6a724d0acf619f57e7f3c0e12bbf4dca81b609ae85fbc5c70f7e61406751aa57  audio/T0319/【低音热瓦普】空弦音 一弦上拨弦 自然衰减 力度中强 第一遍.wav
+f240fdfae0e00f0e43c0aeb5785acdbe265eddd339b13439389d8be5d530fabc  audio/T0319/【低音热瓦普】空弦音 一弦上拨弦 自然衰减 力度中强 第二遍.wav
+3b786874438c0f4b86ecd148bb6de847fdb5ebc05476798607ccb1adf2b69a32  audio/T0319/【低音热瓦普】空弦音 一弦上拨弦 自然衰减 力度弱 第一遍.wav
+2a1780738d5fbf34d5bbb237f0a6a652b5ce2fe4bb05dd1c2909f05fd109c0ef  audio/T0319/【低音热瓦普】空弦音 一弦上拨弦 自然衰减 力度弱 第二遍.wav
+f5a3bb83e70cbd75e0e5327b4cc608a068d8ea7eb65f11e80beb53a02ee515ff  audio/T0319/【低音热瓦普】空弦音 一弦上拨弦 自然衰减 力度强 第一遍.wav
+8f145a546f44dc708440693388b44618f5998db68198385019cd8b7269ff622e  audio/T0319/【低音热瓦普】空弦音 一弦上拨弦 自然衰减 力度强 第二遍.wav
+59cd80641313f96dabcc71a0f2aa57df81946da08bfb3fa9c17a4ea2a365f2de  audio/T0319/【低音热瓦普】空弦音 一弦下拨弦 自然衰减 力度中强 第一遍.wav
+56d26adf7bd8431b1ba78cf6cf8c351896abda715106037b2f440ea7ce13e760  audio/T0319/【低音热瓦普】空弦音 一弦下拨弦 自然衰减 力度中强 第二遍.wav
+0a848f916b28debc1cba4f0b662731b02142433df07c097f55a75bbc12f369e3  audio/T0319/【低音热瓦普】空弦音 一弦下拨弦 自然衰减 力度弱 第一遍.wav
+a63a33822042521ea1485d5bf0c85b962bf280977ffc4eba959df2574a3fdd69  audio/T0319/【低音热瓦普】空弦音 一弦下拨弦 自然衰减 力度弱 第二遍.wav
+5ae0aad5d05e3e438ec69b4b45b19ade28ca8657ed1476caa101df0551629045  audio/T0319/【低音热瓦普】空弦音 一弦下拨弦 自然衰减 力度强 第一遍.wav
+69245864cf468e12af65533bb862a037e710fd5a4313f569c7ddd3c18ec8dadd  audio/T0319/【低音热瓦普】空弦音 一弦下拨弦 自然衰减 力度强 第二遍.wav
+a544c63cdbdf56847f234cc96ddda2bfb39c3ce4a2f81e62d3e87ab600019f69  audio/T0319/【低音热瓦普】空弦音 三弦上拨弦 自然衰减 力度中强 第一遍.wav
+94dd7dee7f5989604cd5a92139592afeb94f2892b9778cd5617581f26d17e77b  audio/T0319/【低音热瓦普】空弦音 三弦上拨弦 自然衰减 力度中强 第二遍.wav
+ee275ff3186730eabd748156111464ca08703d6942d68b5d29cd82cea5f2c555  audio/T0319/【低音热瓦普】空弦音 三弦上拨弦 自然衰减 力度弱 第一遍.wav
+add24e2a6acc2d2a1db62b2b7435d5ff508969b8406d319c0c4224edd42ffd90  audio/T0319/【低音热瓦普】空弦音 三弦上拨弦 自然衰减 力度弱 第二遍.wav
+eaf6dc19bf88adc39c3f108a506e21a604a885cf97ea1a0df48e14a322d551a0  audio/T0319/【低音热瓦普】空弦音 三弦上拨弦 自然衰减 力度强 第一遍.wav
+a45843afd3165ea8dee30dde678a47e830a37c5ea81c9fba12986fbb2fc7f595  audio/T0319/【低音热瓦普】空弦音 三弦上拨弦 自然衰减 力度强 第二遍.wav
+c8b1446eaeb65cf9351f9a0692f9f955ec665cbff247f160dc5155137b7b4436  audio/T0319/【低音热瓦普】空弦音 三弦下拨弦 自然衰减 力度中强 第一遍.wav
+cf2a2472551e1fbf8705a094c6317dfe99096949c63d9a029e595233248eb2d5  audio/T0319/【低音热瓦普】空弦音 三弦下拨弦 自然衰减 力度中强 第二遍.wav
+70aff1c9fc58c007942d4212f5cefe5a4a827cb2f5c9f9a1a6144e57a6a4674b  audio/T0319/【低音热瓦普】空弦音 三弦下拨弦 自然衰减 力度弱 第一遍.wav
+edf44e044d32557a39cf2f25d3e1037e75d15342445d8a1f9cd6efac70bd6eab  audio/T0319/【低音热瓦普】空弦音 三弦下拨弦 自然衰减 力度弱 第二遍.wav
+206c6fc3ab092f356ed6bca6d1fe31de9512863c4691cf7a0c8eae27f9f5dbac  audio/T0319/【低音热瓦普】空弦音 三弦下拨弦 自然衰减 力度强 第一遍.wav
+bbd99e54e1e7cbd77b8951a5cac44c157ab8eec4ec85a79ccd9d438b6179591c  audio/T0319/【低音热瓦普】空弦音 三弦下拨弦 自然衰减 力度强 第二遍.wav
+651ab768b3b4dabf947fd4178d8faaf90fe28ac2be6f7ea17d05263bc49f56a1  audio/T0319/【低音热瓦普】空弦音 二弦上拨弦 自然衰减 力度中强 第一遍.wav
+c9ea0a34e4af4546cfd2460a1d0555c075ad8c20904197daa0ddc147b3f6a64b  audio/T0319/【低音热瓦普】空弦音 二弦上拨弦 自然衰减 力度中强 第二遍.wav
+4b2e2084c7cce782368f8bf51675b8e865f1ac901b34ec42a2bc821a56e1a630  audio/T0319/【低音热瓦普】空弦音 二弦上拨弦 自然衰减 力度弱 第一遍.wav
+756bd5c24583f20f954635b6fa1835aaa114d18503a591d7ea94b85f1432b75e  audio/T0319/【低音热瓦普】空弦音 二弦上拨弦 自然衰减 力度弱 第二遍.wav
+51667bd3019d72d6980ddda7cb867627437eacb16f947712960cdf2651b1824e  audio/T0319/【低音热瓦普】空弦音 二弦上拨弦 自然衰减 力度强 第一遍.wav
+abf85fd8527d31d0a269684e7ab27e388c49dc366519d0bc9198b81739619fdb  audio/T0319/【低音热瓦普】空弦音 二弦上拨弦 自然衰减 力度强 第二遍.wav
+5155365664b431cbff591a9d6179284d11f5ab1dd3392317b7acafe522b6daa8  audio/T0319/【低音热瓦普】空弦音 二弦下拨弦 自然衰减 力度中强 第一遍.wav
+461ccbb953c1b6e68032a5234cfd3b3927e0938a352abc5eec16835b10c626ff  audio/T0319/【低音热瓦普】空弦音 二弦下拨弦 自然衰减 力度中强 第二遍.wav
+6b5f3e51ea85adf936387cf08e49c73af5c70da12525035da5afcfea5821105a  audio/T0319/【低音热瓦普】空弦音 二弦下拨弦 自然衰减 力度弱 第一遍.wav
+d7ddc18f2466e6949ea9c9fdcba96bb1e8760d96aeb79fbd384b828704fb9431  audio/T0319/【低音热瓦普】空弦音 二弦下拨弦 自然衰减 力度弱 第二遍.wav
+785d5000cca3ac022b99c629293f91a49626b6d10c61680be25ef3a75b76a0f6  audio/T0319/【低音热瓦普】空弦音 二弦下拨弦 自然衰减 力度强 第一遍.wav
+7a229ac05c27187ab678b1985f288923cada8d7e9b41f7c4771182efbd508fb0  audio/T0319/【低音热瓦普】空弦音 二弦下拨弦 自然衰减 力度强 第二遍.wav
+b4f04771e801eaec09f872381984d418e64d602dcc7813b7a87ca0bc24556617  audio/T0319/【低音热瓦普】音阶 中速 力度强 第一遍.wav
+1ced02f1824e54a4b684303c7d9902896c8aef6c9fef8e13795b2ac9d29f30e9  audio/T0319/【低音热瓦普】音阶 中速 力度强 第二遍.wav
+9a768c0d3945716d7f285c3e6ca6126fdc31cdaa5900b1b4a78e42a01e727375  audio/T0319/【低音热瓦普】音阶 自然衰减 力度中强 第一遍.wav
+e350656041fb3b1057d77887f0493f6a1d52825d1155bf1665784ece3c5a56d0  audio/T0319/【低音热瓦普】音阶 自然衰减 力度中强 第二遍.wav
+3e39354fe9ac083859f7e458929b099e7a6cfc173c181cbf0ebb41d70255d3a9  audio/T0319/【低音热瓦普】音阶 速度慢 力度中强 第一遍.wav
+5048e33bea35e0cb6f415cdb681d90709008ac3e6d22c8a17c689a146183d857  audio/T0319/【低音热瓦普】音阶 速度慢 力度中强 第二遍.wav
+7a773b0c36ccdc489a2ee864aaf128fae6962607dc07531011711852204a1f2c  audio/T0319/【低音热瓦普】音阶 速度慢 力度强 第一遍.wav
+1b9e148deefc5de7591f977fa063e52ec4953465675404b099ba5cea0848c5ba  audio/T0319/【低音热瓦普】音阶 速度慢 力度强 第二遍.wav
+f1c40f8e5d305a4afa1fcc716d059c2521f68fd2339893886c874fc3be50af08  audio/T0319/【低音热瓦普】音阶 速度慢力度弱 第一遍.wav
+69a69deff4a8c35688eb597c01f3e18253383684f133839160ced453b7b398ed  audio/T0319/【低音热瓦普】音阶 速度慢力度弱 第二遍.wav
+ddbcf36dcbb5a0988c703b03a85bc5c468c71f7189cebf72c5753020a5cbdc72  audio/T0320/【民间热瓦普】演奏技法 上拨弦下拨弦连拨 第一遍.wav
+66133b4e38af630c8fd9b54855f22e7e90ebd7c390537caa5c7f77e680d21771  audio/T0320/【民间热瓦普】演奏技法 上拨弦下拨弦连拨 第二遍.wav
+767cbf88fc6c9b97fb5937c0e0795f28dadbf9b279e5019a1aea5b99629c201d  audio/T0320/【民间热瓦普】演奏技法 滚奏1 第一遍.wav
+bb715cda80bef7feaf5dc0d3a6cdf3612543344e782409fbbdb44e3ccd572825  audio/T0320/【民间热瓦普】演奏技法 滚奏1 第二遍.wav
+b466d5282e0accdae73e5847e92a2782bbb2086e55ef46cff4ac7b91d458bb07  audio/T0320/【民间热瓦普】演奏技法 滚奏2 第一遍.wav
+d348a4e13fbaba0cfcfdd9f1490814568636d5e0312f26db21a184081d06363a  audio/T0320/【民间热瓦普】演奏技法 滚奏2 第二遍.wav
+8f16ff346715051bf5fde1dad9e8839651c53a33196dece57c82261d9556dd53  audio/T0320/【民间热瓦普】演奏技法 滚奏3 第一遍.wav
+20fede3c85b1d8a1dc2280c493d76d0fe9990f8cb71af4614f7af51976096895  audio/T0320/【民间热瓦普】演奏技法 滚奏3 第二遍.wav
+5b117c1679436f9e9265cfd97d8b1f2f7e16b23dfd4e5626216c6f34f0e1e42f  audio/T0320/【民间热瓦普】空弦音 一弦上拨弦 自然衰减 力度中强 第一遍.wav
+224e0608c709a4fe71abe1902ccd946316baba2ecd7d70048f4ea4bcae1004b6  audio/T0320/【民间热瓦普】空弦音 一弦上拨弦 自然衰减 力度中强 第二遍.wav
+7aab41fa93f004e9ec3ba2a468b382745d1e5a7f398b8ea02154c529631f522d  audio/T0320/【民间热瓦普】空弦音 一弦上拨弦 自然衰减 力度弱 第一遍.wav
+bb652ee56a556806efb479f14079ebc9712634728b97e757b4cae491f26c5711  audio/T0320/【民间热瓦普】空弦音 一弦上拨弦 自然衰减 力度弱 第二遍.wav
+b87872037f91745343e4b0ccc40d902eb5d04dd09e87d30051102ed964866f8a  audio/T0320/【民间热瓦普】空弦音 一弦上拨弦 自然衰减 力度强 第一遍.wav
+9f7942e04d9515d149f9e4ce77ff2102effbac984d99ea443581bc17cb02a7be  audio/T0320/【民间热瓦普】空弦音 一弦上拨弦 自然衰减 力度强 第二遍.wav
+1a2d6a48d80ca3ba9d9c2bc1b57b1b2607f93c556168b7a3336cf8aea0b0fb1c  audio/T0320/【民间热瓦普】空弦音 一弦下拨弦 自然衰减 力度中强 第一遍.wav
+2d46e49d170eea45b2581d08a6d647cf54404052441e7353f6c9153e9d688747  audio/T0320/【民间热瓦普】空弦音 一弦下拨弦 自然衰减 力度中强 第二遍.wav
+91cc068feb908dc99255200ea376f709630f7003807a4f44d8b5bb474ed27993  audio/T0320/【民间热瓦普】空弦音 一弦下拨弦 自然衰减 力度弱 第一遍.wav
+59c876a46e340e8cef411cbd2c6b66a9e5cd43fda230378c5263193e63350444  audio/T0320/【民间热瓦普】空弦音 一弦下拨弦 自然衰减 力度弱 第二遍.wav
+03a62cf293c2901f16816953c5428bdb5db243cbf9ff936bbe5cd4d993a67843  audio/T0320/【民间热瓦普】空弦音 一弦下拨弦 自然衰减 力度强 第一遍.wav
+f9b2a336a9964505b3414c80ad1da7e2a86bbe12a7a01367675a083bb9ca4a5f  audio/T0320/【民间热瓦普】空弦音 一弦下拨弦 自然衰减 力度强 第二遍.wav
+80ac586501146c66e7967b799d588fb5e8f6e8d0968f9f1eaf43481ba438b704  audio/T0320/【民间热瓦普】空弦音 二弦上拨弦 自然衰减 力度中强 第一遍.wav
+b4c5216b43237257a7ecdfff946ae7d2cb6ae9d05879efc704afc1a3a43568d1  audio/T0320/【民间热瓦普】空弦音 二弦上拨弦 自然衰减 力度中强 第二遍.wav
+b248c59e70c72984cb04aa10c51f5667fc17d249b017777dd03a8adfc1e571e8  audio/T0320/【民间热瓦普】空弦音 二弦上拨弦 自然衰减 力度弱 第一遍.wav
+303f2d50723038f7542ab9463a6b7e47c2d77573643cae4ddfa342a86f08fc97  audio/T0320/【民间热瓦普】空弦音 二弦上拨弦 自然衰减 力度弱 第二遍.wav
+6f437ec51c387673893f24e8eeaf14d7a8ea76a1f25240c96ca4825513d56435  audio/T0320/【民间热瓦普】空弦音 二弦上拨弦 自然衰减 力度强 第一遍.wav
+449592b9fa1bd49c6b769e7111f03a07df090cc59cbde53ea01beed685586939  audio/T0320/【民间热瓦普】空弦音 二弦上拨弦 自然衰减 力度强 第二遍.wav
+e99a47b399592162bee8e233e8d38a83aae20b58fc91f942bb63f39cc21184af  audio/T0320/【民间热瓦普】空弦音 二弦下拨弦 自然衰减 力度中强 第一遍.wav
+4ce675b138dbea7f2514380ea98fc279fc41598adf7023b799dbbdbd538831fe  audio/T0320/【民间热瓦普】空弦音 二弦下拨弦 自然衰减 力度中强 第二遍.wav
+4b909347321e3acde0b2cfdd13b593a785460ce59f29b456967fe1d233f0707a  audio/T0320/【民间热瓦普】空弦音 二弦下拨弦 自然衰减 力度弱 第一遍.wav
+8341b4d106a50f27d0783b866f0d8daa57f42d16fe86aa322242cc2ed75682c7  audio/T0320/【民间热瓦普】空弦音 二弦下拨弦 自然衰减 力度弱 第二遍.wav
+aab5713d4277adcba36ee3c67dc76360919b52f253a5fcf0488321428a786beb  audio/T0320/【民间热瓦普】空弦音 二弦下拨弦 自然衰减 力度强 第一遍.wav
+ef87a484e5c0959d36807279ac3a50c8a675f28e278bf384f505d5a0112dac54  audio/T0320/【民间热瓦普】空弦音 二弦下拨弦 自然衰减 力度强 第二遍.wav
+1fd98a0d8ea43d1880523d98b378e2ae82a9421948c9035222eefeb3fcad82e8  audio/T0320/【民间热瓦普】空弦音 泛音弦上拨弦 自然衰减 力度中强 第一遍.wav
+4512442a394b624571d7a1d7a2ce2a613dc4f397b6baaf70b4923e24ceae0acc  audio/T0320/【民间热瓦普】空弦音 泛音弦上拨弦 自然衰减 力度中强 第二遍.wav
+8c81254856103b6b3329cb00da574f63011531ee834534e1ae58d81d5dc4b972  audio/T0320/【民间热瓦普】空弦音 泛音弦上拨弦 自然衰减 力度弱 第一遍.wav
+412a3d773c7f010f8f20e5fa17743ec3a9155af29fed624e71fdfdac97297398  audio/T0320/【民间热瓦普】空弦音 泛音弦上拨弦 自然衰减 力度弱 第二遍.wav
+fd0434abee68663452ff790a8c426b426f085fbd70fd276e02e1b9e5a95b4a6f  audio/T0320/【民间热瓦普】空弦音 泛音弦上拨弦 自然衰减 力度强 第一遍.wav
+b5dd9e8b721beffa6ab71b2633ffefa768a8fe56fa181adc0780a242cbc63ee5  audio/T0320/【民间热瓦普】空弦音 泛音弦上拨弦 自然衰减 力度强 第二遍.wav
+144bb4a09b929c2c39da54379585cf322d98fcb34aaf67011ccc28129421c9f7  audio/T0320/【民间热瓦普】空弦音 泛音弦下拨弦 自然衰减 力度中强 第一遍.wav
+2f2d145eb352977d44a1f6ad7597acfe10efd09b5f74a75cf9a30186cdc5c53a  audio/T0320/【民间热瓦普】空弦音 泛音弦下拨弦 自然衰减 力度中强 第二遍.wav
+20732b06c3f56b3a1d62b719f1893ae7db3c55dc891bfa5bea779c35e4dfed69  audio/T0320/【民间热瓦普】空弦音 泛音弦下拨弦 自然衰减 力度弱 第一遍.wav
+e8306b77a15580e745464661608b88b95619792967debfabc447145560036ec2  audio/T0320/【民间热瓦普】空弦音 泛音弦下拨弦 自然衰减 力度弱 第二遍.wav
+ad3d9d8b84b7894d67388453dd3a0867f3cd994ad639135617fcc4da274cc85d  audio/T0320/【民间热瓦普】空弦音 泛音弦下拨弦 自然衰减 力度强 第一遍.wav
+90e1c42238694b3f0947fbf5b07c48162aeda28e43e97aaff1bfbbf8d026f173  audio/T0320/【民间热瓦普】空弦音 泛音弦下拨弦 自然衰减 力度强 第二遍.wav
+922870750860c3de94f431cd6dcc91c194ce743a7f2e8f23ea4e0b2a60251a3e  audio/T0320/【民间热瓦普】音阶 中速 力度强 第一遍.wav
+9b5bab3d70cc9c1b9fe8f39393317e267b320cc62551a33fcb1bae1a9150e384  audio/T0320/【民间热瓦普】音阶 中速 力度强 第二遍.wav
+7aa72bdf6d4825257f9e0a6e28b8a3aeb146f1d6d2e7164591aa5ef2b141f521  audio/T0320/【民间热瓦普】音阶 自然衰减 力度中强 第一遍.wav
+f7745bc3a9c69266915d9ccefd15695c9cb3d7ee691c5b48605eeeef3c972214  audio/T0320/【民间热瓦普】音阶 自然衰减 力度中强 第二遍.wav
+ddbce5e176ae7776dfba3f37821f74c6c0805dfcf6d6b09ad446c95ed93aedfb  audio/T0320/【民间热瓦普】音阶 速度慢 力度中强 第一遍.wav
+bef71625f26c2b1f2014188a0bc57a2f4e634b9ae398cb2a097c5a55dad1a22e  audio/T0320/【民间热瓦普】音阶 速度慢 力度中强 第二遍.wav
+3bdc67d0c128ac969969171eb64169b71075016d2befa04724ef5e21162685a8  audio/T0320/【民间热瓦普】音阶 速度慢 力度弱 第一遍.wav
+d27105f866e81b95d3ccc921934270eafa6f0de8792e734cce22c68eb9e61bf8  audio/T0320/【民间热瓦普】音阶 速度慢 力度弱 第二遍.wav
+618fbf3330da0e953c039b0c475b7a087af65c5549a21867f4af97b3869dd55b  audio/T0320/【民间热瓦普】音阶 速度慢 力度强 第一遍.wav
+d1193e6fa8aa307325144e92e147869948c03279b9738951be565421eb9b9e8a  audio/T0320/【民间热瓦普】音阶 速度慢 力度强 第二遍.wav
+05fa43f7716c170ab1ae04e4024eff4064d7c0ac36b63970bcbb227c41d2effd  audio/T0323/【都它尔】演奏技法 上下拨弦 第一遍.wav
+dc6104c13be20fa3951bd42b8d43d741af0263a1664dd154030b609ef08bdb38  audio/T0323/【都它尔】演奏技法 上下拨弦 第二遍.wav
+0ae6a8f599cab9bd8e1cc848160764d9ec667e57be1be35a86de0e1d3f0d588d  audio/T0323/【都它尔】演奏技法 滚拨 第一遍.wav
+e484e0bbd5e875a36d187c9f5c258da1e0eb13036b579ea764f8796ce10784a8  audio/T0323/【都它尔】演奏技法 滚拨 第二遍.wav
+8ea1080d028bbb48ce43be569a90753fb584c4b41ef4e08964a9d7500c71ecda  audio/T0323/【都它尔】演奏技法 连拨 第一遍.wav
+f0ded1c22eec233bf4a2da38eabe6d1f4207e91b9052f47c35d593dc3300a5c2  audio/T0323/【都它尔】演奏技法 连拨 第二遍.wav
+89afd728aadfe5c742258d222c93e039680b86f80a5f00e5b97f69668346f475  audio/T0323/【都它尔】空弦音 一弦上拨音 自然衰减 力度中强 第一遍.wav
+0d5b4cc4f7a5d85cb9c76cfaf173e4e2704d47769c62f3af02775e4d9f457e18  audio/T0323/【都它尔】空弦音 一弦上拨音 自然衰减 力度中强 第二遍.wav
+7237b63fe77530a6dd80a5e3b14a6cb640d4eb29596e11af668235ae5f3bb19e  audio/T0323/【都它尔】空弦音 一弦上拨音 自然衰减 力度弱 第一遍.wav
+a29ecce925565e0a34f58b147d75b4dee206aed3508bbca9c79b5f7872edd93e  audio/T0323/【都它尔】空弦音 一弦上拨音 自然衰减 力度弱 第二遍.wav
+490dac5b91ea949a430ef5a502cf8c9b97fbb86c91255f3cc64b2f8d0f23032d  audio/T0323/【都它尔】空弦音 一弦上拨音 自然衰减 力度强 第一遍.wav
+3208728d4529403d5474dffa9ffeadb2635ff7e5e6ed9c898f8a85d61a4f8ea4  audio/T0323/【都它尔】空弦音 一弦上拨音 自然衰减 力度强 第二遍.wav
+30c1853c4db7985975bfbdb5fd4d4fc737e15f990a1d0f4f7f9dfbb82a168d70  audio/T0323/【都它尔】空弦音 一弦下拨音 自然衰减 力度中强 第一遍.wav
+9713545e977adc629a515fd17f01c99aca353d285484e96b44c849e2b7e4dfbf  audio/T0323/【都它尔】空弦音 一弦下拨音 自然衰减 力度中强 第二遍.wav
+f0e83cba74d47262e506a1a59e93dbcd726b3d5d2abc97d35b2285049b358f77  audio/T0323/【都它尔】空弦音 一弦下拨音 自然衰减 力度弱 第一遍.wav
+a2e16fe5551fe2dd0240435f1ad6cc2676a2ba13af6abc79d6e9255bdb6042fc  audio/T0323/【都它尔】空弦音 一弦下拨音 自然衰减 力度弱 第二遍.wav
+a7271b45874665a0eb13b2928d53aaaebe9c29bada92c9bf86cc5df396414bc6  audio/T0323/【都它尔】空弦音 一弦下拨音 自然衰减 力度强 第一遍.wav
+27ba812660de97d937b9a9724a93d5800a634d98d070f42280c38d0a33f8a672  audio/T0323/【都它尔】空弦音 一弦下拨音 自然衰减 力度强 第二遍.wav
+60e753dbf3d55fab9ab14a72a263cb35c063554a9c12f310df4923f98b103e1a  audio/T0323/【都它尔】空弦音 二弦上拨音 自然衰减 力度中强 第一遍.wav
+8e808fb744c98a06e4866d9bbddfa9a862c365664550121e8b22d670174c4ed2  audio/T0323/【都它尔】空弦音 二弦上拨音 自然衰减 力度中强 第二遍.wav
+f87862e35dbf3cef7833b084649e05a0545b8b9141a712957d527b5a0db93ce1  audio/T0323/【都它尔】空弦音 二弦上拨音 自然衰减 力度弱 第一遍.wav
+8e7b9de85c24ff24f6bb7f3fd037736ff25311dc3c28b5f1eb85469df8da54d2  audio/T0323/【都它尔】空弦音 二弦上拨音 自然衰减 力度弱 第二遍.wav
+1ecc10a1283172a9b49e28faeae97068efb5a87233fcdf688fe63a926b0a6c69  audio/T0323/【都它尔】空弦音 二弦上拨音 自然衰减 力度强 第一遍.wav
+64f8b8a7ba8063516ab6318498876cba47e02b5c70a20340d73ccfee8a56e9ae  audio/T0323/【都它尔】空弦音 二弦上拨音 自然衰减 力度强 第二遍.wav
+2829da64333840d3bd40f527988464426b126f943f4c07b1c594ad005bc05085  audio/T0323/【都它尔】空弦音 二弦下拨音 自然衰减 力度中强 第一遍.wav
+d492bee1ee753337c13cb2095599b97edbec8e10d6bd4ce398a042caa80ca943  audio/T0323/【都它尔】空弦音 二弦下拨音 自然衰减 力度中强 第二遍.wav
+914f72472869e8c21c0313ee54e95f1a5fa9ea463c540a5ee6d7b6d8c9e62557  audio/T0323/【都它尔】空弦音 二弦下拨音 自然衰减 力度弱 第一遍.wav
+c9a227f8122492bf002a4c62f277a92b1deb2b18ebdf2b18b6e88bde69bec524  audio/T0323/【都它尔】空弦音 二弦下拨音 自然衰减 力度弱 第二遍.wav
+6720f467f197002320bee7a821445d099966884d8c05ca758b7ec84aa86ff6de  audio/T0323/【都它尔】空弦音 二弦下拨音 自然衰减 力度强 第一遍.wav
+256afbcd2a66302a1a9dc7a7f9201dffb1731d01a03bda8c72c542f94f74e9ac  audio/T0323/【都它尔】空弦音 二弦下拨音 自然衰减 力度强 第二遍.wav
+1ac3e40876b8588c8e02f2557ff1ef0327db012f7909fc3a7edfec6bc211e331  audio/T0323/【都它尔】音阶 中速 力度强 第一遍.wav
+77c881043ac3b152165d3943c075cef7678607217fcb3a941a6a7c4f651caa18  audio/T0323/【都它尔】音阶 中速 力度强 第二遍.wav
+ac9581402d83748e694efe3ce135bcc0feed7844d46676c81f7d573ba24809f3  audio/T0323/【都它尔】音阶 自然衰减 力度中强 第一遍.wav
+b93fb5c220aeb99c6e7f73245244e36add9cded9fcc7e9938939a0c8a85dd33c  audio/T0323/【都它尔】音阶 自然衰减 力度中强 第二遍.wav
+88ec959ee4f8ac9f65ce6892c63efc781cbac45a87254977c847a24bff31bbcf  audio/T0323/【都它尔】音阶 速度慢 力度中强 第一遍.wav
+5cc508e39aec6b7417089cbdc66d007fa4cf7000825508f2bb913aee58ac45ce  audio/T0323/【都它尔】音阶 速度慢 力度中强 第二遍.wav
+159583dfe1a49e0ab334b6e6336b593f9179efe2f902e144be5a37b4346a71a4  audio/T0323/【都它尔】音阶 速度慢 力度弱 第一遍.wav
+61e5d35a3ab496e3f7cc4e068db1e352a214c79922f8acd9fd00125b5f9d09a9  audio/T0323/【都它尔】音阶 速度慢 力度弱 第二遍.wav
+5777cf61feee1a52d6eb76f815ef9fd5531b7434d8df2ded830f77310c1c76b9  audio/T0323/【都它尔】音阶 速度慢 力度强 第一遍.wav
+1c88b4598021f4f1b334df214715bee1a323cf15c0918f2166c7b9f83a7b2e60  audio/T0323/【都它尔】音阶 速度慢 力度强 第二遍.wav

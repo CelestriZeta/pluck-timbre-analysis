@@ -1,0 +1,226 @@
+[
+  {
+    "sample_id": "S0015",
+    "name": "大阮",
+    "code": "T0238",
+    "file": "example.wav",
+    "sha256": "3f56d443d48ee90c75d2a25768c70a242e32fae02ed1730be8841e92e6877dc8"
+  },
+  {
+    "sample_id": "S0167",
+    "name": "古筝",
+    "code": "T0255",
+    "file": "examples/S0167.wav",
+    "sha256": "80f1c40744c57b72d6dd60d6dd5e9873625cd0e2707fcd03fd8c206f93138418"
+  },
+  {
+    "sample_id": "S0188",
+    "name": "琵琶",
+    "code": "T0262",
+    "file": "examples/S0188.wav",
+    "sha256": "8be5d6e2e657560e2019c230f05022d67f36149b8fad9e15c2bcc36c5776e03b"
+  },
+  {
+    "sample_id": "S0140",
+    "name": "陶布舒尔",
+    "code": "T0006",
+    "file": "examples/S0140.wav",
+    "sha256": "9ea5584532aa6947806f923e66fd4dfdf483af3f91a9403084c4766359cb1bb8"
+  },
+  {
+    "sample_id": "S0106",
+    "name": "八角月琴",
+    "code": "T0116",
+    "file": "examples/S0106.wav",
+    "sha256": "8039ee8632a9822d57fd47121586d7f21f634c37b8c2d9b9d10b22452522e656"
+  },
+  {
+    "sample_id": "S0045",
+    "name": "箜篌",
+    "code": "T0254",
+    "file": "examples/S0045.wav",
+    "sha256": "e8c4cdce90af4dec4c3c70b7c71f612a377bd49d5b385e47877f4613d6e53280"
+  },
+  {
+    "sample_id": "S0073",
+    "name": "傈傈族奇奔",
+    "code": "T0302",
+    "file": "examples/S0073.wav",
+    "sha256": "baa4ae416b9869e82ffbbf87dbbc6e1ce30459e9a239c019ed2e4dcbcc39878b"
+  },
+  {
+    "sample_id": "S0206",
+    "name": "弹拨尔",
+    "code": "T0318",
+    "file": "examples/S0206.wav",
+    "sha256": "b4b50ff3de1a2baaf942963ab60398e0f63aec83b7d966ef16f6aa883ab89d54"
+  },
+  {
+    "sample_id": "S0122",
+    "name": "雅托嘎",
+    "code": "T0007",
+    "file": "examples/S0122.wav",
+    "sha256": "361c936a0fda358229212e0aec35fbff5cff77d5c322dce8d2c27272ae4242e0"
+  },
+  {
+    "sample_id": "S0186",
+    "name": "玄琴",
+    "code": "T0081",
+    "file": "examples/S0186.wav",
+    "sha256": "f44c82e8ce238d5a69d48a095856911bebee13af5b5520b5a5f8e365d664cf1a"
+  },
+  {
+    "sample_id": "S0107",
+    "name": "伽倻琴(改良)",
+    "code": "T0082",
+    "file": "examples/S0107.wav",
+    "sha256": "8c8b8d71ff0cf0a6ccf66edbf1322d0679c837f8a2604e08ba2c0a35ea9386fa"
+  },
+  {
+    "sample_id": "S0059",
+    "name": "伽倻琴",
+    "code": "T0083",
+    "file": "examples/S0059.wav",
+    "sha256": "c414a4502d407bb37d94a11cbeaea821bcf825b50026eedde30cf55d08bcf46c"
+  },
+  {
+    "sample_id": "S0091",
+    "name": "三弦",
+    "code": "T0111",
+    "file": "examples/S0091.wav",
+    "sha256": "2bfdcdd058533b905d1665ed0c23eafea9d76ee7a20b31e7b340557382c0d572"
+  },
+  {
+    "sample_id": "S0162",
+    "name": "双清",
+    "code": "T0159",
+    "file": "examples/S0162.wav",
+    "sha256": "51fb6a44e355d2c84a0585f66385edf2749276ca7b33420165363eab8cb0d235"
+  },
+  {
+    "sample_id": "S0201",
+    "name": "月琴",
+    "code": "T0171",
+    "file": "examples/S0201.wav",
+    "sha256": "1d831779389a85d3c16923d5bed5a3efa482b2c875a0df8a59b32e95a7cfe5ce"
+  },
+  {
+    "sample_id": "S0065",
+    "name": "中阮",
+    "code": "T0260",
+    "file": "examples/S0065.wav",
+    "sha256": "bcf11e01601e20b9a988443a6f3c455bc16615095ff7af015293045abfabb8f9"
+  },
+  {
+    "sample_id": "S0193",
+    "name": "柳琴",
+    "code": "T0261",
+    "file": "examples/S0193.wav",
+    "sha256": "8506697f5e5dc1a3063b5414ad101d86ca14451bddcd583c5a27855fbc96a0d7"
+  },
+  {
+    "sample_id": "S0028",
+    "name": "三弦2",
+    "code": "T0289",
+    "file": "examples/S0028.wav",
+    "sha256": "a8029791a284933701833e37aeda26debd05141e925b7a34bff9c41b5942c541"
+  },
+  {
+    "sample_id": "S0161",
+    "name": "澜沧小三弦",
+    "code": "T0300",
+    "file": "examples/S0161.wav",
+    "sha256": "d129e9995d95eec005e38ebb6682597f1f4a4e4437bc9debaffecb97c5613160"
+  },
+  {
+    "sample_id": "S0134",
+    "name": "玎",
+    "code": "T0301",
+    "file": "examples/S0134.wav",
+    "sha256": "15035b0f210480cea48f34a3976f4bbfd27dcf69dc5ecd04d9a512f75c290b87"
+  },
+  {
+    "sample_id": "S0174",
+    "name": "低音热瓦普",
+    "code": "T0319",
+    "file": "examples/S0174.wav",
+    "sha256": "1335c2a99687cb56fe426e489890ed7bc4325d3195e636ee01ee7889ff196ef1"
+  },
+  {
+    "sample_id": "S0178",
+    "name": "民间热瓦普",
+    "code": "T0320",
+    "file": "examples/S0178.wav",
+    "sha256": "3d349f5172e68551932d9bbd80df559c8236d4638ba7010999ff07cb5a7c7a52"
+  },
+  {
+    "sample_id": "S0025",
+    "name": "都它尔",
+    "code": "T0323",
+    "file": "examples/S0025.wav",
+    "sha256": "80d84beaaf9a3444795e19c37e385bfbfd2e4a6785a6069cfa3fb5641aa2e273"
+  },
+  {
+    "sample_id": "S0041",
+    "name": "箜篌",
+    "code": "T0254",
+    "file": "examples/S0041.wav",
+    "sha256": "1f6512e5f019ac102d3dc20c0274bd5fe0593f62a0d68a89f7c970062ab97f58"
+  },
+  {
+    "sample_id": "S0142",
+    "name": "三弦2",
+    "code": "T0289",
+    "file": "examples/S0142.wav",
+    "sha256": "03d383b1cbb11bbf757ddc47a8b04337a0c1006b3cf22d97d4f36c969e208e3e"
+  },
+  {
+    "sample_id": "S0056",
+    "name": "古筝",
+    "code": "T0255",
+    "file": "examples/S0056.wav",
+    "sha256": "e4a7d8b101d33b83c6ddeeb3c00b367e05055fde1958a2b14fd549321ea219d3"
+  },
+  {
+    "sample_id": "S0019",
+    "name": "柳琴",
+    "code": "T0261",
+    "file": "examples/S0019.wav",
+    "sha256": "3df9def3a628bef286bc0e01b47f84789d258931e11c6798b4bf8a90560fd817"
+  },
+  {
+    "sample_id": "S0177",
+    "name": "民间热瓦普",
+    "code": "T0320",
+    "file": "examples/S0177.wav",
+    "sha256": "23873c5ddb89b6c774363ff6bbce888d0449510eb53349edeeffb0b4b7c7d868"
+  },
+  {
+    "sample_id": "S0180",
+    "name": "澜沧小三弦",
+    "code": "T0300",
+    "file": "examples/S0180.wav",
+    "sha256": "d13e51f51b388cca97216069e9866ee18c9c2002f43683d2b835b234946c95ee"
+  },
+  {
+    "sample_id": "S0007",
+    "name": "大阮",
+    "code": "T0238",
+    "file": "examples/S0007.wav",
+    "sha256": "b3cdce10e6a1ade0cb7c73a23a9e12dd88ef7bf8d02c61f50af5272f68eb0cdf"
+  },
+  {
+    "sample_id": "S0098",
+    "name": "伽倻琴",
+    "code": "T0083",
+    "file": "examples/S0098.wav",
+    "sha256": "02b41c89ea7e69bf5549a66ae493fdf26106065d04e63c45900ef019e8c7d478"
+  },
+  {
+    "sample_id": "S0032",
+    "name": "琵琶",
+    "code": "T0262",
+    "file": "examples/S0032.wav",
+    "sha256": "0f8856315d9797b7c94eae4b799ea1bf2ead1b8694e9073d8ce6acb0b0c1519d"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "date_local": "2026-12-06",
+  "entry": "portable/TimbreAnalyzerWebView2/TimbreAnalyzer.exe",
+  "shell": "pywebview 6.2.1 + system WebView2, forced edgechromium renderer",
+  "platform_tested": "Windows 11 x64",
+  "compatibility_target": "Windows 10 22H2 x64 / Windows 11 x64",
+  "prerequisites": {"webview2_minimum": "100.0.0.0", "dotnet_framework_minimum": "4.8", "automatic_install": false},
+  "actual_runtime": {"webview2_version": "149.0.4022.80", "dotnet_release": 534296},
+  "size_MiB": {"previous_qt_folder": 678.2, "current_folder": 137.52, "current_zip": 56.88},
+  "python_tests": {"passed": 19, "failed": 0, "runtime_detection_cases": "Missing, malformed, outdated, machine/user registry views and .NET baseline"},
+  "actual_exe_api_verification": "portable-validation.json; extracted ZIP, Unicode/spaced path, no Python/Conda environment, 32 samples, feature parity within 1e-7, Qt absent",
+  "native_ui_checks": {
+    "tool": "computer-use @oai/sky",
+    "independent_window": "passed; app log confirms edgechromium",
+    "example_button": "Random example text and tooltip contain no pool count",
+    "random_example": "S0032 selected and analysis completed",
+    "file_picker": "Selected research/example.wav using native Open dialog; S0015 identified and analysis completed",
+    "playback": "Pause state observed, playback reached 00:06.02",
+    "visuals": "Waveform, three attribute cards, spectrogram and phase spectra observed",
+    "csv_save": "Native Save dialog wrote CSV; 9 rows covering all three attributes; first parameter 0.38732695477093615 percentage points",
+    "window_close": "Process 31984 exited and listener on port 14138 closed after Alt+F4"
+  },
+  "packaging_fix": "Explicitly bundle the OpenSSL pair matching this Python distribution; build DLL search path excludes unrelated developer tool runtimes",
+  "post_cleanup_launch": "Desktop interface successfully re-opened after deleting the build environment, build caches and both old portable editions; verification window then closed normally",
+  "not_tested": ["Actual Windows 10 machine or VM", "Native missing-prerequisite dialog on a machine without those components", "JSON Save dialog in this renderer (CSV dialog and existing serialization tests cover shared behavior)"]
+}

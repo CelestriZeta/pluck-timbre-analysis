@@ -1,0 +1,209 @@
+{
+  "version": "bst-v1-20261129",
+  "seed": 20261129,
+  "automatic_only": true,
+  "unique_samples": 208,
+  "instrument_codes": 23,
+  "unique_per_block": {
+    "D": 46,
+    "B": 46,
+    "pilot": 24,
+    "C": 46,
+    "A": 46
+  },
+  "hidden_repeats_per_block": {
+    "D": 5,
+    "B": 5,
+    "pilot": 2,
+    "C": 5,
+    "A": 5
+  },
+  "by_instrument": [
+    {
+      "code": "T0006",
+      "cname": "陶布舒尔",
+      "eligible": 23,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0007",
+      "cname": "雅托嘎",
+      "eligible": 33,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0081",
+      "cname": "玄琴",
+      "eligible": 54,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0082",
+      "cname": "伽倻琴(改良)",
+      "eligible": 135,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0083",
+      "cname": "伽倻琴",
+      "eligible": 62,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0111",
+      "cname": "三弦",
+      "eligible": 55,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0116",
+      "cname": "八角月琴",
+      "eligible": 50,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0159",
+      "cname": "双清",
+      "eligible": 36,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0171",
+      "cname": "月琴",
+      "eligible": 40,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0238",
+      "cname": "大阮",
+      "eligible": 133,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0254",
+      "cname": "箜篌",
+      "eligible": 28,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0255",
+      "cname": "古筝",
+      "eligible": 36,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0260",
+      "cname": "中阮",
+      "eligible": 58,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0261",
+      "cname": "柳琴",
+      "eligible": 128,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0262",
+      "cname": "琵琶",
+      "eligible": 105,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0289",
+      "cname": "三弦2",
+      "eligible": 50,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0300",
+      "cname": "澜沧小三弦",
+      "eligible": 40,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0301",
+      "cname": "玎",
+      "eligible": 9,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0302",
+      "cname": "傈傈族奇奔",
+      "eligible": 51,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0317",
+      "cname": "独弦琴",
+      "eligible": 1,
+      "main": 0,
+      "pilot": 0
+    },
+    {
+      "code": "T0318",
+      "cname": "弹拨尔",
+      "eligible": 70,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0319",
+      "cname": "低音热瓦普",
+      "eligible": 77,
+      "main": 8,
+      "pilot": 0
+    },
+    {
+      "code": "T0320",
+      "cname": "民间热瓦普",
+      "eligible": 65,
+      "main": 8,
+      "pilot": 2
+    },
+    {
+      "code": "T0323",
+      "cname": "都它尔",
+      "eligible": 75,
+      "main": 8,
+      "pilot": 2
+    }
+  ],
+  "lufs_after_range": [
+    -31.0008,
+    -30.9989
+  ],
+  "peak_limited_count": 0,
+  "selection_variables": [
+    "instrument_code",
+    "estimated_pitch_tertile",
+    "filename_dynamics",
+    "source_repeat_group"
+  ],
+  "not_selection_variables": [
+    "brightness",
+    "softness",
+    "thinness",
+    "candidate_timbre_indices"
+  ],
+  "source_family_note": "filename-derived repeated-condition groups, not performer/session identities"
+}

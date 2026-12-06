@@ -1,0 +1,15 @@
+声音来源：CCMusic CTIS（Chinese Traditional Instrument Sound），本项目本地自然衰减录音的事件切片。
+维护者主页：https://ccmusic-database.github.io/database/ctis.html
+原始镜像：https://modelscope.cn/datasets/ccmusic-database/CTIS
+固定来源版本：d79a3553ebea9945040f99bfa3db69e1014827eb
+上游声明许可：CC-BY-NC-ND；上游官方数据卡标注CC BY-NC-ND 4.0。
+本包仅为本项目研究材料的本地整理，不对上游声音另行授予许可。
+
+来源文献：Xiaojing Liang, Zijin Li, Jingyu Liu, Wei Li, Jiaxing Zhu, Baoqiang Han.
+Constructing a Multimedia Chinese Musical Instrument Database.
+Proceedings of the 6th Conference on Sound and Music Technology (CSMT), 2019, 53–60.
+DOI: 10.1007/978-981-13-8707-4_5
+
+处理：事件切片、单声道化、重采样至44.1kHz、固定整体增益、尾部5ms淡出、16-bit PCM保存。
+未使用均衡、降噪、动态压缩、时间拉伸。未包含现成主观评分。
+本地研究资料；公开分发这些派生声音之前需核实上游ND条款及权利人授权。

@@ -1,0 +1,13 @@
+﻿version,word,scheme,delta_mae_positive_is_better,conditional_bootstrap_low,conditional_bootstrap_high,ci_caveat
+xlsx,soft,leave_stimulus_out,-0.004714935544631706,-0.01726913918771233,0.006926284945704145,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+xlsx,soft,leave_family_out,-0.03822825858998489,-0.09647688231909886,-0.0017259130621100182,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+xlsx,thin,leave_stimulus_out,0.019232933242362943,-0.006904240240864593,0.04663164295583472,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+xlsx,thin,leave_family_out,0.024575533046796442,-0.014825549366646124,0.06829756655236657,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+xlsx,pure,leave_stimulus_out,0.03218525681472439,0.010718561211039764,0.057885564713177,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+xlsx,pure,leave_family_out,0.005593960599636892,-0.002334337746697415,0.014087536324453495,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+integrated,soft,leave_stimulus_out,-0.018406212032704608,-0.03761829570206773,1.4993409661752727e-05,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+integrated,soft,leave_family_out,0.02799976554599944,-0.01696448029305221,0.08424843241741314,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+integrated,thin,leave_stimulus_out,-0.00441772029260444,-0.07638467556238049,0.05563150630756424,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+integrated,thin,leave_family_out,0.008043612079590055,-0.03800720768476376,0.056481762150307424,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+integrated,pure,leave_stimulus_out,0.005731061111856791,-0.0012682579808912554,0.015169470769287586,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."
+integrated,pure,leave_family_out,0.0018955084329561071,-0.00340391771282844,0.007130669654793219,"Conditional resampling of fixed CV predictions, not model-refit or population-level confidence."

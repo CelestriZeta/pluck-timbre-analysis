@@ -1,0 +1,226 @@
+{
+  "basis": "Local manifest fields and file existence only; no listening or feature extraction.",
+  "caveat": "Filename groups are not verified performer, physical instrument or session IDs.",
+  "all_local": {
+    "recording_count": 1105,
+    "duration_hours": 12.618232762463782,
+    "filename_repeat_group_count": 635,
+    "decay_keyword_recording_count": 340,
+    "decay_keyword_duration_minutes": 275.89292657785336,
+    "decay_filename_repeat_group_count": 177,
+    "formats": [
+      {
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "recording_count": 402
+      },
+      {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "recording_count": 286
+      },
+      {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bits_per_sample": 16,
+        "recording_count": 417
+      }
+    ]
+  },
+  "existing_audio_count": 1105,
+  "strict_plucked": {
+    "recording_count": 947,
+    "duration_hours": 10.683687142187894,
+    "filename_repeat_group_count": 519,
+    "decay_keyword_recording_count": 295,
+    "decay_keyword_duration_minutes": 225.03052130810656,
+    "decay_filename_repeat_group_count": 149,
+    "formats": [
+      {
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "recording_count": 331
+      },
+      {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "recording_count": 243
+      },
+      {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bits_per_sample": 16,
+        "recording_count": 373
+      }
+    ]
+  },
+  "target_instruments": {
+    "recording_count": 293,
+    "duration_hours": 3.85761289906935,
+    "filename_repeat_group_count": 152,
+    "decay_keyword_recording_count": 98,
+    "decay_keyword_duration_minutes": 73.9412037414966,
+    "decay_filename_repeat_group_count": 49,
+    "formats": [
+      {
+        "sample_rate_hz": 44100,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "recording_count": 99
+      },
+      {
+        "sample_rate_hz": 48000,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "recording_count": 88
+      },
+      {
+        "sample_rate_hz": 48000,
+        "channels": 2,
+        "bits_per_sample": 16,
+        "recording_count": 106
+      }
+    ]
+  },
+  "by_target_code": [
+    {
+      "code": "T0262",
+      "cname": "琵琶",
+      "recording_count": 50,
+      "duration_hours": 0.4269448798500882,
+      "filename_repeat_group_count": 28,
+      "decay_keyword_recording_count": 8,
+      "decay_keyword_duration_minutes": 13.295810657596373,
+      "decay_filename_repeat_group_count": 4,
+      "formats": [
+        {
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "recording_count": 49
+        },
+        {
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "recording_count": 1
+        }
+      ]
+    },
+    {
+      "code": "T0260",
+      "cname": "中阮",
+      "recording_count": 49,
+      "duration_hours": 1.9437832638888888,
+      "filename_repeat_group_count": 26,
+      "decay_keyword_recording_count": 8,
+      "decay_keyword_duration_minutes": 15.68835034722222,
+      "decay_filename_repeat_group_count": 4,
+      "formats": [
+        {
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "recording_count": 49
+        }
+      ]
+    },
+    {
+      "code": "T0238",
+      "cname": "大阮",
+      "recording_count": 50,
+      "duration_hours": 0.6412514046359284,
+      "filename_repeat_group_count": 26,
+      "decay_keyword_recording_count": 14,
+      "decay_keyword_duration_minutes": 22.58098752834467,
+      "decay_filename_repeat_group_count": 7,
+      "formats": [
+        {
+          "sample_rate_hz": 44100,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "recording_count": 50
+        }
+      ]
+    },
+    {
+      "code": "T0171",
+      "cname": "月琴",
+      "recording_count": 28,
+      "duration_hours": 0.23021869212962962,
+      "filename_repeat_group_count": 14,
+      "decay_keyword_recording_count": 8,
+      "decay_keyword_duration_minutes": 5.244278124999999,
+      "decay_filename_repeat_group_count": 4,
+      "formats": [
+        {
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "bits_per_sample": 16,
+          "recording_count": 28
+        }
+      ]
+    },
+    {
+      "code": "T0159",
+      "cname": "双清",
+      "recording_count": 38,
+      "duration_hours": 0.15884337384259262,
+      "filename_repeat_group_count": 19,
+      "decay_keyword_recording_count": 8,
+      "decay_keyword_duration_minutes": 2.71729375,
+      "decay_filename_repeat_group_count": 4,
+      "formats": [
+        {
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "bits_per_sample": 16,
+          "recording_count": 38
+        }
+      ]
+    },
+    {
+      "code": "T0318",
+      "cname": "弹拨尔",
+      "recording_count": 38,
+      "duration_hours": 0.22658241319444447,
+      "filename_repeat_group_count": 19,
+      "decay_keyword_recording_count": 26,
+      "decay_keyword_duration_minutes": 9.05237673611111,
+      "decay_filename_repeat_group_count": 13,
+      "formats": [
+        {
+          "sample_rate_hz": 48000,
+          "channels": 1,
+          "bits_per_sample": 16,
+          "recording_count": 38
+        }
+      ]
+    },
+    {
+      "code": "T0323",
+      "cname": "都它尔",
+      "recording_count": 40,
+      "duration_hours": 0.22998887152777778,
+      "filename_repeat_group_count": 20,
+      "decay_keyword_recording_count": 26,
+      "decay_keyword_duration_minutes": 5.362106597222222,
+      "decay_filename_repeat_group_count": 13,
+      "formats": [
+        {
+          "sample_rate_hz": 48000,
+          "channels": 2,
+          "bits_per_sample": 16,
+          "recording_count": 40
+        }
+      ]
+    }
+  ],
+  "candidate_definition": "core_plucked AND code in TARGET_CODES AND has_decay_keyword",
+  "candidate_count": 98,
+  "missing_requested_instrument": "秦琴：本地官方标签未检出独立类别。"
+}

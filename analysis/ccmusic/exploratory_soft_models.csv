@@ -1,0 +1,9 @@
+﻿version,scheme,model,mae,rmse,r2,spearman,status
+xlsx,leave_stimulus_out,strong_baseline,0.9544905725834143,1.1877075119114837,0.3879112579875572,0.6331792628878131,Data-informed feature; CV is exploratory
+xlsx,leave_stimulus_out,strong_plus_exploratory,0.9339603763749407,1.163998829043831,0.41210404504396914,0.6658260361236751,Data-informed feature; CV is exploratory
+xlsx,leave_family_out,strong_baseline,1.0909922608736797,1.3541990754436894,0.20427974876947952,0.3736864558800172,Data-informed feature; CV is exploratory
+xlsx,leave_family_out,strong_plus_exploratory,1.0718751752942193,1.3338155291737934,0.22805399479850497,0.39890713906652003,Data-informed feature; CV is exploratory
+integrated,leave_stimulus_out,strong_baseline,0.9452947433255485,1.1644222982222383,0.33312143985511755,0.6204280138423333,Data-informed feature; CV is exploratory
+integrated,leave_stimulus_out,strong_plus_exploratory,0.8699767898524321,1.1049258876852877,0.3995290159223097,0.6647697064043497,Data-informed feature; CV is exploratory
+integrated,leave_family_out,strong_baseline,1.0362779780145044,1.3172666175557766,0.14655979092069438,0.3450115651215726,Data-informed feature; CV is exploratory
+integrated,leave_family_out,strong_plus_exploratory,0.9903285636496061,1.2825380809030078,0.1909669445126656,0.40322485669363173,Data-informed feature; CV is exploratory

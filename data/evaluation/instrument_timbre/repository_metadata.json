@@ -1,0 +1,263 @@
+{
+  "_id": "6471dbfc0211f85270fb4880",
+  "id": "ccmusic-database/instrument_timbre",
+  "author": "ccmusic-database",
+  "sha": "01a805f14f54f1c0a5df0db5bc7637c6d9560846",
+  "lastModified": "2026-02-27T08:21:57.000Z",
+  "private": false,
+  "gated": false,
+  "disabled": false,
+  "tags": [
+    "task_categories:audio-classification",
+    "language:zh",
+    "language:en",
+    "license:cc-by-nc-nd-4.0",
+    "size_categories:n<1K",
+    "format:arrow",
+    "modality:audio",
+    "modality:image",
+    "library:datasets",
+    "library:mlcroissant",
+    "region:us",
+    "music",
+    "art"
+  ],
+  "description": "\n\t\n\t\t\n\t\n\t\n\t\tDataset Card for Chinese Musical Instruments Timbre Evaluation Database\n\t\n\nThe original dataset is sourced from the National Musical Instruments Timbre Evaluation Dataset, which includes subjective timbre evaluation scores using 16 terms such as bright, dark, raspy, etc., evaluated across 37 Chinese instruments and 24 Western instruments by Chinese participants with musical backgrounds in a subjective evaluation experiment. Additionally, it contains 10 spectrogram analysis reports… See the full description on the dataset page: https://huggingface.co/datasets/ccmusic-database/instrument_timbre.",
+  "downloads": 312,
+  "likes": 34,
+  "cardData": {
+    "license": "cc-by-nc-nd-4.0",
+    "task_categories": [
+      "audio-classification"
+    ],
+    "language": [
+      "zh",
+      "en"
+    ],
+    "tags": [
+      "music",
+      "art"
+    ],
+    "pretty_name": "Musical Instruments Timbre Evaluation Database",
+    "size_categories": [
+      "n<1K"
+    ],
+    "dataset_info": [
+      {
+        "config_name": "default",
+        "features": [
+          {
+            "name": "audio",
+            "dtype": {
+              "audio": {
+                "sampling_rate": 44100
+              }
+            }
+          },
+          {
+            "name": "mel",
+            "dtype": "image"
+          },
+          {
+            "name": "instrument",
+            "dtype": {
+              "class_label": {
+                "names": {
+                  "0": "gao_hu",
+                  "1": "er_hu",
+                  "2": "zhong_hu",
+                  "3": "ge_hu",
+                  "4": "di_yin_ge_hu",
+                  "5": "jing_hu",
+                  "6": "ban_hu",
+                  "7": "bang_di",
+                  "8": "qu_di",
+                  "9": "xin_di",
+                  "10": "da_di",
+                  "11": "gao_yin_sheng",
+                  "12": "zhong_yin_sheng",
+                  "13": "di_yin_sheng",
+                  "14": "gao_yin_suo_na",
+                  "15": "zhong_yin_suo_na",
+                  "16": "ci_zhong_yin_suo_na",
+                  "17": "di_yin_suo_na",
+                  "18": "gao_yin_guan",
+                  "19": "zhong_yin_guan",
+                  "20": "di_yin_guan",
+                  "21": "bei_di_yin_guan",
+                  "22": "ba_wu",
+                  "23": "xun",
+                  "24": "xiao",
+                  "25": "liu_qin",
+                  "26": "xiao_ruan",
+                  "27": "pi_pa",
+                  "28": "yang_qin",
+                  "29": "zhong_ruan",
+                  "30": "da_ruan",
+                  "31": "gu_zheng",
+                  "32": "gu_qin",
+                  "33": "kong_hou",
+                  "34": "san_xian",
+                  "35": "yun_luo",
+                  "36": "bian_zhong",
+                  "37": "violin",
+                  "38": "viola",
+                  "39": "cello",
+                  "40": "double_bass",
+                  "41": "piccolo",
+                  "42": "flute",
+                  "43": "oboe",
+                  "44": "clarinet",
+                  "45": "bassoon",
+                  "46": "saxophone",
+                  "47": "trumpet",
+                  "48": "trombone",
+                  "49": "horn",
+                  "50": "tuba",
+                  "51": "harp",
+                  "52": "tubular_bells",
+                  "53": "bells",
+                  "54": "xylophone",
+                  "55": "vibraphone",
+                  "56": "marimba",
+                  "57": "piano",
+                  "58": "clavichord",
+                  "59": "accordion",
+                  "60": "organ"
+                }
+              }
+            }
+          },
+          {
+            "name": "slim",
+            "dtype": "float32"
+          },
+          {
+            "name": "bright",
+            "dtype": "float32"
+          },
+          {
+            "name": "dark",
+            "dtype": "float32"
+          },
+          {
+            "name": "sharp",
+            "dtype": "float32"
+          },
+          {
+            "name": "thick",
+            "dtype": "float32"
+          },
+          {
+            "name": "thin",
+            "dtype": "float32"
+          },
+          {
+            "name": "vigorous",
+            "dtype": "float32"
+          },
+          {
+            "name": "silvery",
+            "dtype": "float32"
+          },
+          {
+            "name": "raspy",
+            "dtype": "float32"
+          },
+          {
+            "name": "full",
+            "dtype": "float32"
+          },
+          {
+            "name": "coarse",
+            "dtype": "float32"
+          },
+          {
+            "name": "pure",
+            "dtype": "float32"
+          },
+          {
+            "name": "hoarse",
+            "dtype": "float32"
+          },
+          {
+            "name": "consonant",
+            "dtype": "float32"
+          },
+          {
+            "name": "mellow",
+            "dtype": "float32"
+          },
+          {
+            "name": "muddy",
+            "dtype": "float32"
+          }
+        ],
+        "splits": [
+          {
+            "name": "Chinese",
+            "num_bytes": 15902,
+            "num_examples": 37
+          },
+          {
+            "name": "Western",
+            "num_bytes": 10308,
+            "num_examples": 24
+          }
+        ],
+        "download_size": 106658464,
+        "dataset_size": 26210
+      }
+    ],
+    "configs": [
+      {
+        "config_name": "default",
+        "data_files": [
+          {
+            "split": "Chinese",
+            "path": "default/Chinese/data-*.arrow"
+          },
+          {
+            "split": "Western",
+            "path": "default/Western/data-*.arrow"
+          }
+        ]
+      }
+    ]
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes"
+    },
+    {
+      "rfilename": ".gitignore"
+    },
+    {
+      "rfilename": "README.md"
+    },
+    {
+      "rfilename": "default/Chinese/data-00000-of-00001.arrow"
+    },
+    {
+      "rfilename": "default/Chinese/dataset_info.json"
+    },
+    {
+      "rfilename": "default/Chinese/state.json"
+    },
+    {
+      "rfilename": "default/Western/data-00000-of-00001.arrow"
+    },
+    {
+      "rfilename": "default/Western/dataset_info.json"
+    },
+    {
+      "rfilename": "default/Western/state.json"
+    },
+    {
+      "rfilename": "default/dataset_dict.json"
+    }
+  ],
+  "createdAt": "2023-05-27T10:31:24.000Z",
+  "usedStorage": 345207758,
+  "download_revision": "01a805f14f54f1c0a5df0db5bc7637c6d9560846"
+}

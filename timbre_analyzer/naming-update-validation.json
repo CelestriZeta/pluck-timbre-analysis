@@ -1,0 +1,10 @@
+{
+  "date_local": "2026-12-06",
+  "source_and_package_text_scan": "passed",
+  "compiled_desktop_constants_scan": "passed",
+  "zip_crc_check": "passed",
+  "archive": "音色分析器-Windows-x64.zip",
+  "archive_sha256": "69b47f4544ce196a42959900b2c5267626bd442418f086c3d67cde9174447116",
+  "native_window_title": "三维音色分析",
+  "native_ui_header": "音色分析"
+}

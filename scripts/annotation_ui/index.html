@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>音色听觉标注</title><link rel="stylesheet" href="style.css">
+<main><header><span class="eyebrow">音色听觉实验 · 第一版</span><h1>明亮度 · 柔和度 · 单薄度</h1>
+<p>请用耳机，在安静环境中独立判断三项特征。固定舒适音量，整个任务中保持一致；不评价情感、喜好或演奏水平。</p></header>
+<section id="setup"><h2>开始或继续</h2><p>请使用研究者分配的匿名编号。评分仅保存在此浏览器；退出前务必导出备份。</p>
+<label>匿名编号 <input id="rater" maxlength="40" placeholder="例如 P001" autocomplete="off"></label>
+<label>音乐经历 <select id="experience"><option value="">请选择</option><option value="none">无系统训练</option><option value="amateur">有训练／业余演奏</option><option value="professional">音乐专业／职业演奏</option><option value="undisclosed">不愿填写</option></select></label>
+<label>任务 <select id="block"><option value="pilot">先导任务（先做）</option><option value="A">正式 A</option><option value="B">正式 B</option><option value="C">正式 C</option><option value="D">正式 D</option></select></label>
+<button id="start">开始／恢复</button><p><label>恢复 JSON 备份 <input type="file" id="import" accept=".json"></label></p>
+<p class="muted">正式数据收集前，研究者应完成预听复核。先导用于确认词义、流程及材料；先导数据与正式分析分开。</p></section>
+<section><h2>评分说明</h2><div class="definitions">
+<p><strong>明亮度</strong>：声音整体呈现的明亮、鲜明程度。1＝很暗淡，7＝很明亮。请根据听感，不把音高直接当作明亮度。</p>
+<p><strong>柔和度</strong>：声音整体呈现的柔软、温和程度。1＝很不柔和，7＝很柔和。不是音量小，也不只判断最初一下。</p>
+<p><strong>单薄度</strong>：声音整体缺少厚实、充盈感的程度。1＝很不单薄，7＝很单薄。不要仅凭音高高低或音量大小判断。</p></div>
+<p class="muted">三项独立作答，可以同时高或同时低。4为中等程度；无法判断时不要用4代替。允许反复试听。</p></section>
+<section id="task" hidden><div class="row"><h2 id="progress"></h2><span id="saved"></span></div>
+<audio id="audio" controls preload="auto" controlslist="nodownload noplaybackrate"></audio>
+<p id="listen" class="muted"></p><div id="scales"></div>
+<label>声音存在问题／无法判断 <select id="invalid"><option value="">无问题，正常评分</option><option value="multiple_notes">多次拨弦／多音，无法判断</option><option value="noise_distortion">明显噪声／失真</option><option value="cutoff">起音或尾音异常裁切</option><option value="cannot_judge">其他原因无法判断</option></select></label>
+<label>备注（可空）<input id="comment" maxlength="300"></label>
+<div class="row"><button id="prev" class="secondary">上一条</button><button id="next">保存并继续</button></div>
+<p id="status" role="status"></p></section>
+<section id="backup" hidden><h2>保存与退出</h2><p id="completion"></p><div class="row"><button id="csv">导出评分 CSV</button><button id="json" class="secondary">导出备份 JSON</button><button id="change" class="secondary">切换任务／编号</button><button id="revisit" class="secondary" hidden>返回检查评分</button></div><p class="muted">导出后将文件交给研究者。不同浏览器、设备或隐私模式不会自动同步。</p></section>
+<footer>仅凭声音评分 · 本地离线保存 · 不采集姓名、邮箱或录音</footer></main>
+<script src="data.js"></script><script src="app.js"></script></html>

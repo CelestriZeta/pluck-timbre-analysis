@@ -1,0 +1,199 @@
+{
+  "builder_name": "instrument_timbre",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "instrument_timbre",
+  "dataset_size": 26210,
+  "description": "",
+  "download_checksums": {
+    "https://www.modelscope.cn/datasets/ccmusic-database/instrument_timbre/resolve/master/data/audio.zip": {
+      "num_bytes": 105477166,
+      "checksum": null
+    },
+    "https://www.modelscope.cn/datasets/ccmusic-database/instrument_timbre/resolve/master/data/mel.zip": {
+      "num_bytes": 1172068,
+      "checksum": null
+    },
+    "https://www.modelscope.cn/datasets/ccmusic-database/instrument_timbre/resolve/master/data/Chinese.csv": {
+      "num_bytes": 7402,
+      "checksum": null
+    },
+    "https://www.modelscope.cn/datasets/ccmusic-database/instrument_timbre/resolve/master/data/Western.csv": {
+      "num_bytes": 1828,
+      "checksum": null
+    }
+  },
+  "download_size": 106658464,
+  "features": {
+    "audio": {
+      "sampling_rate": 44100,
+      "_type": "Audio"
+    },
+    "mel": {
+      "_type": "Image"
+    },
+    "instrument": {
+      "names": [
+        "gao_hu",
+        "er_hu",
+        "zhong_hu",
+        "ge_hu",
+        "di_yin_ge_hu",
+        "jing_hu",
+        "ban_hu",
+        "bang_di",
+        "qu_di",
+        "xin_di",
+        "da_di",
+        "gao_yin_sheng",
+        "zhong_yin_sheng",
+        "di_yin_sheng",
+        "gao_yin_suo_na",
+        "zhong_yin_suo_na",
+        "ci_zhong_yin_suo_na",
+        "di_yin_suo_na",
+        "gao_yin_guan",
+        "zhong_yin_guan",
+        "di_yin_guan",
+        "bei_di_yin_guan",
+        "ba_wu",
+        "xun",
+        "xiao",
+        "liu_qin",
+        "xiao_ruan",
+        "pi_pa",
+        "yang_qin",
+        "zhong_ruan",
+        "da_ruan",
+        "gu_zheng",
+        "gu_qin",
+        "kong_hou",
+        "san_xian",
+        "yun_luo",
+        "bian_zhong",
+        "violin",
+        "viola",
+        "cello",
+        "double_bass",
+        "piccolo",
+        "flute",
+        "oboe",
+        "clarinet",
+        "bassoon",
+        "saxophone",
+        "trumpet",
+        "trombone",
+        "horn",
+        "tuba",
+        "harp",
+        "tubular_bells",
+        "bells",
+        "xylophone",
+        "vibraphone",
+        "marimba",
+        "piano",
+        "clavichord",
+        "accordion",
+        "organ"
+      ],
+      "_type": "ClassLabel"
+    },
+    "slim": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "bright": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "dark": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "sharp": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "thick": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "thin": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "vigorous": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "silvery": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "raspy": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "full": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "coarse": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "pure": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "hoarse": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "consonant": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "mellow": {
+      "dtype": "float32",
+      "_type": "Value"
+    },
+    "muddy": {
+      "dtype": "float32",
+      "_type": "Value"
+    }
+  },
+  "homepage": "https://www.modelscope.cn/datasets/ccmusic-database/instrument_timbre",
+  "license": "CC-BY-NC-ND",
+  "size_in_bytes": 106684674,
+  "splits": {
+    "Chinese": {
+      "name": "Chinese",
+      "num_bytes": 15902,
+      "num_examples": 37,
+      "dataset_name": "instrument_timbre"
+    },
+    "Western": {
+      "name": "Western",
+      "num_bytes": 10308,
+      "num_examples": 24,
+      "dataset_name": "instrument_timbre"
+    }
+  },
+  "supervised_keys": {
+    "input": "audio",
+    "output": "instrument"
+  },
+  "task_templates": [
+    {
+      "task": "audio-classification",
+      "label_column": "instrument"
+    }
+  ],
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

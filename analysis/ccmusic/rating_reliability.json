@@ -1,0 +1,20 @@
+{
+  "soft": {
+    "complete_stimuli": 37,
+    "raters": 14,
+    "icc_A1": 0.5114964069805186,
+    "icc_Ak": 0.9361387573134925
+  },
+  "thin": {
+    "complete_stimuli": 37,
+    "raters": 14,
+    "icc_A1": 0.46381854360803326,
+    "icc_Ak": 0.9237256281951135
+  },
+  "pure": {
+    "complete_stimuli": 35,
+    "raters": 14,
+    "icc_A1": 0.1599712454050475,
+    "icc_Ak": 0.7272302861788236
+  }
+}

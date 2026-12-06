@@ -1,0 +1,615 @@
+[
+  {
+    "code": "T0006",
+    "cname": "陶布舒尔",
+    "subset": "core_plucked",
+    "count": 30,
+    "duration_s": 318.25,
+    "bytes": 61197360,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0007",
+    "cname": "雅托嘎",
+    "subset": "core_plucked",
+    "count": 40,
+    "duration_s": 962.2919583333334,
+    "bytes": 184884536,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0078",
+    "cname": "四股弦",
+    "subset": "core_plucked",
+    "count": 36,
+    "duration_s": 557.3222083333334,
+    "bytes": 107117896,
+    "decay_keyword_count": 14,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0081",
+    "cname": "玄琴",
+    "subset": "core_plucked",
+    "count": 21,
+    "duration_s": 999.3739583333333,
+    "bytes": 191945152,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0082",
+    "cname": "伽倻琴(改良)",
+    "subset": "core_plucked",
+    "count": 20,
+    "duration_s": 1526.13525,
+    "bytes": 293080208,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0083",
+    "cname": "伽倻琴",
+    "subset": "core_plucked",
+    "count": 22,
+    "duration_s": 1105.9256041666667,
+    "bytes": 212406180,
+    "decay_keyword_count": 6,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0111",
+    "cname": "三弦",
+    "subset": "core_plucked",
+    "count": 46,
+    "duration_s": 568.4966458333333,
+    "bytes": 109294508,
+    "decay_keyword_count": 20,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0116",
+    "cname": "八角月琴",
+    "subset": "core_plucked",
+    "count": 52,
+    "duration_s": 875.6512916666667,
+    "bytes": 168286872,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0159",
+    "cname": "双清",
+    "subset": "core_plucked",
+    "count": 38,
+    "duration_s": 571.8361458333334,
+    "bytes": 109910796,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0171",
+    "cname": "月琴",
+    "subset": "core_plucked",
+    "count": 28,
+    "duration_s": 828.7872916666666,
+    "bytes": 159214296,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0238",
+    "cname": "大阮",
+    "subset": "core_plucked",
+    "count": 50,
+    "duration_s": 2308.5050566893424,
+    "bytes": 203887782,
+    "decay_keyword_count": 14,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0254",
+    "cname": "箜篌",
+    "subset": "core_plucked",
+    "count": 33,
+    "duration_s": 2157.085759637188,
+    "bytes": 190437916,
+    "decay_keyword_count": 2,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0255",
+    "cname": "古筝",
+    "subset": "core_plucked",
+    "count": 38,
+    "duration_s": 1770.210566893424,
+    "bytes": 156343220,
+    "decay_keyword_count": 2,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0260",
+    "cname": "中阮",
+    "subset": "core_plucked",
+    "count": 49,
+    "duration_s": 6997.61975,
+    "bytes": 672043532,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0261",
+    "cname": "柳琴",
+    "subset": "core_plucked",
+    "count": 52,
+    "duration_s": 2465.3197278911566,
+    "bytes": 217729464,
+    "decay_keyword_count": 14,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0262",
+    "cname": "琵琶",
+    "subset": "core_plucked",
+    "count": 50,
+    "duration_s": 1537.0015674603176,
+    "bytes": 135954850,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      44100,
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0289",
+    "cname": "三弦2",
+    "subset": "core_plucked",
+    "count": 41,
+    "duration_s": 4303.013219954649,
+    "bytes": 379781988,
+    "decay_keyword_count": 2,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0294",
+    "cname": "南音琵琶",
+    "subset": "core_plucked",
+    "count": 14,
+    "duration_s": 433.83545833333335,
+    "bytes": 41703900,
+    "decay_keyword_count": 0,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0295",
+    "cname": "南音三弦",
+    "subset": "core_plucked",
+    "count": 10,
+    "duration_s": 313.29895833333336,
+    "bytes": 30104680,
+    "decay_keyword_count": 0,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0300",
+    "cname": "澜沧小三弦",
+    "subset": "core_plucked",
+    "count": 28,
+    "duration_s": 1527.0707482993198,
+    "bytes": 134842872,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0301",
+    "cname": "玎",
+    "subset": "core_plucked",
+    "count": 13,
+    "duration_s": 448.4963945578231,
+    "bytes": 39629454,
+    "decay_keyword_count": 3,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0302",
+    "cname": "傈傈族奇奔",
+    "subset": "core_plucked",
+    "count": 27,
+    "duration_s": 1663.1708163265307,
+    "bytes": 146841354,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0317",
+    "cname": "独弦琴",
+    "subset": "core_plucked",
+    "count": 23,
+    "duration_s": 593.3867708333333,
+    "bytes": 57092630,
+    "decay_keyword_count": 2,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0318",
+    "cname": "弹拨尔",
+    "subset": "core_plucked",
+    "count": 38,
+    "duration_s": 815.6966875,
+    "bytes": 78517554,
+    "decay_keyword_count": 26,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0319",
+    "cname": "低音热瓦普",
+    "subset": "core_plucked",
+    "count": 54,
+    "duration_s": 1044.2288958333334,
+    "bytes": 100545302,
+    "decay_keyword_count": 38,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0320",
+    "cname": "民间热瓦普",
+    "subset": "core_plucked",
+    "count": 54,
+    "duration_s": 941.3030416666667,
+    "bytes": 90664468,
+    "decay_keyword_count": 38,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0323",
+    "cname": "都它尔",
+    "subset": "core_plucked",
+    "count": 40,
+    "duration_s": 827.9599375,
+    "bytes": 159190056,
+    "decay_keyword_count": 26,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "D0015",
+    "cname": "扬琴",
+    "subset": "extended_struck",
+    "count": 14,
+    "duration_s": 470.72902494331066,
+    "bytes": 41855508,
+    "decay_keyword_count": 4,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0088",
+    "cname": "扬琴2",
+    "subset": "extended_struck",
+    "count": 8,
+    "duration_s": 1661.9121458333334,
+    "bytes": 319112028,
+    "decay_keyword_count": 6,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0089",
+    "cname": "扬琴3",
+    "subset": "extended_struck",
+    "count": 14,
+    "duration_s": 880.6649166666666,
+    "bytes": 169131232,
+    "decay_keyword_count": 6,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0267",
+    "cname": "扬琴4",
+    "subset": "extended_struck",
+    "count": 43,
+    "duration_s": 1718.9853125,
+    "bytes": 165327464,
+    "decay_keyword_count": 0,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "T0087",
+    "cname": "雅筝",
+    "subset": "review_friction",
+    "count": 22,
+    "duration_s": 792.7510416666667,
+    "bytes": 152276664,
+    "decay_keyword_count": 8,
+    "sample_rates_hz": [
+      48000
+    ],
+    "channels": [
+      2
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "L0313",
+    "cname": "佤族独弦琴",
+    "subset": "reference_bowed",
+    "count": 16,
+    "duration_s": 354.14993197278915,
+    "bytes": 31324716,
+    "decay_keyword_count": 7,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  },
+  {
+    "code": "L0314",
+    "cname": "葫芦琴",
+    "subset": "reference_bowed",
+    "count": 41,
+    "duration_s": 1085.171859410431,
+    "bytes": 95939450,
+    "decay_keyword_count": 14,
+    "sample_rates_hz": [
+      44100
+    ],
+    "channels": [
+      1
+    ],
+    "bits_per_sample": [
+      16
+    ]
+  }
+]

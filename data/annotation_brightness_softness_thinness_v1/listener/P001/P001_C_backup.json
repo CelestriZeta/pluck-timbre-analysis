@@ -1,0 +1,1304 @@
+{
+  "version": "bst-v1-20261129",
+  "rater_id": "P001",
+  "block": "C",
+  "music_experience": "amateur",
+  "started_at": "2026-12-02T15:15:45.539Z",
+  "index": 51,
+  "schedule": [
+    {
+      "id": "S0139",
+      "file": "audio/S0139.wav",
+      "block": "C",
+      "duration": 1.058,
+      "repeat": false,
+      "trial_id": "C-001"
+    },
+    {
+      "id": "S0131",
+      "file": "audio/S0131.wav",
+      "block": "C",
+      "duration": 2.659,
+      "repeat": false,
+      "trial_id": "C-002"
+    },
+    {
+      "id": "S0098",
+      "file": "audio/S0098.wav",
+      "block": "C",
+      "duration": 1.402,
+      "repeat": false,
+      "trial_id": "C-003"
+    },
+    {
+      "id": "S0067",
+      "file": "audio/S0067.wav",
+      "block": "C",
+      "duration": 2.594,
+      "repeat": false,
+      "trial_id": "C-004"
+    },
+    {
+      "id": "S0018",
+      "file": "audio/S0018.wav",
+      "block": "C",
+      "duration": 1.023,
+      "repeat": false,
+      "trial_id": "C-005"
+    },
+    {
+      "id": "S0049",
+      "file": "audio/S0049.wav",
+      "block": "C",
+      "duration": 6.021,
+      "repeat": false,
+      "trial_id": "C-006"
+    },
+    {
+      "id": "S0064",
+      "file": "audio/S0064.wav",
+      "block": "C",
+      "duration": 0.753,
+      "repeat": false,
+      "trial_id": "C-007"
+    },
+    {
+      "id": "S0031",
+      "file": "audio/S0031.wav",
+      "block": "C",
+      "duration": 1.437,
+      "repeat": false,
+      "trial_id": "C-008"
+    },
+    {
+      "id": "S0195",
+      "file": "audio/S0195.wav",
+      "block": "C",
+      "duration": 0.708,
+      "repeat": false,
+      "trial_id": "C-009"
+    },
+    {
+      "id": "S0029",
+      "file": "audio/S0029.wav",
+      "block": "C",
+      "duration": 1.497,
+      "repeat": false,
+      "trial_id": "C-010"
+    },
+    {
+      "id": "S0130",
+      "file": "audio/S0130.wav",
+      "block": "C",
+      "duration": 1.058,
+      "repeat": false,
+      "trial_id": "C-011"
+    },
+    {
+      "id": "S0019",
+      "file": "audio/S0019.wav",
+      "block": "C",
+      "duration": 0.743,
+      "repeat": false,
+      "trial_id": "C-012"
+    },
+    {
+      "id": "S0081",
+      "file": "audio/S0081.wav",
+      "block": "C",
+      "duration": 5.348,
+      "repeat": false,
+      "trial_id": "C-013"
+    },
+    {
+      "id": "S0111",
+      "file": "audio/S0111.wav",
+      "block": "C",
+      "duration": 2.734,
+      "repeat": false,
+      "trial_id": "C-014"
+    },
+    {
+      "id": "S0152",
+      "file": "audio/S0152.wav",
+      "block": "C",
+      "duration": 0.584,
+      "repeat": false,
+      "trial_id": "C-015"
+    },
+    {
+      "id": "S0137",
+      "file": "audio/S0137.wav",
+      "block": "C",
+      "duration": 6.021,
+      "repeat": false,
+      "trial_id": "C-016"
+    },
+    {
+      "id": "S0186",
+      "file": "audio/S0186.wav",
+      "block": "C",
+      "duration": 1.661,
+      "repeat": false,
+      "trial_id": "C-017"
+    },
+    {
+      "id": "S0178",
+      "file": "audio/S0178.wav",
+      "block": "C",
+      "duration": 2.04,
+      "repeat": false,
+      "trial_id": "C-018"
+    },
+    {
+      "id": "S0142",
+      "file": "audio/S0142.wav",
+      "block": "C",
+      "duration": 0.599,
+      "repeat": false,
+      "trial_id": "C-019"
+    },
+    {
+      "id": "S0108",
+      "file": "audio/S0108.wav",
+      "block": "C",
+      "duration": 2.045,
+      "repeat": false,
+      "trial_id": "C-020"
+    },
+    {
+      "id": "S0092",
+      "file": "audio/S0092.wav",
+      "block": "C",
+      "duration": 1.108,
+      "repeat": false,
+      "trial_id": "C-021"
+    },
+    {
+      "id": "S0035",
+      "file": "audio/S0035.wav",
+      "block": "C",
+      "duration": 2.455,
+      "repeat": false,
+      "trial_id": "C-022"
+    },
+    {
+      "id": "S0116",
+      "file": "audio/S0116.wav",
+      "block": "C",
+      "duration": 1.103,
+      "repeat": false,
+      "trial_id": "C-023"
+    },
+    {
+      "id": "S0061",
+      "file": "audio/S0061.wav",
+      "block": "C",
+      "duration": 1.676,
+      "repeat": false,
+      "trial_id": "C-024"
+    },
+    {
+      "id": "S0071",
+      "file": "audio/S0071.wav",
+      "block": "C",
+      "duration": 4.21,
+      "repeat": false,
+      "trial_id": "C-025"
+    },
+    {
+      "id": "S0010",
+      "file": "audio/S0010.wav",
+      "block": "C",
+      "duration": 3.931,
+      "repeat": false,
+      "trial_id": "C-026"
+    },
+    {
+      "id": "S0139",
+      "file": "audio/S0139.wav",
+      "block": "C",
+      "duration": 1.058,
+      "repeat": true,
+      "trial_id": "C-027"
+    },
+    {
+      "id": "S0181",
+      "file": "audio/S0181.wav",
+      "block": "C",
+      "duration": 2.305,
+      "repeat": false,
+      "trial_id": "C-028"
+    },
+    {
+      "id": "S0117",
+      "file": "audio/S0117.wav",
+      "block": "C",
+      "duration": 0.988,
+      "repeat": false,
+      "trial_id": "C-029"
+    },
+    {
+      "id": "S0119",
+      "file": "audio/S0119.wav",
+      "block": "C",
+      "duration": 1.731,
+      "repeat": false,
+      "trial_id": "C-030"
+    },
+    {
+      "id": "S0045",
+      "file": "audio/S0045.wav",
+      "block": "C",
+      "duration": 4.181,
+      "repeat": false,
+      "trial_id": "C-031"
+    },
+    {
+      "id": "S0131",
+      "file": "audio/S0131.wav",
+      "block": "C",
+      "duration": 2.659,
+      "repeat": true,
+      "trial_id": "C-032"
+    },
+    {
+      "id": "S0022",
+      "file": "audio/S0022.wav",
+      "block": "C",
+      "duration": 1.372,
+      "repeat": false,
+      "trial_id": "C-033"
+    },
+    {
+      "id": "S0053",
+      "file": "audio/S0053.wav",
+      "block": "C",
+      "duration": 2.205,
+      "repeat": false,
+      "trial_id": "C-034"
+    },
+    {
+      "id": "S0196",
+      "file": "audio/S0196.wav",
+      "block": "C",
+      "duration": 2.335,
+      "repeat": false,
+      "trial_id": "C-035"
+    },
+    {
+      "id": "S0155",
+      "file": "audio/S0155.wav",
+      "block": "C",
+      "duration": 4.245,
+      "repeat": false,
+      "trial_id": "C-036"
+    },
+    {
+      "id": "S0098",
+      "file": "audio/S0098.wav",
+      "block": "C",
+      "duration": 1.402,
+      "repeat": true,
+      "trial_id": "C-037"
+    },
+    {
+      "id": "S0027",
+      "file": "audio/S0027.wav",
+      "block": "C",
+      "duration": 1.372,
+      "repeat": false,
+      "trial_id": "C-038"
+    },
+    {
+      "id": "S0084",
+      "file": "audio/S0084.wav",
+      "block": "C",
+      "duration": 2.938,
+      "repeat": false,
+      "trial_id": "C-039"
+    },
+    {
+      "id": "S0147",
+      "file": "audio/S0147.wav",
+      "block": "C",
+      "duration": 4.37,
+      "repeat": false,
+      "trial_id": "C-040"
+    },
+    {
+      "id": "S0080",
+      "file": "audio/S0080.wav",
+      "block": "C",
+      "duration": 3.472,
+      "repeat": false,
+      "trial_id": "C-041"
+    },
+    {
+      "id": "S0067",
+      "file": "audio/S0067.wav",
+      "block": "C",
+      "duration": 2.594,
+      "repeat": true,
+      "trial_id": "C-042"
+    },
+    {
+      "id": "S0104",
+      "file": "audio/S0104.wav",
+      "block": "C",
+      "duration": 2.03,
+      "repeat": false,
+      "trial_id": "C-043"
+    },
+    {
+      "id": "S0093",
+      "file": "audio/S0093.wav",
+      "block": "C",
+      "duration": 3.457,
+      "repeat": false,
+      "trial_id": "C-044"
+    },
+    {
+      "id": "S0028",
+      "file": "audio/S0028.wav",
+      "block": "C",
+      "duration": 1.033,
+      "repeat": false,
+      "trial_id": "C-045"
+    },
+    {
+      "id": "S0086",
+      "file": "audio/S0086.wav",
+      "block": "C",
+      "duration": 2.609,
+      "repeat": false,
+      "trial_id": "C-046"
+    },
+    {
+      "id": "S0018",
+      "file": "audio/S0018.wav",
+      "block": "C",
+      "duration": 1.023,
+      "repeat": true,
+      "trial_id": "C-047"
+    },
+    {
+      "id": "S0185",
+      "file": "audio/S0185.wav",
+      "block": "C",
+      "duration": 1.816,
+      "repeat": false,
+      "trial_id": "C-048"
+    },
+    {
+      "id": "S0020",
+      "file": "audio/S0020.wav",
+      "block": "C",
+      "duration": 3.971,
+      "repeat": false,
+      "trial_id": "C-049"
+    },
+    {
+      "id": "S0046",
+      "file": "audio/S0046.wav",
+      "block": "C",
+      "duration": 3.846,
+      "repeat": false,
+      "trial_id": "C-050"
+    },
+    {
+      "id": "S0150",
+      "file": "audio/S0150.wav",
+      "block": "C",
+      "duration": 1.881,
+      "repeat": false,
+      "trial_id": "C-051"
+    }
+  ],
+  "responses": {
+    "C-001": {
+      "trial_id": "C-001",
+      "sample_id": "S0139",
+      "brightness": 4,
+      "softness": 4,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.05771
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:15:54.547Z"
+    },
+    "C-002": {
+      "trial_id": "C-002",
+      "sample_id": "S0131",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.659048
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:16:03.815Z"
+    },
+    "C-003": {
+      "trial_id": "C-003",
+      "sample_id": "S0098",
+      "brightness": 3,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.401882
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:16:15.819Z"
+    },
+    "C-004": {
+      "trial_id": "C-004",
+      "sample_id": "S0067",
+      "brightness": 3,
+      "softness": 3,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.594172
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:16:25.306Z"
+    },
+    "C-005": {
+      "trial_id": "C-005",
+      "sample_id": "S0018",
+      "brightness": 6,
+      "softness": 4,
+      "thinness": 7,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.022766
+        ]
+      ],
+      "play_count": 1,
+      "saved_at": "2026-12-02T15:16:30.913Z"
+    },
+    "C-006": {
+      "trial_id": "C-006",
+      "sample_id": "S0049",
+      "brightness": 3,
+      "softness": 5,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0.004166,
+          3.037302
+        ],
+        [
+          3.1,
+          6.021383
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:16:39.212Z"
+    },
+    "C-007": {
+      "trial_id": "C-007",
+      "sample_id": "S0064",
+      "brightness": 6,
+      "softness": 4,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.753356
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:16:47.150Z"
+    },
+    "C-008": {
+      "trial_id": "C-008",
+      "sample_id": "S0031",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.436848
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:16:55.417Z"
+    },
+    "C-009": {
+      "trial_id": "C-009",
+      "sample_id": "S0195",
+      "brightness": 2,
+      "softness": 6,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.708481
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:17:01.999Z"
+    },
+    "C-010": {
+      "trial_id": "C-010",
+      "sample_id": "S0029",
+      "brightness": 3,
+      "softness": 5,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.496667
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:17:08.407Z"
+    },
+    "C-011": {
+      "trial_id": "C-011",
+      "sample_id": "S0130",
+      "brightness": 5,
+      "softness": 4,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.05771
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:17:15.313Z"
+    },
+    "C-012": {
+      "trial_id": "C-012",
+      "sample_id": "S0019",
+      "brightness": 4,
+      "softness": 5,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.743379
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T15:17:24.196Z"
+    },
+    "C-013": {
+      "trial_id": "C-013",
+      "sample_id": "S0081",
+      "brightness": 3,
+      "softness": 5,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0.005155,
+          3.398966
+        ],
+        [
+          3.46,
+          4.977302
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:17:30.350Z"
+    },
+    "C-014": {
+      "trial_id": "C-014",
+      "sample_id": "S0111",
+      "brightness": 6,
+      "softness": 1,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.733855
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:17:40.901Z"
+    },
+    "C-015": {
+      "trial_id": "C-015",
+      "sample_id": "S0152",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.583764
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:17:50.968Z"
+    },
+    "C-016": {
+      "trial_id": "C-016",
+      "sample_id": "S0137",
+      "brightness": 4,
+      "softness": 4,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          5.475959
+        ],
+        [
+          5.54,
+          6.021406
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:18:00.171Z"
+    },
+    "C-017": {
+      "trial_id": "C-017",
+      "sample_id": "S0186",
+      "brightness": 3,
+      "softness": 3,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.661293
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:18:11.055Z"
+    },
+    "C-018": {
+      "trial_id": "C-018",
+      "sample_id": "S0178",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.040454
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T15:18:44.508Z"
+    },
+    "C-019": {
+      "trial_id": "C-019",
+      "sample_id": "S0142",
+      "brightness": 6,
+      "softness": 1,
+      "thinness": 7,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.598707
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:18:53.649Z"
+    },
+    "C-020": {
+      "trial_id": "C-020",
+      "sample_id": "S0108",
+      "brightness": 1,
+      "softness": 3,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.045442
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:19:09.219Z"
+    },
+    "C-021": {
+      "trial_id": "C-021",
+      "sample_id": "S0092",
+      "brightness": 4,
+      "softness": 4,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.107574
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:19:20.689Z"
+    },
+    "C-022": {
+      "trial_id": "C-022",
+      "sample_id": "S0035",
+      "brightness": 6,
+      "softness": 3,
+      "thinness": 7,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.454512
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:19:30.392Z"
+    },
+    "C-023": {
+      "trial_id": "C-023",
+      "sample_id": "S0116",
+      "brightness": 2,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.102585
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:19:37.581Z"
+    },
+    "C-024": {
+      "trial_id": "C-024",
+      "sample_id": "S0061",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.676259
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:19:45.978Z"
+    },
+    "C-025": {
+      "trial_id": "C-025",
+      "sample_id": "S0071",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          4.210499
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:19:53.864Z"
+    },
+    "C-026": {
+      "trial_id": "C-026",
+      "sample_id": "S0010",
+      "brightness": 6,
+      "softness": 4,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          3.931134
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:20:02.240Z"
+    },
+    "C-027": {
+      "trial_id": "C-027",
+      "sample_id": "S0139",
+      "brightness": 6,
+      "softness": 4,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.05771
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:20:09.448Z"
+    },
+    "C-028": {
+      "trial_id": "C-028",
+      "sample_id": "S0181",
+      "brightness": 3,
+      "softness": 4,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.304853
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T15:20:23.964Z"
+    },
+    "C-029": {
+      "trial_id": "C-029",
+      "sample_id": "S0117",
+      "brightness": 4,
+      "softness": 4,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.987868
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:20:32.741Z"
+    },
+    "C-030": {
+      "trial_id": "C-030",
+      "sample_id": "S0119",
+      "brightness": 4,
+      "softness": 1,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.731156
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:20:41.483Z"
+    },
+    "C-031": {
+      "trial_id": "C-031",
+      "sample_id": "S0045",
+      "brightness": 5,
+      "softness": 5,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          4.08201
+        ],
+        [
+          4.14,
+          4.18059
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:20:51.842Z"
+    },
+    "C-032": {
+      "trial_id": "C-032",
+      "sample_id": "S0131",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 7,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.659048
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:20:58.526Z"
+    },
+    "C-033": {
+      "trial_id": "C-033",
+      "sample_id": "S0022",
+      "brightness": 4,
+      "softness": 6,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.371973
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:21:06.620Z"
+    },
+    "C-034": {
+      "trial_id": "C-034",
+      "sample_id": "S0053",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.205102
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:21:15.775Z"
+    },
+    "C-035": {
+      "trial_id": "C-035",
+      "sample_id": "S0196",
+      "brightness": 7,
+      "softness": 2,
+      "thinness": 7,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.334762
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:21:21.582Z"
+    },
+    "C-036": {
+      "trial_id": "C-036",
+      "sample_id": "S0155",
+      "brightness": 2,
+      "softness": 6,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0.002994,
+          4.245442
+        ]
+      ],
+      "play_count": 1,
+      "saved_at": "2026-12-02T15:21:27.663Z"
+    },
+    "C-037": {
+      "trial_id": "C-037",
+      "sample_id": "S0098",
+      "brightness": 3,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.401882
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:21:38.380Z"
+    },
+    "C-038": {
+      "trial_id": "C-038",
+      "sample_id": "S0027",
+      "brightness": 5,
+      "softness": 6,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.37195
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T15:21:49.938Z"
+    },
+    "C-039": {
+      "trial_id": "C-039",
+      "sample_id": "S0084",
+      "brightness": 2,
+      "softness": 3,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.938435
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:22:33.017Z"
+    },
+    "C-040": {
+      "trial_id": "C-040",
+      "sample_id": "S0147",
+      "brightness": 2,
+      "softness": 4,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          4.370159
+        ]
+      ],
+      "play_count": 8,
+      "saved_at": "2026-12-02T15:23:46.777Z"
+    },
+    "C-041": {
+      "trial_id": "C-041",
+      "sample_id": "S0080",
+      "brightness": 3,
+      "softness": 5,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          3.4722
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:23:53.176Z"
+    },
+    "C-042": {
+      "trial_id": "C-042",
+      "sample_id": "S0067",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.594172
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:23:59.403Z"
+    },
+    "C-043": {
+      "trial_id": "C-043",
+      "sample_id": "S0104",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.030476
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T15:24:11.101Z"
+    },
+    "C-044": {
+      "trial_id": "C-044",
+      "sample_id": "S0093",
+      "brightness": 6,
+      "softness": 6,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          3.457234
+        ]
+      ],
+      "play_count": 1,
+      "saved_at": "2026-12-02T15:24:18.661Z"
+    },
+    "C-045": {
+      "trial_id": "C-045",
+      "sample_id": "S0028",
+      "brightness": 6,
+      "softness": 3,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.032744
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:24:28.887Z"
+    },
+    "C-046": {
+      "trial_id": "C-046",
+      "sample_id": "S0086",
+      "brightness": 3,
+      "softness": 6,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.609161
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:24:36.248Z"
+    },
+    "C-047": {
+      "trial_id": "C-047",
+      "sample_id": "S0018",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.022766
+        ]
+      ],
+      "play_count": 1,
+      "saved_at": "2026-12-02T15:24:41.931Z"
+    },
+    "C-048": {
+      "trial_id": "C-048",
+      "sample_id": "S0185",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.815941
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T15:24:51.361Z"
+    },
+    "C-049": {
+      "trial_id": "C-049",
+      "sample_id": "S0020",
+      "brightness": 4,
+      "softness": 4,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          3.971043
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T15:25:14.906Z"
+    },
+    "C-050": {
+      "trial_id": "C-050",
+      "sample_id": "S0046",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          3.846349
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T15:25:22.248Z"
+    },
+    "C-051": {
+      "trial_id": "C-051",
+      "sample_id": "S0150",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.880816
+        ]
+      ],
+      "play_count": 5,
+      "saved_at": "2026-12-02T15:25:41.248Z"
+    }
+  },
+  "updated_at": "2026-12-02T15:25:41.248Z"
+}

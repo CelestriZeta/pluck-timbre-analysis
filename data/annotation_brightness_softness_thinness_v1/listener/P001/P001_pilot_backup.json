@@ -1,0 +1,667 @@
+{
+  "version": "bst-v1-20261129",
+  "rater_id": "P001",
+  "block": "pilot",
+  "music_experience": "amateur",
+  "started_at": "2026-12-02T04:05:18.963Z",
+  "index": 26,
+  "schedule": [
+    {
+      "id": "S0199",
+      "file": "audio/S0199.wav",
+      "block": "pilot",
+      "duration": 1.951,
+      "repeat": false,
+      "trial_id": "pilot-001"
+    },
+    {
+      "id": "S0151",
+      "file": "audio/S0151.wav",
+      "block": "pilot",
+      "duration": 1.147,
+      "repeat": false,
+      "trial_id": "pilot-002"
+    },
+    {
+      "id": "S0017",
+      "file": "audio/S0017.wav",
+      "block": "pilot",
+      "duration": 2.679,
+      "repeat": false,
+      "trial_id": "pilot-003"
+    },
+    {
+      "id": "S0009",
+      "file": "audio/S0009.wav",
+      "block": "pilot",
+      "duration": 2.744,
+      "repeat": false,
+      "trial_id": "pilot-004"
+    },
+    {
+      "id": "S0003",
+      "file": "audio/S0003.wav",
+      "block": "pilot",
+      "duration": 2.365,
+      "repeat": false,
+      "trial_id": "pilot-005"
+    },
+    {
+      "id": "S0124",
+      "file": "audio/S0124.wav",
+      "block": "pilot",
+      "duration": 3.018,
+      "repeat": false,
+      "trial_id": "pilot-006"
+    },
+    {
+      "id": "S0197",
+      "file": "audio/S0197.wav",
+      "block": "pilot",
+      "duration": 1.272,
+      "repeat": false,
+      "trial_id": "pilot-007"
+    },
+    {
+      "id": "S0068",
+      "file": "audio/S0068.wav",
+      "block": "pilot",
+      "duration": 1.182,
+      "repeat": false,
+      "trial_id": "pilot-008"
+    },
+    {
+      "id": "S0184",
+      "file": "audio/S0184.wav",
+      "block": "pilot",
+      "duration": 2.32,
+      "repeat": false,
+      "trial_id": "pilot-009"
+    },
+    {
+      "id": "S0043",
+      "file": "audio/S0043.wav",
+      "block": "pilot",
+      "duration": 2.839,
+      "repeat": false,
+      "trial_id": "pilot-010"
+    },
+    {
+      "id": "S0138",
+      "file": "audio/S0138.wav",
+      "block": "pilot",
+      "duration": 1.621,
+      "repeat": false,
+      "trial_id": "pilot-011"
+    },
+    {
+      "id": "S0118",
+      "file": "audio/S0118.wav",
+      "block": "pilot",
+      "duration": 1.666,
+      "repeat": false,
+      "trial_id": "pilot-012"
+    },
+    {
+      "id": "S0127",
+      "file": "audio/S0127.wav",
+      "block": "pilot",
+      "duration": 0.728,
+      "repeat": false,
+      "trial_id": "pilot-013"
+    },
+    {
+      "id": "S0103",
+      "file": "audio/S0103.wav",
+      "block": "pilot",
+      "duration": 0.873,
+      "repeat": false,
+      "trial_id": "pilot-014"
+    },
+    {
+      "id": "S0038",
+      "file": "audio/S0038.wav",
+      "block": "pilot",
+      "duration": 2.365,
+      "repeat": false,
+      "trial_id": "pilot-015"
+    },
+    {
+      "id": "S0062",
+      "file": "audio/S0062.wav",
+      "block": "pilot",
+      "duration": 1.207,
+      "repeat": false,
+      "trial_id": "pilot-016"
+    },
+    {
+      "id": "S0199",
+      "file": "audio/S0199.wav",
+      "block": "pilot",
+      "duration": 1.951,
+      "repeat": true,
+      "trial_id": "pilot-017"
+    },
+    {
+      "id": "S0148",
+      "file": "audio/S0148.wav",
+      "block": "pilot",
+      "duration": 1.696,
+      "repeat": false,
+      "trial_id": "pilot-018"
+    },
+    {
+      "id": "S0164",
+      "file": "audio/S0164.wav",
+      "block": "pilot",
+      "duration": 2.295,
+      "repeat": false,
+      "trial_id": "pilot-019"
+    },
+    {
+      "id": "S0016",
+      "file": "audio/S0016.wav",
+      "block": "pilot",
+      "duration": 6.021,
+      "repeat": false,
+      "trial_id": "pilot-020"
+    },
+    {
+      "id": "S0169",
+      "file": "audio/S0169.wav",
+      "block": "pilot",
+      "duration": 1.976,
+      "repeat": false,
+      "trial_id": "pilot-021"
+    },
+    {
+      "id": "S0151",
+      "file": "audio/S0151.wav",
+      "block": "pilot",
+      "duration": 1.147,
+      "repeat": true,
+      "trial_id": "pilot-022"
+    },
+    {
+      "id": "S0048",
+      "file": "audio/S0048.wav",
+      "block": "pilot",
+      "duration": 0.823,
+      "repeat": false,
+      "trial_id": "pilot-023"
+    },
+    {
+      "id": "S0126",
+      "file": "audio/S0126.wav",
+      "block": "pilot",
+      "duration": 1.472,
+      "repeat": false,
+      "trial_id": "pilot-024"
+    },
+    {
+      "id": "S0034",
+      "file": "audio/S0034.wav",
+      "block": "pilot",
+      "duration": 1.881,
+      "repeat": false,
+      "trial_id": "pilot-025"
+    },
+    {
+      "id": "S0060",
+      "file": "audio/S0060.wav",
+      "block": "pilot",
+      "duration": 1.212,
+      "repeat": false,
+      "trial_id": "pilot-026"
+    }
+  ],
+  "responses": {
+    "pilot-001": {
+      "trial_id": "pilot-001",
+      "sample_id": "S0199",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.950658
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T04:06:09.908Z"
+    },
+    "pilot-002": {
+      "trial_id": "pilot-002",
+      "sample_id": "S0151",
+      "brightness": 4,
+      "softness": 3,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.147483
+        ]
+      ],
+      "play_count": 7,
+      "saved_at": "2026-12-02T04:06:41.036Z"
+    },
+    "pilot-003": {
+      "trial_id": "pilot-003",
+      "sample_id": "S0017",
+      "brightness": 6,
+      "softness": 3,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.679002
+        ]
+      ],
+      "play_count": 6,
+      "saved_at": "2026-12-02T04:07:09.703Z"
+    },
+    "pilot-004": {
+      "trial_id": "pilot-004",
+      "sample_id": "S0009",
+      "brightness": 5,
+      "softness": 4,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.743855
+        ]
+      ],
+      "play_count": 9,
+      "saved_at": "2026-12-02T04:07:29.948Z"
+    },
+    "pilot-005": {
+      "trial_id": "pilot-005",
+      "sample_id": "S0003",
+      "brightness": 5,
+      "softness": 3,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.364694
+        ]
+      ],
+      "play_count": 9,
+      "saved_at": "2026-12-02T04:08:01.166Z"
+    },
+    "pilot-006": {
+      "trial_id": "pilot-006",
+      "sample_id": "S0124",
+      "brightness": 2,
+      "softness": 3,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          3.018209
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T04:08:16.641Z"
+    },
+    "pilot-007": {
+      "trial_id": "pilot-007",
+      "sample_id": "S0197",
+      "brightness": 4,
+      "softness": 5,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.2722
+        ]
+      ],
+      "play_count": 5,
+      "saved_at": "2026-12-02T04:08:30.932Z"
+    },
+    "pilot-008": {
+      "trial_id": "pilot-008",
+      "sample_id": "S0068",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.182404
+        ]
+      ],
+      "play_count": 5,
+      "saved_at": "2026-12-02T04:08:44.970Z"
+    },
+    "pilot-009": {
+      "trial_id": "pilot-009",
+      "sample_id": "S0184",
+      "brightness": 3,
+      "softness": 3,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.319819
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:08:57.355Z"
+    },
+    "pilot-010": {
+      "trial_id": "pilot-010",
+      "sample_id": "S0043",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.838639
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:09:10.508Z"
+    },
+    "pilot-011": {
+      "trial_id": "pilot-011",
+      "sample_id": "S0138",
+      "brightness": 5,
+      "softness": 3,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.621406
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:09:19.506Z"
+    },
+    "pilot-012": {
+      "trial_id": "pilot-012",
+      "sample_id": "S0118",
+      "brightness": 3,
+      "softness": 2,
+      "thinness": 5,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.666304
+        ]
+      ],
+      "play_count": 6,
+      "saved_at": "2026-12-02T04:09:32.610Z"
+    },
+    "pilot-013": {
+      "trial_id": "pilot-013",
+      "sample_id": "S0127",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.728435
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:09:47.699Z"
+    },
+    "pilot-014": {
+      "trial_id": "pilot-014",
+      "sample_id": "S0103",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.873107
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T04:09:53.584Z"
+    },
+    "pilot-015": {
+      "trial_id": "pilot-015",
+      "sample_id": "S0038",
+      "brightness": 6,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.364694
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T04:10:04.336Z"
+    },
+    "pilot-016": {
+      "trial_id": "pilot-016",
+      "sample_id": "S0062",
+      "brightness": 4,
+      "softness": 7,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.207347
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:10:16.316Z"
+    },
+    "pilot-017": {
+      "trial_id": "pilot-017",
+      "sample_id": "S0199",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.950658
+        ]
+      ],
+      "play_count": 7,
+      "saved_at": "2026-12-02T04:10:46.960Z"
+    },
+    "pilot-018": {
+      "trial_id": "pilot-018",
+      "sample_id": "S0148",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.696236
+        ]
+      ],
+      "play_count": 7,
+      "saved_at": "2026-12-02T04:11:19.018Z"
+    },
+    "pilot-019": {
+      "trial_id": "pilot-019",
+      "sample_id": "S0164",
+      "brightness": 7,
+      "softness": 5,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          2.294853
+        ]
+      ],
+      "play_count": 2,
+      "saved_at": "2026-12-02T04:11:29.249Z"
+    },
+    "pilot-020": {
+      "trial_id": "pilot-020",
+      "sample_id": "S0016",
+      "brightness": 2,
+      "softness": 6,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          5.87869
+        ],
+        [
+          5.94,
+          6.021383
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:11:39.815Z"
+    },
+    "pilot-021": {
+      "trial_id": "pilot-021",
+      "sample_id": "S0169",
+      "brightness": 3,
+      "softness": 6,
+      "thinness": 2,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.975601
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:11:53.657Z"
+    },
+    "pilot-022": {
+      "trial_id": "pilot-022",
+      "sample_id": "S0151",
+      "brightness": 5,
+      "softness": 2,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.147483
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T04:12:09.460Z"
+    },
+    "pilot-023": {
+      "trial_id": "pilot-023",
+      "sample_id": "S0048",
+      "brightness": 3,
+      "softness": 6,
+      "thinness": 3,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          0.823243
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:12:18.537Z"
+    },
+    "pilot-024": {
+      "trial_id": "pilot-024",
+      "sample_id": "S0126",
+      "brightness": 2,
+      "softness": 2,
+      "thinness": 1,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.471746
+        ]
+      ],
+      "play_count": 4,
+      "saved_at": "2026-12-02T04:12:33.370Z"
+    },
+    "pilot-025": {
+      "trial_id": "pilot-025",
+      "sample_id": "S0034",
+      "brightness": 3,
+      "softness": 6,
+      "thinness": 4,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.880816
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:12:46.674Z"
+    },
+    "pilot-026": {
+      "trial_id": "pilot-026",
+      "sample_id": "S0060",
+      "brightness": 5,
+      "softness": 6,
+      "thinness": 6,
+      "invalid_reason": "",
+      "comment": "",
+      "listened_ranges": [
+        [
+          0,
+          1.212336
+        ]
+      ],
+      "play_count": 3,
+      "saved_at": "2026-12-02T04:12:57.070Z"
+    }
+  },
+  "updated_at": "2026-12-02T04:12:57.071Z"
+}

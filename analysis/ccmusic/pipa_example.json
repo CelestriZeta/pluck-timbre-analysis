@@ -1,0 +1,62 @@
+{
+  "audio": "D:\\Coding_Local\\pluck-timbre-analysis\\data\\evaluation\\instrument_timbre\\audio\\28.wav",
+  "metadata": {
+    "source_rate_hz": 44100,
+    "source_channels": 1,
+    "source_dtype": "float32",
+    "original_duration_s": 9.32,
+    "original_rms_dbfs": -20.05011420309676,
+    "peak_abs": 0.680633544921875
+  },
+  "indices": {
+    "soft_attack_balance": -0.10442185805256768,
+    "soft_spectral_transport": -0.005295018312381163,
+    "thin_low_support_deficit": 0.6820605586256115,
+    "thin_low_support_drop": -0.0025587984824719245,
+    "pure_persistent_harmonicity": 0.9417596778906222,
+    "pure_shape_stability": 0.9751608951552164,
+    "soft_low_harmonic_persistence_exploratory": 0.37349585605986774,
+    "persistence_valid_fraction": 0.8213903743315508
+  },
+  "qc": {
+    "voiced_fraction": 0.9415011037527594,
+    "candidate_onset_pairs": 40,
+    "candidate_support_pairs": 19,
+    "candidate_harmonic_frames": 514
+  },
+  "definition": {
+    "settings": {
+      "sample_rate": 22050,
+      "hop": 220,
+      "spectral_window": 1024,
+      "attack_window": 512,
+      "harmonic_window": 4096,
+      "min_f0": 45.0,
+      "max_f0": 1400.0,
+      "voiced_threshold": 0.5,
+      "gate_db": -45.0,
+      "high_band_hz": 3000.0,
+      "upper_hz": 10000.0,
+      "early_s": 0.05,
+      "body_start_s": 0.08,
+      "body_end_s": 0.2,
+      "persistence_s": 0.1
+    },
+    "candidate_groups": {
+      "soft": [
+        "soft_attack_balance",
+        "soft_spectral_transport"
+      ],
+      "thin": [
+        "thin_low_support_deficit",
+        "thin_low_support_drop"
+      ],
+      "pure": [
+        "pure_persistent_harmonicity",
+        "pure_shape_stability"
+      ]
+    },
+    "status": "Exploratory candidates; novelty and perceptual validity are not established."
+  },
+  "interpretation": "Candidate measurements, not validated adjective scores. The exploratory persistence index was designed after examining round-1 associations."
+}

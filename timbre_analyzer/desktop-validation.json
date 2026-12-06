@@ -1,0 +1,24 @@
+{
+  "date_local": "2026-12-06",
+  "platform": "Windows 11 x64",
+  "entry": "portable/TimbreAnalyzerDesktop/TimbreAnalyzer.exe",
+  "native_ui_tool": "computer-use @oai/sky",
+  "observed_checks": {
+    "independent_desktop_window": "passed; native title bar, no external browser or terminal window",
+    "random_example_analysis": "passed; S0106 loaded and completed",
+    "file_picker_and_custom_audio": "passed; selected research/example.wav through system open dialog; identified S0015 and completed analysis",
+    "reference_scores": "S0015 displays 2.4, 3.2, 1.9 for brightness, softness, thinness",
+    "waveform_and_spectrum_visuals": "passed; waveform, three parameter cards, spectrogram and phase spectra observed",
+    "audio_playback": "playback time advanced and reached selected clip end; no listening quality assessment",
+    "json_export": "passed; system Save dialog wrote JSON for S0106; 9 parameter entries and valid scores verified from file",
+    "close_window": "passed; closed via Alt+F4; process 8284 exited and its loopback listener on port 10510 closed",
+    "application_log": "recorded Desktop window and local service stopped"
+  },
+  "after_build_environment_cleanup": "Desktop EXE re-opened successfully and rendered the interface after .build-env and .build were deleted; verification window then closed normally",
+  "automated_checks": {
+    "python_tests_passed": 13,
+    "portable_zip_api_verification": "portable-validation.json; all 32 examples passed in headless mode without Python/Conda paths"
+  },
+  "not_checked": ["CSV native Save dialog interaction (serialization covered by previous frontend logic tests)", "Separate clean Windows VM", "Non-WAV codec compatibility across formats"],
+  "legacy_browser_edition": "Previously running browser edition was preserved in portable/TimbreAnalyzer; default launcher now targets desktop edition"
+}

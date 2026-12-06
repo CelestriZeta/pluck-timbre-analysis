@@ -1,0 +1,29 @@
+{
+  "folder": "portable\\TimbreAnalyzerWebView2",
+  "archive": "音色分析器-Windows-x64.zip",
+  "archive_sha256": "69b47f4544ce196a42959900b2c5267626bd442418f086c3d67cde9174447116",
+  "archive_bytes": 59638933,
+  "uncompressed_bytes": 144195712,
+  "packages": {
+    "altgraph": "0.17.5",
+    "bottle": "0.13.5",
+    "cffi": "2.1.1",
+    "clr_loader": "0.3.1",
+    "numpy": "2.5.5",
+    "packaging": "26.4",
+    "pefile": "2024.8.26",
+    "pip": "25.0.1",
+    "proxy_tools": "0.1.0",
+    "pycparser": "3.12",
+    "pyinstaller": "6.22.3",
+    "pyinstaller-hooks-contrib": "2026.10",
+    "pyloudnorm": "0.2.0",
+    "pythonnet": "3.2.1",
+    "pywebview": "6.2.1",
+    "pywin32-ctypes": "0.2.3",
+    "scipy": "1.18.1",
+    "setuptools": "84.2.1",
+    "typing_extensions": "4.16.0"
+  },
+  "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Jul  9 2026, 14:26:47) [MSC v.1942 64 bit (AMD64)]"
+}
